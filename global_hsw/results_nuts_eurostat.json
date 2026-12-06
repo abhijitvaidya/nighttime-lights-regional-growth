@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "gdp": "Eurostat nama_10r_2gdp MIO_NAC current price; VIIRS median_masked; exact GISCO NUTS2 boundaries; country-year FE absorbs deflator"
+  },
+  "pooled_median_masked": {
+    "levels_unit_year_fe": {
+      "psi": 0.9015596514417651,
+      "se": 0.1281123125933863,
+      "n": 3108
+    },
+    "levels_unit_countryyear_fe": {
+      "psi": 0.03742814905402815,
+      "se_country": 0.03480723939283648,
+      "n": 3108
+    },
+    "growth_countryyear_fe": {
+      "psi": -0.0033144619301243893,
+      "se": 0.00758089634048438,
+      "n": 2822
+    }
+  },
+  "pooled_average": {
+    "levels_unit_year_fe": {
+      "psi": 0.7568747593982557,
+      "se": 0.1727443529816515,
+      "n": 3108
+    },
+    "levels_unit_countryyear_fe": {
+      "psi": 0.0007157118322674965,
+      "se_country": 0.02231836986259909,
+      "n": 3108
+    },
+    "growth_countryyear_fe": {
+      "psi": -0.01632725294294562,
+      "se": 0.009430753250923896,
+      "n": 2822
+    }
+  },
+  "placebo": {
+    "unit_fe_base": 1.169251632393863,
+    "placebo_mean": 0.44141144106323615,
+    "artefact_share": 0.37751620680615516
+  },
+  "per_country": {
+    "FI": {
+      "psi": -0.0577,
+      "se": 0.0372,
+      "n_units": 5
+    },
+    "SE": {
+      "psi": -0.0298,
+      "se": 0.0164,
+      "n_units": 8
+    },
+    "ES": {
+      "psi": -0.0257,
+      "se": 0.0394,
+      "n_units": 19
+    },
+    "PL": {
+      "psi": -0.0249,
+      "se": 0.0165,
+      "n_units": 17
+    },
+    "TR": {
+      "psi": -0.0146,
+      "se": 0.0533,
+      "n_units": 26
+    },
+    "FR": {
+      "psi": -0.0142,
+      "se": 0.0535,
+      "n_units": 27
+    },
+    "BE": {
+      "psi": -0.0126,
+      "se": 0.0231,
+      "n_units": 11
+    },
+    "NO": {
+      "psi": -0.0046,
+      "se": 0.0075,
+      "n_units": 7
+    },
+    "DE": {
+      "psi": -0.0018,
+      "se": 0.0247,
+      "n_units": 38
+    },
+    "IT": {
+      "psi": 0.0247,
+      "se": 0.0487,
+      "n_units": 21
+    },
+    "CZ": {
+      "psi": 0.0307,
+      "se": 0.0612,
+      "n_units": 8
+    },
+    "NL": {
+      "psi": 0.0336,
+      "se": 0.0328,
+      "n_units": 10
+    },
+    "CH": {
+      "psi": 0.0449,
+      "se": 0.0658,
+      "n_units": 7
+    },
+    "BG": {
+      "psi": 0.0581,
+      "se": 0.1965,
+      "n_units": 6
+    },
+    "RO": {
+      "psi": 0.0614,
+      "se": 0.0474,
+      "n_units": 8
+    },
+    "AT": {
+      "psi": 0.0739,
+      "se": 0.1089,
+      "n_units": 9
+    },
+    "DK": {
+      "psi": 0.075,
+      "se": 0.0547,
+      "n_units": 5
+    },
+    "HU": {
+      "psi": 0.0943,
+      "se": 0.0829,
+      "n_units": 8
+    },
+    "EL": {
+      "psi": 0.186,
+      "se": 0.0963,
+      "n_units": 13
+    }
+  }
+}

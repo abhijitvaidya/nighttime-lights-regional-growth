@@ -1,0 +1,2271 @@
+{
+  "meta": {
+    "gdp": "DOSE constant-2015 LCU total real GRP (pop*grp_pc_lcu_2015)",
+    "ntl": "VNL median_masked over DOSE region polygons (GADM 3.6 level 1 and DOSE non-GADM), joined by GID_1",
+    "years": [
+      2013,
+      2019
+    ],
+    "regions": 1466,
+    "countries": 71
+  },
+  "per_country": {
+    "ALB": {
+      "n_obs": 84,
+      "n_units": 12,
+      "unit_year_fe": {
+        "psi": -0.05271756949410007,
+        "se": 0.12732335805816503,
+        "p": 0.680204427253496
+      },
+      "growth_yearfe": {
+        "psi": -0.08914271357429124,
+        "se": 0.07886887113119839,
+        "p": 0.26251813499539134,
+        "n": 72
+      },
+      "per_unit_growth_corr_median": -0.284541350481577,
+      "per_unit_growth_corr_pos_share": 0.25,
+      "long_diff": {
+        "psi": -0.007679528198426558,
+        "se": 0.2015944739391822,
+        "n": 12,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.07195829418078915,
+      "placebo_artefact_share": 1.8746694326678486,
+      "continent": "Europe"
+    },
+    "ARG": {
+      "n_obs": 168,
+      "n_units": 24,
+      "unit_year_fe": {
+        "psi": 0.1352987581953106,
+        "se": 0.10370524865082986,
+        "p": 0.19420035387720347
+      },
+      "growth_yearfe": {
+        "psi": 0.08368869633600204,
+        "se": 0.06793921201577972,
+        "p": 0.22012746193096522,
+        "n": 144
+      },
+      "per_unit_growth_corr_median": 0.47110445441500837,
+      "per_unit_growth_corr_pos_share": 0.7916666666666666,
+      "long_diff": {
+        "psi": 0.21042521682371795,
+        "se": 0.14493018096321375,
+        "n": 24,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": -0.008569613047088446,
+      "placebo_artefact_share": -0.15225681230323887,
+      "continent": "Americas"
+    },
+    "AUS": {
+      "n_obs": 56,
+      "n_units": 8,
+      "unit_year_fe": {
+        "psi": 0.3803850054087167,
+        "se": 0.1552992610383487,
+        "p": 0.018671833525610193
+      },
+      "growth_yearfe": {
+        "psi": 0.01974746903579021,
+        "se": 0.10786748285134778,
+        "p": 0.855644182209405,
+        "n": 48
+      },
+      "per_unit_growth_corr_median": -0.1328397342340459,
+      "per_unit_growth_corr_pos_share": 0.25,
+      "long_diff": {
+        "psi": 0.7411827735475821,
+        "se": 0.1307645655159844,
+        "n": 8,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.6181100870456641,
+      "placebo_artefact_share": 0.8347540282060257,
+      "continent": "Oceania"
+    },
+    "AUT": {
+      "n_obs": 63,
+      "n_units": 9,
+      "unit_year_fe": {
+        "psi": -0.030876441382023532,
+        "se": 0.04908936435056516,
+        "p": 0.5324046282776336
+      },
+      "growth_yearfe": {
+        "psi": 0.011570643368937655,
+        "se": 0.03283160645585802,
+        "p": 0.7260958632183991,
+        "n": 54
+      },
+      "per_unit_growth_corr_median": -0.11923750337996672,
+      "per_unit_growth_corr_pos_share": 0.2222222222222222,
+      "long_diff": {
+        "psi": -0.04992980580550557,
+        "se": 0.031702922859898126,
+        "n": 9,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.668672662660806,
+      "placebo_artefact_share": 1.0087462761254749,
+      "continent": "Europe"
+    },
+    "AZE": {
+      "n_obs": 70,
+      "n_units": 10,
+      "unit_year_fe": {
+        "psi": 0.0904837295211933,
+        "se": 0.0929118430269307,
+        "p": 0.33454684843707216
+      },
+      "growth_yearfe": {
+        "psi": 0.14830133204736254,
+        "se": 0.08678003423567252,
+        "p": 0.09331365346621978,
+        "n": 60
+      },
+      "per_unit_growth_corr_median": 0.3080380682075439,
+      "per_unit_growth_corr_pos_share": 0.9,
+      "long_diff": {
+        "psi": -0.3215633810542423,
+        "se": 0.40205643498369803,
+        "n": 10,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": -0.022127051008386255,
+      "placebo_artefact_share": -0.5288688695756021,
+      "continent": "Europe"
+    },
+    "BGR": {
+      "n_obs": 196,
+      "n_units": 28,
+      "unit_year_fe": {
+        "psi": 0.08617872023398122,
+        "se": 0.08561341882362314,
+        "p": 0.3156360674023988
+      },
+      "growth_yearfe": {
+        "psi": 0.12149259377539175,
+        "se": 0.05887285372697335,
+        "p": 0.04065658166764474,
+        "n": 168
+      },
+      "per_unit_growth_corr_median": 0.03692866378955922,
+      "per_unit_growth_corr_pos_share": 0.6071428571428571,
+      "long_diff": {
+        "psi": 0.11704154481332343,
+        "se": 0.11299541560896546,
+        "n": 28,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.22741998892938303,
+      "placebo_artefact_share": 0.914191894047286,
+      "continent": "Europe"
+    },
+    "BLR": {
+      "n_obs": 42,
+      "n_units": 6,
+      "unit_year_fe": {
+        "psi": -0.050126982292219034,
+        "se": 0.09391086534296447,
+        "p": 0.5975673673027335
+      },
+      "growth_yearfe": {
+        "psi": -0.06495536416532843,
+        "se": 0.0317734917894563,
+        "p": 0.05009483489050881,
+        "n": 36
+      },
+      "per_unit_growth_corr_median": 0.49265495603773635,
+      "per_unit_growth_corr_pos_share": 1.0,
+      "long_diff": {
+        "psi": 0.030523317594967,
+        "se": 0.14362650465431373,
+        "n": 6,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.15505330703921835,
+      "placebo_artefact_share": 1.0509442190679368,
+      "continent": "Europe"
+    },
+    "BOL": {
+      "n_obs": 63,
+      "n_units": 9,
+      "unit_year_fe": {
+        "psi": 0.40676446050538445,
+        "se": 0.38980447136766755,
+        "p": 0.3020503855916943
+      },
+      "growth_yearfe": {
+        "psi": 0.16745536877917747,
+        "se": 0.1340806845143884,
+        "p": 0.2178810327273979,
+        "n": 54
+      },
+      "per_unit_growth_corr_median": 0.28608866311102454,
+      "per_unit_growth_corr_pos_share": 0.7777777777777778,
+      "long_diff": {
+        "psi": 0.5541503711143108,
+        "se": 0.5361961058997204,
+        "n": 9,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.43873659403918625,
+      "placebo_artefact_share": 0.8486720888591548,
+      "continent": "Americas"
+    },
+    "BRA": {
+      "n_obs": 115,
+      "n_units": 23,
+      "unit_year_fe": {
+        "psi": 0.17781823047486592,
+        "se": 0.09796240243875136,
+        "p": 0.07294381911004844
+      },
+      "growth_yearfe": {
+        "psi": 0.0030439618504644393,
+        "se": 0.06323718107692633,
+        "p": 0.9617184770831364,
+        "n": 92
+      },
+      "per_unit_growth_corr_median": -0.3052955926513598,
+      "per_unit_growth_corr_pos_share": 0.2608695652173913,
+      "long_diff": {
+        "psi": 0.21109391620558637,
+        "se": 0.10932746487521777,
+        "n": 23,
+        "span": "2013-2017"
+      },
+      "placebo_unit_fe_mean": -0.4683684229344005,
+      "placebo_artefact_share": 1.1829627783887546,
+      "continent": "Americas"
+    },
+    "CAN": {
+      "n_obs": 84,
+      "n_units": 12,
+      "unit_year_fe": {
+        "psi": 0.18445147416793373,
+        "se": 0.1011231541749143,
+        "p": 0.07274503284626199
+      },
+      "growth_yearfe": {
+        "psi": 0.008964373605723606,
+        "se": 0.03521916167569417,
+        "p": 0.7998887879516106,
+        "n": 72
+      },
+      "per_unit_growth_corr_median": 0.08811909284556514,
+      "per_unit_growth_corr_pos_share": 0.5833333333333334,
+      "long_diff": {
+        "psi": 0.326906240885625,
+        "se": 0.11060994242479799,
+        "n": 12,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": -0.06515472858038374,
+      "placebo_artefact_share": -3.4661036524355224,
+      "continent": "Americas"
+    },
+    "CHE": {
+      "n_obs": 156,
+      "n_units": 26,
+      "unit_year_fe": {
+        "psi": -0.007395388121209532,
+        "se": 0.01792568811699942,
+        "p": 0.6806428161801499
+      },
+      "growth_yearfe": {
+        "psi": -0.030372128294527904,
+        "se": 0.014667769172661535,
+        "p": 0.040464497766212526,
+        "n": 130
+      },
+      "per_unit_growth_corr_median": 0.1090180701049015,
+      "per_unit_growth_corr_pos_share": 0.5769230769230769,
+      "long_diff": {
+        "psi": 0.05623545672395428,
+        "se": 0.04230955108845533,
+        "n": 26,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": 0.11785453695158364,
+      "placebo_artefact_share": 1.0604910818345137,
+      "continent": "Europe"
+    },
+    "CHL": {
+      "n_obs": 98,
+      "n_units": 14,
+      "unit_year_fe": {
+        "psi": 0.2607619803616676,
+        "se": 0.18452639076016114,
+        "p": 0.16164374474544485
+      },
+      "growth_yearfe": {
+        "psi": 0.08823782951538862,
+        "se": 0.17631930378559005,
+        "p": 0.6181902988584578,
+        "n": 84
+      },
+      "per_unit_growth_corr_median": 0.18918969828114435,
+      "per_unit_growth_corr_pos_share": 0.5714285714285714,
+      "long_diff": {
+        "psi": 0.5046976747235482,
+        "se": 0.18246335616903098,
+        "n": 14,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.5962534977784869,
+      "placebo_artefact_share": 0.8868218078365404,
+      "continent": "Americas"
+    },
+    "CHN": {
+      "n_obs": 217,
+      "n_units": 31,
+      "unit_year_fe": {
+        "psi": 0.6428809748376848,
+        "se": 0.15374482321040345,
+        "p": 4.5271909910216124e-05
+      },
+      "growth_yearfe": {
+        "psi": 0.3053367475337536,
+        "se": 0.0792626003909473,
+        "p": 0.00016289500715549465,
+        "n": 186
+      },
+      "per_unit_growth_corr_median": 0.003929884420357799,
+      "per_unit_growth_corr_pos_share": 0.5161290322580645,
+      "long_diff": {
+        "psi": 0.855276765014541,
+        "se": 0.19714958629148446,
+        "n": 31,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.5502707859115141,
+      "placebo_artefact_share": 0.8263737823381822,
+      "continent": "Asia"
+    },
+    "COL": {
+      "n_obs": 220,
+      "n_units": 32,
+      "unit_year_fe": {
+        "psi": 0.12539323064329239,
+        "se": 0.08856634853477838,
+        "p": 0.15854923945167343
+      },
+      "growth_yearfe": {
+        "psi": 0.05927391034476583,
+        "se": 0.045344893733461136,
+        "p": 0.1928191595248161,
+        "n": 187
+      },
+      "per_unit_growth_corr_median": -0.26581043433921825,
+      "per_unit_growth_corr_pos_share": 0.3125,
+      "long_diff": {
+        "psi": 0.11960363561818319,
+        "se": 0.1363401052009003,
+        "n": 31,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.1622473241709767,
+      "placebo_artefact_share": 0.6184017970298061,
+      "continent": "Americas"
+    },
+    "CZE": {
+      "n_obs": 98,
+      "n_units": 14,
+      "unit_year_fe": {
+        "psi": 0.1213099696797865,
+        "se": 0.07486189477510691,
+        "p": 0.10922405675107072
+      },
+      "growth_yearfe": {
+        "psi": 0.05783993216421537,
+        "se": 0.03122190573292796,
+        "p": 0.06777991024686303,
+        "n": 84
+      },
+      "per_unit_growth_corr_median": 0.5071880357493558,
+      "per_unit_growth_corr_pos_share": 0.8571428571428571,
+      "long_diff": {
+        "psi": 0.24608377909880103,
+        "se": 0.12026526591422708,
+        "n": 14,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.5697205618706244,
+      "placebo_artefact_share": 0.9335076727389324,
+      "continent": "Europe"
+    },
+    "DEU": {
+      "n_obs": 112,
+      "n_units": 16,
+      "unit_year_fe": {
+        "psi": 0.0391993215549194,
+        "se": 0.06926020722742747,
+        "p": 0.5728372603478047
+      },
+      "growth_yearfe": {
+        "psi": -0.022047334620109427,
+        "se": 0.027112674289606276,
+        "p": 0.41828810709781483,
+        "n": 96
+      },
+      "per_unit_growth_corr_median": -0.01240581242910102,
+      "per_unit_growth_corr_pos_share": 0.5,
+      "long_diff": {
+        "psi": 0.14583134311176332,
+        "se": 0.09512750284775046,
+        "n": 16,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.35162445883905025,
+      "placebo_artefact_share": 0.9641290315393394,
+      "continent": "Europe"
+    },
+    "DNK": {
+      "n_obs": 35,
+      "n_units": 5,
+      "unit_year_fe": {
+        "psi": 0.04238240907941725,
+        "se": 0.03646388078980256,
+        "p": 0.25702793689983894
+      },
+      "growth_yearfe": {
+        "psi": 0.020835578701482626,
+        "se": 0.006874427555854521,
+        "p": 0.005942785547099927,
+        "n": 30
+      },
+      "per_unit_growth_corr_median": 0.26855343809325305,
+      "per_unit_growth_corr_pos_share": 0.6,
+      "long_diff": {
+        "psi": 0.07202535247646483,
+        "se": 0.07265725554788299,
+        "n": 5,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.11238285906291419,
+      "placebo_artefact_share": 0.8544168144705647,
+      "continent": "Europe"
+    },
+    "ECU": {
+      "n_obs": 164,
+      "n_units": 24,
+      "unit_year_fe": {
+        "psi": 0.039432863888235095,
+        "se": 0.1619232199760005,
+        "p": 0.8079714967173472
+      },
+      "growth_yearfe": {
+        "psi": -0.05188852439686015,
+        "se": 0.060116233318765644,
+        "p": 0.3896161412548209,
+        "n": 140
+      },
+      "per_unit_growth_corr_median": 0.19093239209092572,
+      "per_unit_growth_corr_pos_share": 0.6666666666666666,
+      "long_diff": {
+        "psi": 0.08298796016318974,
+        "se": 0.2809434100488148,
+        "n": 22,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": -0.6376936922301337,
+      "placebo_artefact_share": 0.9696605566573744,
+      "continent": "Americas"
+    },
+    "ESP": {
+      "n_obs": 126,
+      "n_units": 18,
+      "unit_year_fe": {
+        "psi": -0.0013599591636166738,
+        "se": 0.06838970844691235,
+        "p": 0.984173994827553
+      },
+      "growth_yearfe": {
+        "psi": -0.04248478174796716,
+        "se": 0.048436872247450434,
+        "p": 0.382504901118329,
+        "n": 108
+      },
+      "per_unit_growth_corr_median": -0.10671357579585844,
+      "per_unit_growth_corr_pos_share": 0.16666666666666666,
+      "long_diff": {
+        "psi": -0.00022556979793492138,
+        "se": 0.07889297076723044,
+        "n": 18,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": -0.0957017247728587,
+      "placebo_artefact_share": 0.9847117432654758,
+      "continent": "Europe"
+    },
+    "EST": {
+      "n_obs": 105,
+      "n_units": 15,
+      "unit_year_fe": {
+        "psi": 0.11689758668236375,
+        "se": 0.09546332562935597,
+        "p": 0.22421702645833652
+      },
+      "growth_yearfe": {
+        "psi": -0.0087606573439848,
+        "se": 0.05339947110164045,
+        "p": 0.8700836483173076,
+        "n": 90
+      },
+      "per_unit_growth_corr_median": 0.3825839993306247,
+      "per_unit_growth_corr_pos_share": 0.9333333333333333,
+      "long_diff": {
+        "psi": 0.215038487510468,
+        "se": 0.08107542499656652,
+        "n": 15,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.3343494169289263,
+      "placebo_artefact_share": 0.8579179950086834,
+      "continent": "Europe"
+    },
+    "FIN": {
+      "n_obs": 35,
+      "n_units": 5,
+      "unit_year_fe": {
+        "psi": 0.07438578194472761,
+        "se": 0.09461355001375425,
+        "p": 0.4397721025850738
+      },
+      "growth_yearfe": {
+        "psi": 0.07377825415561867,
+        "se": 0.053605911295039076,
+        "p": 0.18197923874907174,
+        "n": 30
+      },
+      "per_unit_growth_corr_median": 0.5282322847931861,
+      "per_unit_growth_corr_pos_share": 1.0,
+      "long_diff": {
+        "psi": 0.6639256813241078,
+        "se": 0.4854678563363257,
+        "n": 5,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.1572215725049602,
+      "placebo_artefact_share": 0.920211412848729,
+      "continent": "Europe"
+    },
+    "FRA": {
+      "n_obs": 78,
+      "n_units": 13,
+      "unit_year_fe": {
+        "psi": -0.0633332218044796,
+        "se": 0.044459007063786894,
+        "p": 0.15956104659664172
+      },
+      "growth_yearfe": {
+        "psi": -0.010764249946454271,
+        "se": 0.01697319439309218,
+        "p": 0.5284074198137194,
+        "n": 65
+      },
+      "per_unit_growth_corr_median": -0.022024073526817338,
+      "per_unit_growth_corr_pos_share": 0.46153846153846156,
+      "long_diff": {
+        "psi": -0.17768343720652774,
+        "se": 0.06892362598176192,
+        "n": 13,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": -0.1265873288689363,
+      "placebo_artefact_share": 0.7466868900582607,
+      "continent": "Europe"
+    },
+    "GEO": {
+      "n_obs": 77,
+      "n_units": 11,
+      "unit_year_fe": {
+        "psi": -0.06857172022808332,
+        "se": 0.1594236742754852,
+        "p": 0.6686735100296657
+      },
+      "growth_yearfe": {
+        "psi": 0.18102892809523677,
+        "se": 0.07313033025893072,
+        "p": 0.016198543903806595,
+        "n": 66
+      },
+      "per_unit_growth_corr_median": 0.17768024100449253,
+      "per_unit_growth_corr_pos_share": 0.8181818181818182,
+      "long_diff": {
+        "psi": -0.3174655670430897,
+        "se": 0.3004749625789651,
+        "n": 11,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.37971474223133006,
+      "placebo_artefact_share": 1.0679630776543443,
+      "continent": "Europe"
+    },
+    "GRC": {
+      "n_obs": 49,
+      "n_units": 7,
+      "unit_year_fe": {
+        "psi": 0.09664406819670637,
+        "se": 0.1500696255678321,
+        "p": 0.5237768479412974
+      },
+      "growth_yearfe": {
+        "psi": 0.13220292172899067,
+        "se": 0.11312612328330203,
+        "p": 0.25044991500172586,
+        "n": 42
+      },
+      "per_unit_growth_corr_median": 0.2188233467537025,
+      "per_unit_growth_corr_pos_share": 1.0,
+      "long_diff": {
+        "psi": 0.2888539071531897,
+        "se": 0.22801288770033876,
+        "n": 7,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": -0.1765894206500188,
+      "placebo_artefact_share": 1.0484654502715454,
+      "continent": "Europe"
+    },
+    "HRV": {
+      "n_obs": 126,
+      "n_units": 21,
+      "unit_year_fe": {
+        "psi": -0.155647604610391,
+        "se": 0.09467023403132707,
+        "p": 0.10332698756693337
+      },
+      "growth_yearfe": {
+        "psi": -0.02328635470316692,
+        "se": 0.04546929853886492,
+        "p": 0.6096981363013829,
+        "n": 105
+      },
+      "per_unit_growth_corr_median": 0.028821498947733698,
+      "per_unit_growth_corr_pos_share": 0.5714285714285714,
+      "long_diff": {
+        "psi": -0.234272773221909,
+        "se": 0.23418734628113222,
+        "n": 21,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": 0.36448293805293225,
+      "placebo_artefact_share": 1.123404455321492,
+      "continent": "Europe"
+    },
+    "HUN": {
+      "n_obs": 140,
+      "n_units": 20,
+      "unit_year_fe": {
+        "psi": 0.14360354146664947,
+        "se": 0.04831533347872367,
+        "p": 0.003613622225396851
+      },
+      "growth_yearfe": {
+        "psi": 0.03860153338575913,
+        "se": 0.03722998401339844,
+        "p": 0.30202413894645486,
+        "n": 120
+      },
+      "per_unit_growth_corr_median": -0.1521627476210186,
+      "per_unit_growth_corr_pos_share": 0.35,
+      "long_diff": {
+        "psi": 0.10755349321908672,
+        "se": 0.06069174880726376,
+        "n": 20,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.5790233273699619,
+      "placebo_artefact_share": 0.9295438320853436,
+      "continent": "Europe"
+    },
+    "IDN": {
+      "n_obs": 231,
+      "n_units": 33,
+      "unit_year_fe": {
+        "psi": 0.09468980158566233,
+        "se": 0.035314904890258535,
+        "p": 0.00797551416289588
+      },
+      "growth_yearfe": {
+        "psi": 0.01747513860180016,
+        "se": 0.012640865470489615,
+        "p": 0.1684533987309027,
+        "n": 198
+      },
+      "per_unit_growth_corr_median": -0.0772027861933751,
+      "per_unit_growth_corr_pos_share": 0.2727272727272727,
+      "long_diff": {
+        "psi": 0.13030119259580972,
+        "se": 0.06624488566497197,
+        "n": 33,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.35512734441551735,
+      "placebo_artefact_share": 0.9376646201016304,
+      "continent": "Asia"
+    },
+    "IND": {
+      "n_obs": 221,
+      "n_units": 32,
+      "unit_year_fe": {
+        "psi": -0.048807436407278686,
+        "se": 0.06488285139560776,
+        "p": 0.4528788812322535
+      },
+      "growth_yearfe": {
+        "psi": -0.06718950120217271,
+        "se": 0.042651986697722605,
+        "p": 0.11693440125880916,
+        "n": 188
+      },
+      "per_unit_growth_corr_median": -0.1647745231139332,
+      "per_unit_growth_corr_pos_share": 0.40625,
+      "long_diff": {
+        "psi": -0.020767232237575164,
+        "se": 0.06996520962031089,
+        "n": 31,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.38094264986673304,
+      "placebo_artefact_share": 1.0748389833117236,
+      "continent": "Asia"
+    },
+    "IRN": {
+      "n_obs": 149,
+      "n_units": 30,
+      "unit_year_fe": {
+        "psi": 0.48437985733130057,
+        "se": 0.14123759671785796,
+        "p": 0.0008425145435624337
+      },
+      "growth_yearfe": {
+        "psi": 0.12402190655155329,
+        "se": 0.1427958971445915,
+        "p": 0.38693138318327347,
+        "n": 119
+      },
+      "per_unit_growth_corr_median": -0.21938105105843914,
+      "per_unit_growth_corr_pos_share": 0.4,
+      "long_diff": {
+        "psi": 0.7437637372534567,
+        "se": 0.13590912978923414,
+        "n": 29,
+        "span": "2013-2017"
+      },
+      "placebo_unit_fe_mean": 0.7742111316779047,
+      "placebo_artefact_share": 0.8329340827746188,
+      "continent": "Asia"
+    },
+    "ITA": {
+      "n_obs": 140,
+      "n_units": 20,
+      "unit_year_fe": {
+        "psi": 0.25465013886143506,
+        "se": 0.09828150725385174,
+        "p": 0.010830554058436803
+      },
+      "growth_yearfe": {
+        "psi": 0.03483699235415474,
+        "se": 0.048506144147399094,
+        "p": 0.4741178105878858,
+        "n": 120
+      },
+      "per_unit_growth_corr_median": -0.1658733739950531,
+      "per_unit_growth_corr_pos_share": 0.0,
+      "long_diff": {
+        "psi": 0.32976547302900283,
+        "se": 0.1289036469750738,
+        "n": 20,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 1.6316876084356597,
+      "placebo_artefact_share": 0.949340763555084,
+      "continent": "Europe"
+    },
+    "JPN": {
+      "n_obs": 235,
+      "n_units": 47,
+      "unit_year_fe": {
+        "psi": -0.005352714190301452,
+        "se": 0.019663662956186944,
+        "p": 0.7857647608513285
+      },
+      "growth_yearfe": {
+        "psi": 0.006601739677466869,
+        "se": 0.01938085994273921,
+        "p": 0.733771412445539,
+        "n": 188
+      },
+      "per_unit_growth_corr_median": 0.5646116915980979,
+      "per_unit_growth_corr_pos_share": 0.851063829787234,
+      "long_diff": {
+        "psi": -0.00689505655685899,
+        "se": 0.035351171708512166,
+        "n": 47,
+        "span": "2013-2017"
+      },
+      "placebo_unit_fe_mean": 0.08127336205571367,
+      "placebo_artefact_share": 1.0599826006674078,
+      "continent": "Asia"
+    },
+    "KAZ": {
+      "n_obs": 98,
+      "n_units": 14,
+      "unit_year_fe": {
+        "psi": 0.08118334290310329,
+        "se": 0.03901600058793973,
+        "p": 0.04078026815537328
+      },
+      "growth_yearfe": {
+        "psi": -0.00580485035312225,
+        "se": 0.019030440375560124,
+        "p": 0.7611664915108745,
+        "n": 84
+      },
+      "per_unit_growth_corr_median": 0.05683038517786935,
+      "per_unit_growth_corr_pos_share": 0.5714285714285714,
+      "long_diff": {
+        "psi": 0.15767987214456686,
+        "se": 0.07160905177460046,
+        "n": 14,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": -0.012996230638035943,
+      "placebo_artefact_share": -0.24717081138616973,
+      "continent": "Asia"
+    },
+    "KEN": {
+      "n_obs": 235,
+      "n_units": 47,
+      "unit_year_fe": {
+        "psi": -0.02755249919862162,
+        "se": 0.04834435737592347,
+        "p": 0.5694297857591168
+      },
+      "growth_yearfe": {
+        "psi": -0.015751884117716695,
+        "se": 0.027944528635445668,
+        "p": 0.5736592882651343,
+        "n": 188
+      },
+      "per_unit_growth_corr_median": -0.03878992945630341,
+      "per_unit_growth_corr_pos_share": 0.44680851063829785,
+      "long_diff": {
+        "psi": -0.011990530386417675,
+        "se": 0.06560565625277126,
+        "n": 47,
+        "span": "2013-2017"
+      },
+      "placebo_unit_fe_mean": 0.22334239764110672,
+      "placebo_artefact_share": 1.0268477556876883,
+      "continent": "Africa"
+    },
+    "KGZ": {
+      "n_obs": 42,
+      "n_units": 6,
+      "unit_year_fe": {
+        "psi": -0.36638968356288865,
+        "se": 0.13067442336858906,
+        "p": 0.008914931311333474
+      },
+      "growth_yearfe": {
+        "psi": -0.2958529628361782,
+        "se": 0.12956499772127053,
+        "p": 0.029916555144289703,
+        "n": 36
+      },
+      "per_unit_growth_corr_median": -0.2721959627375894,
+      "per_unit_growth_corr_pos_share": 0.16666666666666666,
+      "long_diff": {
+        "psi": -0.12773155255379195,
+        "se": 0.20083224553488435,
+        "n": 6,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.1473963084468215,
+      "placebo_artefact_share": 1.389618221189028,
+      "continent": "Asia"
+    },
+    "KOR": {
+      "n_obs": 110,
+      "n_units": 16,
+      "unit_year_fe": {
+        "psi": 0.2401741632879289,
+        "se": 0.1719615845812611,
+        "p": 0.1660646813534683
+      },
+      "growth_yearfe": {
+        "psi": 0.16357625398440506,
+        "se": 0.05597279884415103,
+        "p": 0.004425059084020466,
+        "n": 94
+      },
+      "per_unit_growth_corr_median": -0.23688864197970172,
+      "per_unit_growth_corr_pos_share": 0.25,
+      "long_diff": {
+        "psi": 0.07256303878900927,
+        "se": 0.34580499454052205,
+        "n": 15,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.49510276054234625,
+      "placebo_artefact_share": 0.9067730283333609,
+      "continent": "Asia"
+    },
+    "LKA": {
+      "n_obs": 63,
+      "n_units": 9,
+      "unit_year_fe": {
+        "psi": 0.2913176254558665,
+        "se": 0.08765576686692031,
+        "p": 0.0017287221121837781
+      },
+      "growth_yearfe": {
+        "psi": 0.06528496581466042,
+        "se": 0.05729433080072439,
+        "p": 0.2602828021487671,
+        "n": 54
+      },
+      "per_unit_growth_corr_median": -0.22095245830475557,
+      "per_unit_growth_corr_pos_share": 0.3333333333333333,
+      "long_diff": {
+        "psi": 0.5552063378298703,
+        "se": 0.21328188405640686,
+        "n": 9,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.3296683205982419,
+      "placebo_artefact_share": 0.9433020053106546,
+      "continent": "Asia"
+    },
+    "LTU": {
+      "n_obs": 60,
+      "n_units": 10,
+      "unit_year_fe": {
+        "psi": 0.03174767453107878,
+        "se": 0.05576392580350922,
+        "p": 0.5720322461655853
+      },
+      "growth_yearfe": {
+        "psi": 0.05682081887079244,
+        "se": 0.035296163937052365,
+        "p": 0.11458710396729099,
+        "n": 50
+      },
+      "per_unit_growth_corr_median": -0.5570190735276475,
+      "per_unit_growth_corr_pos_share": 0.1,
+      "long_diff": {
+        "psi": 0.042934347526627614,
+        "se": 0.06318545489837016,
+        "n": 10,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": 0.18155013172284604,
+      "placebo_artefact_share": 0.9461716048338756,
+      "continent": "Europe"
+    },
+    "LVA": {
+      "n_obs": 30,
+      "n_units": 5,
+      "unit_year_fe": {
+        "psi": 0.18703702428502536,
+        "se": 0.12773654585531943,
+        "p": 0.15947838771623846
+      },
+      "growth_yearfe": {
+        "psi": 0.09297012203022566,
+        "se": 0.06297188927617955,
+        "p": 0.1562255562600161,
+        "n": 25
+      },
+      "per_unit_growth_corr_median": 0.2995265606346131,
+      "per_unit_growth_corr_pos_share": 0.8,
+      "long_diff": {
+        "psi": 0.13510892153707577,
+        "se": 0.19324538200116187,
+        "n": 5,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": 0.2848788468253909,
+      "placebo_artefact_share": 0.929945992511474,
+      "continent": "Europe"
+    },
+    "MAR": {
+      "n_obs": 77,
+      "n_units": 11,
+      "unit_year_fe": {
+        "psi": -0.045372699310586954,
+        "se": 0.4255696557910492,
+        "p": 0.9154550144248383
+      },
+      "growth_yearfe": {
+        "psi": 0.12045413905421078,
+        "se": 0.17495548263009053,
+        "p": 0.49384608472249436,
+        "n": 66
+      },
+      "per_unit_growth_corr_median": 0.15514744487004925,
+      "per_unit_growth_corr_pos_share": 0.7272727272727273,
+      "long_diff": {
+        "psi": 0.11504507400834058,
+        "se": 0.45827863691418386,
+        "n": 11,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.4922622399009962,
+      "placebo_artefact_share": 0.9986101596340189,
+      "continent": "Africa"
+    },
+    "MEX": {
+      "n_obs": 224,
+      "n_units": 32,
+      "unit_year_fe": {
+        "psi": 0.25258317009535447,
+        "se": 0.22139371821045803,
+        "p": 0.255395517916682
+      },
+      "growth_yearfe": {
+        "psi": -0.031095393917982408,
+        "se": 0.06055279092399937,
+        "p": 0.6081966251816748,
+        "n": 192
+      },
+      "per_unit_growth_corr_median": -0.27616235204754636,
+      "per_unit_growth_corr_pos_share": 0.3125,
+      "long_diff": {
+        "psi": 0.18953105941699733,
+        "se": 0.2526176148566851,
+        "n": 32,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.15935311224907558,
+      "placebo_artefact_share": 0.4850259124414939,
+      "continent": "Americas"
+    },
+    "MKD": {
+      "n_obs": 56,
+      "n_units": 8,
+      "unit_year_fe": {
+        "psi": 0.0019992047319373645,
+        "se": 0.09357180023249927,
+        "p": 0.9830577679102603
+      },
+      "growth_yearfe": {
+        "psi": 0.11660738435698194,
+        "se": 0.04943347527607475,
+        "p": 0.02317721873177292,
+        "n": 48
+      },
+      "per_unit_growth_corr_median": 0.019687811330597216,
+      "per_unit_growth_corr_pos_share": 0.5,
+      "long_diff": {
+        "psi": 0.026385144520027493,
+        "se": 0.11670586546788439,
+        "n": 8,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.3114467319335569,
+      "placebo_artefact_share": 0.9939494234854366,
+      "continent": "Europe"
+    },
+    "MNG": {
+      "n_obs": 154,
+      "n_units": 22,
+      "unit_year_fe": {
+        "psi": -0.0021816304133655405,
+        "se": 0.043950143317314894,
+        "p": 0.9604894915236484
+      },
+      "growth_yearfe": {
+        "psi": 0.0020538834876660706,
+        "se": 0.041337939682945725,
+        "p": 0.9604525600895522,
+        "n": 132
+      },
+      "per_unit_growth_corr_median": -0.17070287846144375,
+      "per_unit_growth_corr_pos_share": 0.4090909090909091,
+      "long_diff": {
+        "psi": 0.004449822075326924,
+        "se": 0.0961743154850012,
+        "n": 22,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.10635093562518196,
+      "placebo_artefact_share": 1.0150586633369372,
+      "continent": "Asia"
+    },
+    "MOZ": {
+      "n_obs": 77,
+      "n_units": 11,
+      "unit_year_fe": {
+        "psi": 0.21840877345611914,
+        "se": 0.23550338257739714,
+        "p": 0.35749088639549775
+      },
+      "growth_yearfe": {
+        "psi": 0.23245224302482786,
+        "se": 0.08503981800854657,
+        "p": 0.008259290910518802,
+        "n": 66
+      },
+      "per_unit_growth_corr_median": 0.49391917799721197,
+      "per_unit_growth_corr_pos_share": 0.8181818181818182,
+      "long_diff": {
+        "psi": 0.4259747791590719,
+        "se": 0.35072410715895114,
+        "n": 11,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.5005641264575894,
+      "placebo_artefact_share": 0.8620750444962657,
+      "continent": "Africa"
+    },
+    "MYS": {
+      "n_obs": 105,
+      "n_units": 15,
+      "unit_year_fe": {
+        "psi": 0.008212242047846693,
+        "se": 0.009301026327947154,
+        "p": 0.37981921602655655
+      },
+      "growth_yearfe": {
+        "psi": 0.016831124538036153,
+        "se": 0.005090267293428873,
+        "p": 0.00139711660872055,
+        "n": 90
+      },
+      "per_unit_growth_corr_median": 0.27974519912877005,
+      "per_unit_growth_corr_pos_share": 0.7333333333333333,
+      "long_diff": {
+        "psi": -0.002486963585489055,
+        "se": 0.008553332819168346,
+        "n": 15,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.26022700075638633,
+      "placebo_artefact_share": 0.9816059680187048,
+      "continent": "Asia"
+    },
+    "NGA": {
+      "n_obs": 110,
+      "n_units": 22,
+      "unit_year_fe": {
+        "psi": -0.07131768391125513,
+        "se": 0.050463990631760706,
+        "p": 0.16132480854018727
+      },
+      "growth_yearfe": {
+        "psi": -0.05014079135906254,
+        "se": 0.046221708455048985,
+        "p": 0.2811560971423739,
+        "n": 88
+      },
+      "per_unit_growth_corr_median": 0.48930862796524405,
+      "per_unit_growth_corr_pos_share": 0.7727272727272727,
+      "long_diff": {
+        "psi": -0.05865155885903446,
+        "se": 0.043516453349135016,
+        "n": 22,
+        "span": "2013-2017"
+      },
+      "placebo_unit_fe_mean": 0.0041721087599034526,
+      "placebo_artefact_share": -0.09700456724122526,
+      "continent": "Africa"
+    },
+    "NLD": {
+      "n_obs": 84,
+      "n_units": 12,
+      "unit_year_fe": {
+        "psi": -0.009736175028577295,
+        "se": 0.05054436141057026,
+        "p": 0.847852203860223
+      },
+      "growth_yearfe": {
+        "psi": -0.021788237018148457,
+        "se": 0.0231867845859986,
+        "p": 0.35085894904711834,
+        "n": 72
+      },
+      "per_unit_growth_corr_median": -0.13516517322319974,
+      "per_unit_growth_corr_pos_share": 0.25,
+      "long_diff": {
+        "psi": 0.06723710260803684,
+        "se": 0.1092149293430736,
+        "n": 12,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": -0.12245026248861464,
+      "placebo_artefact_share": 0.9304675801392388,
+      "continent": "Europe"
+    },
+    "NOR": {
+      "n_obs": 112,
+      "n_units": 19,
+      "unit_year_fe": {
+        "psi": 0.02596738493721213,
+        "se": 0.022170319146022972,
+        "p": 0.24468898628085922
+      },
+      "growth_yearfe": {
+        "psi": -0.012539876964712201,
+        "se": 0.011259654404199978,
+        "p": 0.26847538697820594,
+        "n": 93
+      },
+      "per_unit_growth_corr_median": 0.270720837338272,
+      "per_unit_growth_corr_pos_share": 0.8421052631578947,
+      "long_diff": {
+        "psi": -0.3766240285964169,
+        "se": 0.14436709170998469,
+        "n": 17,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": 0.15771094694349325,
+      "placebo_artefact_share": 0.9354829759882264,
+      "continent": "Europe"
+    },
+    "NZL": {
+      "n_obs": 105,
+      "n_units": 15,
+      "unit_year_fe": {
+        "psi": 0.5573141428994409,
+        "se": 0.15959952468049368,
+        "p": 0.0007710902012039167
+      },
+      "growth_yearfe": {
+        "psi": 0.17627816241279257,
+        "se": 0.04625463656984508,
+        "p": 0.00026468369217269583,
+        "n": 90
+      },
+      "per_unit_growth_corr_median": -0.1109571984149901,
+      "per_unit_growth_corr_pos_share": 0.4666666666666667,
+      "long_diff": {
+        "psi": 0.7023376463267574,
+        "se": 0.18785367603943237,
+        "n": 15,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.21794379238520273,
+      "placebo_artefact_share": 0.34352169973004315,
+      "continent": "Oceania"
+    },
+    "PAN": {
+      "n_obs": 69,
+      "n_units": 10,
+      "unit_year_fe": {
+        "psi": -0.15742494509999652,
+        "se": 0.20939065117728317,
+        "p": 0.4555463921871783
+      },
+      "growth_yearfe": {
+        "psi": -0.02981618376505523,
+        "se": 0.07155642389779483,
+        "p": 0.6786270005067094,
+        "n": 59
+      },
+      "per_unit_growth_corr_median": -0.032318139205596265,
+      "per_unit_growth_corr_pos_share": 0.4,
+      "long_diff": {
+        "psi": -0.3937466946180009,
+        "se": 0.4282173406846434,
+        "n": 9,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.3710131030584059,
+      "placebo_artefact_share": 1.078839425550674,
+      "continent": "Americas"
+    },
+    "PER": {
+      "n_obs": 168,
+      "n_units": 24,
+      "unit_year_fe": {
+        "psi": 0.21530041729000007,
+        "se": 0.2943737864536963,
+        "p": 0.4657934851125538
+      },
+      "growth_yearfe": {
+        "psi": 0.1028217301136099,
+        "se": 0.08017257669023364,
+        "p": 0.20183128849992027,
+        "n": 144
+      },
+      "per_unit_growth_corr_median": 0.22538886338490433,
+      "per_unit_growth_corr_pos_share": 0.625,
+      "long_diff": {
+        "psi": 0.4169614822783257,
+        "se": 0.6519078156696921,
+        "n": 24,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.6117507106466283,
+      "placebo_artefact_share": 0.901904681640294,
+      "continent": "Americas"
+    },
+    "PHL": {
+      "n_obs": 119,
+      "n_units": 17,
+      "unit_year_fe": {
+        "psi": 0.19114863898521808,
+        "se": 0.09455414289460229,
+        "p": 0.046032939357322666
+      },
+      "growth_yearfe": {
+        "psi": -0.1386343076158644,
+        "se": 0.05302186816372544,
+        "p": 0.01038739246947018,
+        "n": 102
+      },
+      "per_unit_growth_corr_median": -0.3866717021926288,
+      "per_unit_growth_corr_pos_share": 0.4117647058823529,
+      "long_diff": {
+        "psi": 0.17766348326338335,
+        "se": 0.12333037907338981,
+        "n": 17,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.7305738921678953,
+      "placebo_artefact_share": 0.9504891408421939,
+      "continent": "Asia"
+    },
+    "POL": {
+      "n_obs": 112,
+      "n_units": 16,
+      "unit_year_fe": {
+        "psi": -0.0726482266524164,
+        "se": 0.05233860764243017,
+        "p": 0.16858897302557763
+      },
+      "growth_yearfe": {
+        "psi": -0.027701058253507937,
+        "se": 0.02110563540488687,
+        "p": 0.19272758369432053,
+        "n": 96
+      },
+      "per_unit_growth_corr_median": -0.3367289438965436,
+      "per_unit_growth_corr_pos_share": 0.125,
+      "long_diff": {
+        "psi": -0.14504142447028012,
+        "se": 0.07703768372731788,
+        "n": 16,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.527172295857012,
+      "placebo_artefact_share": 1.0353200067359294,
+      "continent": "Europe"
+    },
+    "PRT": {
+      "n_obs": 160,
+      "n_units": 25,
+      "unit_year_fe": {
+        "psi": -0.09348302717126387,
+        "se": 0.08842591599629092,
+        "p": 0.2924158605867464
+      },
+      "growth_yearfe": {
+        "psi": -0.05664151823855871,
+        "se": 0.04363458557656937,
+        "p": 0.19659135745766143,
+        "n": 135
+      },
+      "per_unit_growth_corr_median": -0.06813616288250895,
+      "per_unit_growth_corr_pos_share": 0.4,
+      "long_diff": {
+        "psi": -0.06971073519709825,
+        "se": 0.11958418389192423,
+        "n": 20,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.8353917399295392,
+      "placebo_artefact_share": 0.9749757277933793,
+      "continent": "Europe"
+    },
+    "PRY": {
+      "n_obs": 47,
+      "n_units": 7,
+      "unit_year_fe": {
+        "psi": 0.37202576710699115,
+        "se": 0.3815393025143692,
+        "p": 0.3366217249387198
+      },
+      "growth_yearfe": {
+        "psi": 0.06952782825964204,
+        "se": 0.42462645489048956,
+        "p": 0.8709354929387456,
+        "n": 40
+      },
+      "per_unit_growth_corr_median": 0.09613098551944183,
+      "per_unit_growth_corr_pos_share": 0.7142857142857143,
+      "long_diff": {
+        "psi": 0.2967739551085656,
+        "se": 0.27376765039613576,
+        "n": 6,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.37801385176938396,
+      "placebo_artefact_share": 0.7858199684261782,
+      "continent": "Americas"
+    },
+    "ROU": {
+      "n_obs": 252,
+      "n_units": 42,
+      "unit_year_fe": {
+        "psi": 0.08870721547426112,
+        "se": 0.05446589171877941,
+        "p": 0.10492521061617244
+      },
+      "growth_yearfe": {
+        "psi": 0.033639905322978295,
+        "se": 0.03537639882173285,
+        "p": 0.3427733827390771,
+        "n": 210
+      },
+      "per_unit_growth_corr_median": -0.24570140792885775,
+      "per_unit_growth_corr_pos_share": 0.2857142857142857,
+      "long_diff": {
+        "psi": -0.03572650723554932,
+        "se": 0.07387657207022903,
+        "n": 42,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": 0.711350901151168,
+      "placebo_artefact_share": 0.9702396818882648,
+      "continent": "Europe"
+    },
+    "RUS": {
+      "n_obs": 553,
+      "n_units": 79,
+      "unit_year_fe": {
+        "psi": 0.03700399177116151,
+        "se": 0.022220274823512205,
+        "p": 0.09651847423060333
+      },
+      "growth_yearfe": {
+        "psi": 0.01639993857932973,
+        "se": 0.016614720986605623,
+        "p": 0.3241180947435338,
+        "n": 474
+      },
+      "per_unit_growth_corr_median": 0.10956497969941115,
+      "per_unit_growth_corr_pos_share": 0.6075949367088608,
+      "long_diff": {
+        "psi": 0.09853181779467123,
+        "se": 0.03502086832215669,
+        "n": 79,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.06817363319234482,
+      "placebo_artefact_share": 0.7156269431696055,
+      "continent": "Europe"
+    },
+    "SRB": {
+      "n_obs": 150,
+      "n_units": 25,
+      "unit_year_fe": {
+        "psi": 0.03559937917698602,
+        "se": 0.06093877580560447,
+        "p": 0.5602031906345131
+      },
+      "growth_yearfe": {
+        "psi": 0.0545076041608316,
+        "se": 0.04043410169102558,
+        "p": 0.18019951315152327,
+        "n": 125
+      },
+      "per_unit_growth_corr_median": 0.14207782498132093,
+      "per_unit_growth_corr_pos_share": 0.6,
+      "long_diff": {
+        "psi": 0.019749144888966258,
+        "se": 0.0742210918739934,
+        "n": 25,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": 0.245728870162395,
+      "placebo_artefact_share": 0.9544656694406213,
+      "continent": "Europe"
+    },
+    "SVK": {
+      "n_obs": 56,
+      "n_units": 8,
+      "unit_year_fe": {
+        "psi": -0.21417240239283092,
+        "se": 0.09634566978645141,
+        "p": 0.031791625662301426
+      },
+      "growth_yearfe": {
+        "psi": -0.08881101725963786,
+        "se": 0.06299611680935417,
+        "p": 0.16614400150192088,
+        "n": 48
+      },
+      "per_unit_growth_corr_median": -0.19276256869080854,
+      "per_unit_growth_corr_pos_share": 0.25,
+      "long_diff": {
+        "psi": -0.3861495781989869,
+        "se": 0.11925981828439196,
+        "n": 8,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.5975970519052787,
+      "placebo_artefact_share": 1.0954285637247452,
+      "continent": "Europe"
+    },
+    "SVN": {
+      "n_obs": 84,
+      "n_units": 12,
+      "unit_year_fe": {
+        "psi": -0.08122140304403719,
+        "se": 0.12376002835041502,
+        "p": 0.5139597349344358
+      },
+      "growth_yearfe": {
+        "psi": -0.01927506673002582,
+        "se": 0.048247864939718256,
+        "p": 0.6908338339808435,
+        "n": 72
+      },
+      "per_unit_growth_corr_median": -0.3008406714317211,
+      "per_unit_growth_corr_pos_share": 0.16666666666666666,
+      "long_diff": {
+        "psi": -0.04042464924882477,
+        "se": 0.13584285347736483,
+        "n": 12,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.9575505435107514,
+      "placebo_artefact_share": 1.026950379453171,
+      "continent": "Europe"
+    },
+    "SWE": {
+      "n_obs": 126,
+      "n_units": 21,
+      "unit_year_fe": {
+        "psi": -0.019661495053680145,
+        "se": 0.02306613642999675,
+        "p": 0.3960514544646552
+      },
+      "growth_yearfe": {
+        "psi": 0.022872436969095584,
+        "se": 0.013925841536039348,
+        "p": 0.10367045116929852,
+        "n": 105
+      },
+      "per_unit_growth_corr_median": 0.39825802671969357,
+      "per_unit_growth_corr_pos_share": 0.7142857142857143,
+      "long_diff": {
+        "psi": -0.12108010498286174,
+        "se": 0.07832637430905391,
+        "n": 21,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": 0.05388843787941432,
+      "placebo_artefact_share": 1.0936894978408642,
+      "continent": "Europe"
+    },
+    "THA": {
+      "n_obs": 479,
+      "n_units": 77,
+      "unit_year_fe": {
+        "psi": -0.07661183161129359,
+        "se": 0.06676426945828268,
+        "p": 0.2518705999816917
+      },
+      "growth_yearfe": {
+        "psi": 0.043265229987214215,
+        "se": 0.04610165792836268,
+        "p": 0.34857410344946094,
+        "n": 402
+      },
+      "per_unit_growth_corr_median": 0.15861455822082574,
+      "per_unit_growth_corr_pos_share": 0.5974025974025974,
+      "long_diff": {
+        "psi": -0.09150253439106087,
+        "se": 0.08953583257408951,
+        "n": 18,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.2137619481421251,
+      "placebo_artefact_share": 1.0717718447121647,
+      "continent": "Asia"
+    },
+    "TUR": {
+      "n_obs": 567,
+      "n_units": 81,
+      "unit_year_fe": {
+        "psi": 0.021169540689166853,
+        "se": 0.05351932963238223,
+        "p": 0.6926135497137982
+      },
+      "growth_yearfe": {
+        "psi": 0.022518420182078676,
+        "se": 0.030406552644634197,
+        "p": 0.459312286153958,
+        "n": 486
+      },
+      "per_unit_growth_corr_median": 0.323682794677964,
+      "per_unit_growth_corr_pos_share": 0.7654320987654321,
+      "long_diff": {
+        "psi": 0.08025246739342347,
+        "se": 0.09170580918947582,
+        "n": 81,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.3857016290454414,
+      "placebo_artefact_share": 0.9940545022057674,
+      "continent": "?"
+    },
+    "UKR": {
+      "n_obs": 161,
+      "n_units": 23,
+      "unit_year_fe": {
+        "psi": 0.8801521707916002,
+        "se": 0.46670556240724864,
+        "p": 0.061524870589888314
+      },
+      "growth_yearfe": {
+        "psi": 0.3538977098399331,
+        "se": 0.25968907119655343,
+        "p": 0.17529157135634854,
+        "n": 138
+      },
+      "per_unit_growth_corr_median": -0.17637364491370452,
+      "per_unit_growth_corr_pos_share": 0.391304347826087,
+      "long_diff": {
+        "psi": 1.2114405687201424,
+        "se": 0.474067202898608,
+        "n": 23,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.2213431289351117,
+      "placebo_artefact_share": 0.39218152544227924,
+      "continent": "Europe"
+    },
+    "USA": {
+      "n_obs": 357,
+      "n_units": 51,
+      "unit_year_fe": {
+        "psi": 0.014520075249405939,
+        "se": 0.0385037058764003,
+        "p": 0.7063604731354318
+      },
+      "growth_yearfe": {
+        "psi": 0.04708399261710685,
+        "se": 0.014831265996476354,
+        "p": 0.001656638484568429,
+        "n": 306
+      },
+      "per_unit_growth_corr_median": -0.11181208656707758,
+      "per_unit_growth_corr_pos_share": 0.47058823529411764,
+      "long_diff": {
+        "psi": 0.028270288891357062,
+        "se": 0.1029767862349804,
+        "n": 51,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": -0.05234924915438647,
+      "placebo_artefact_share": 1.362134628521279,
+      "continent": "Americas"
+    },
+    "UZB": {
+      "n_obs": 98,
+      "n_units": 14,
+      "unit_year_fe": {
+        "psi": 0.12570551221994192,
+        "se": 0.11142208459024545,
+        "p": 0.26274183076901636
+      },
+      "growth_yearfe": {
+        "psi": 0.06174388820492459,
+        "se": 0.06331328988562368,
+        "p": 0.3325088948856103,
+        "n": 84
+      },
+      "per_unit_growth_corr_median": -0.06832679483738534,
+      "per_unit_growth_corr_pos_share": 0.2857142857142857,
+      "long_diff": {
+        "psi": 0.1660665649369165,
+        "se": 0.12125543811274224,
+        "n": 14,
+        "span": "2013-2019"
+      },
+      "placebo_unit_fe_mean": 0.019770769418187683,
+      "placebo_artefact_share": 0.1512790283072873,
+      "continent": "Asia"
+    },
+    "VNM": {
+      "n_obs": 378,
+      "n_units": 63,
+      "unit_year_fe": {
+        "psi": 0.06398265019388952,
+        "se": 0.06436089334553621,
+        "p": 0.32094077876955507
+      },
+      "growth_yearfe": {
+        "psi": 0.01134978623099774,
+        "se": 0.020268509886145248,
+        "p": 0.5759046459441506,
+        "n": 315
+      },
+      "per_unit_growth_corr_median": -0.008208796592253279,
+      "per_unit_growth_corr_pos_share": 0.47619047619047616,
+      "long_diff": {
+        "psi": 0.08189971874671129,
+        "se": 0.0938930740628923,
+        "n": 63,
+        "span": "2013-2018"
+      },
+      "placebo_unit_fe_mean": 0.40734411821528627,
+      "placebo_artefact_share": 0.9749395990288955,
+      "continent": "Asia"
+    },
+    "ZAF": {
+      "n_obs": 36,
+      "n_units": 9,
+      "unit_year_fe": {
+        "psi": -0.054365418709217454,
+        "se": 0.06777504247298699,
+        "p": 0.43067960305242603
+      },
+      "growth_yearfe": {
+        "psi": -0.12087610848798706,
+        "se": 0.16649446203537935,
+        "p": 0.4751583144567961,
+        "n": 27
+      },
+      "per_unit_growth_corr_median": -0.14766461593815408,
+      "per_unit_growth_corr_pos_share": 0.4444444444444444,
+      "long_diff": {
+        "psi": 0.06024125146476056,
+        "se": 0.1260770571159599,
+        "n": 9,
+        "span": "2013-2016"
+      },
+      "placebo_unit_fe_mean": -1.0096864161174313,
+      "placebo_artefact_share": 0.9644711934828188,
+      "continent": "?"
+    }
+  },
+  "ranking_growth": [
+    {
+      "iso3": "KGZ",
+      "growth_psi": -0.2959,
+      "n_units": 6,
+      "placebo_artefact_share": 1.39,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "PHL",
+      "growth_psi": -0.1386,
+      "n_units": 17,
+      "placebo_artefact_share": 0.95,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "ZAF",
+      "growth_psi": -0.1209,
+      "n_units": 9,
+      "placebo_artefact_share": 0.964,
+      "continent": "?"
+    },
+    {
+      "iso3": "ALB",
+      "growth_psi": -0.0891,
+      "n_units": 12,
+      "placebo_artefact_share": 1.875,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "SVK",
+      "growth_psi": -0.0888,
+      "n_units": 8,
+      "placebo_artefact_share": 1.095,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "IND",
+      "growth_psi": -0.0672,
+      "n_units": 32,
+      "placebo_artefact_share": 1.075,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "BLR",
+      "growth_psi": -0.065,
+      "n_units": 6,
+      "placebo_artefact_share": 1.051,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "PRT",
+      "growth_psi": -0.0566,
+      "n_units": 25,
+      "placebo_artefact_share": 0.975,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "ECU",
+      "growth_psi": -0.0519,
+      "n_units": 24,
+      "placebo_artefact_share": 0.97,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "NGA",
+      "growth_psi": -0.0501,
+      "n_units": 22,
+      "placebo_artefact_share": -0.097,
+      "continent": "Africa"
+    },
+    {
+      "iso3": "ESP",
+      "growth_psi": -0.0425,
+      "n_units": 18,
+      "placebo_artefact_share": 0.985,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "MEX",
+      "growth_psi": -0.0311,
+      "n_units": 32,
+      "placebo_artefact_share": 0.485,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "CHE",
+      "growth_psi": -0.0304,
+      "n_units": 26,
+      "placebo_artefact_share": 1.06,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "PAN",
+      "growth_psi": -0.0298,
+      "n_units": 10,
+      "placebo_artefact_share": 1.079,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "POL",
+      "growth_psi": -0.0277,
+      "n_units": 16,
+      "placebo_artefact_share": 1.035,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "HRV",
+      "growth_psi": -0.0233,
+      "n_units": 21,
+      "placebo_artefact_share": 1.123,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "DEU",
+      "growth_psi": -0.022,
+      "n_units": 16,
+      "placebo_artefact_share": 0.964,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "NLD",
+      "growth_psi": -0.0218,
+      "n_units": 12,
+      "placebo_artefact_share": 0.93,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "SVN",
+      "growth_psi": -0.0193,
+      "n_units": 12,
+      "placebo_artefact_share": 1.027,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "KEN",
+      "growth_psi": -0.0158,
+      "n_units": 47,
+      "placebo_artefact_share": 1.027,
+      "continent": "Africa"
+    },
+    {
+      "iso3": "NOR",
+      "growth_psi": -0.0125,
+      "n_units": 19,
+      "placebo_artefact_share": 0.935,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "FRA",
+      "growth_psi": -0.0108,
+      "n_units": 13,
+      "placebo_artefact_share": 0.747,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "EST",
+      "growth_psi": -0.0088,
+      "n_units": 15,
+      "placebo_artefact_share": 0.858,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "KAZ",
+      "growth_psi": -0.0058,
+      "n_units": 14,
+      "placebo_artefact_share": -0.247,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "MNG",
+      "growth_psi": 0.0021,
+      "n_units": 22,
+      "placebo_artefact_share": 1.015,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "BRA",
+      "growth_psi": 0.003,
+      "n_units": 23,
+      "placebo_artefact_share": 1.183,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "JPN",
+      "growth_psi": 0.0066,
+      "n_units": 47,
+      "placebo_artefact_share": 1.06,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "CAN",
+      "growth_psi": 0.009,
+      "n_units": 12,
+      "placebo_artefact_share": -3.466,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "VNM",
+      "growth_psi": 0.0113,
+      "n_units": 63,
+      "placebo_artefact_share": 0.975,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "AUT",
+      "growth_psi": 0.0116,
+      "n_units": 9,
+      "placebo_artefact_share": 1.009,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "RUS",
+      "growth_psi": 0.0164,
+      "n_units": 79,
+      "placebo_artefact_share": 0.716,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "MYS",
+      "growth_psi": 0.0168,
+      "n_units": 15,
+      "placebo_artefact_share": 0.982,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "IDN",
+      "growth_psi": 0.0175,
+      "n_units": 33,
+      "placebo_artefact_share": 0.938,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "AUS",
+      "growth_psi": 0.0197,
+      "n_units": 8,
+      "placebo_artefact_share": 0.835,
+      "continent": "Oceania"
+    },
+    {
+      "iso3": "DNK",
+      "growth_psi": 0.0208,
+      "n_units": 5,
+      "placebo_artefact_share": 0.854,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "TUR",
+      "growth_psi": 0.0225,
+      "n_units": 81,
+      "placebo_artefact_share": 0.994,
+      "continent": "?"
+    },
+    {
+      "iso3": "SWE",
+      "growth_psi": 0.0229,
+      "n_units": 21,
+      "placebo_artefact_share": 1.094,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "ROU",
+      "growth_psi": 0.0336,
+      "n_units": 42,
+      "placebo_artefact_share": 0.97,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "ITA",
+      "growth_psi": 0.0348,
+      "n_units": 20,
+      "placebo_artefact_share": 0.949,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "HUN",
+      "growth_psi": 0.0386,
+      "n_units": 20,
+      "placebo_artefact_share": 0.93,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "THA",
+      "growth_psi": 0.0433,
+      "n_units": 77,
+      "placebo_artefact_share": 1.072,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "USA",
+      "growth_psi": 0.0471,
+      "n_units": 51,
+      "placebo_artefact_share": 1.362,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "SRB",
+      "growth_psi": 0.0545,
+      "n_units": 25,
+      "placebo_artefact_share": 0.954,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "LTU",
+      "growth_psi": 0.0568,
+      "n_units": 10,
+      "placebo_artefact_share": 0.946,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "CZE",
+      "growth_psi": 0.0578,
+      "n_units": 14,
+      "placebo_artefact_share": 0.934,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "COL",
+      "growth_psi": 0.0593,
+      "n_units": 32,
+      "placebo_artefact_share": 0.618,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "UZB",
+      "growth_psi": 0.0617,
+      "n_units": 14,
+      "placebo_artefact_share": 0.151,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "LKA",
+      "growth_psi": 0.0653,
+      "n_units": 9,
+      "placebo_artefact_share": 0.943,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "PRY",
+      "growth_psi": 0.0695,
+      "n_units": 7,
+      "placebo_artefact_share": 0.786,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "FIN",
+      "growth_psi": 0.0738,
+      "n_units": 5,
+      "placebo_artefact_share": 0.92,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "ARG",
+      "growth_psi": 0.0837,
+      "n_units": 24,
+      "placebo_artefact_share": -0.152,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "CHL",
+      "growth_psi": 0.0882,
+      "n_units": 14,
+      "placebo_artefact_share": 0.887,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "LVA",
+      "growth_psi": 0.093,
+      "n_units": 5,
+      "placebo_artefact_share": 0.93,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "PER",
+      "growth_psi": 0.1028,
+      "n_units": 24,
+      "placebo_artefact_share": 0.902,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "MKD",
+      "growth_psi": 0.1166,
+      "n_units": 8,
+      "placebo_artefact_share": 0.994,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "MAR",
+      "growth_psi": 0.1205,
+      "n_units": 11,
+      "placebo_artefact_share": 0.999,
+      "continent": "Africa"
+    },
+    {
+      "iso3": "BGR",
+      "growth_psi": 0.1215,
+      "n_units": 28,
+      "placebo_artefact_share": 0.914,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "IRN",
+      "growth_psi": 0.124,
+      "n_units": 30,
+      "placebo_artefact_share": 0.833,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "GRC",
+      "growth_psi": 0.1322,
+      "n_units": 7,
+      "placebo_artefact_share": 1.048,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "AZE",
+      "growth_psi": 0.1483,
+      "n_units": 10,
+      "placebo_artefact_share": -0.529,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "KOR",
+      "growth_psi": 0.1636,
+      "n_units": 16,
+      "placebo_artefact_share": 0.907,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "BOL",
+      "growth_psi": 0.1675,
+      "n_units": 9,
+      "placebo_artefact_share": 0.849,
+      "continent": "Americas"
+    },
+    {
+      "iso3": "NZL",
+      "growth_psi": 0.1763,
+      "n_units": 15,
+      "placebo_artefact_share": 0.344,
+      "continent": "Oceania"
+    },
+    {
+      "iso3": "GEO",
+      "growth_psi": 0.181,
+      "n_units": 11,
+      "placebo_artefact_share": 1.068,
+      "continent": "Europe"
+    },
+    {
+      "iso3": "MOZ",
+      "growth_psi": 0.2325,
+      "n_units": 11,
+      "placebo_artefact_share": 0.862,
+      "continent": "Africa"
+    },
+    {
+      "iso3": "CHN",
+      "growth_psi": 0.3053,
+      "n_units": 31,
+      "placebo_artefact_share": 0.826,
+      "continent": "Asia"
+    },
+    {
+      "iso3": "UKR",
+      "growth_psi": 0.3539,
+      "n_units": 23,
+      "placebo_artefact_share": 0.392,
+      "continent": "Europe"
+    }
+  ],
+  "pooled": {
+    "unit_and_year_fe": {
+      "psi": 0.1072702343007627,
+      "se": 0.01394140991372747,
+      "n": 9544
+    },
+    "growth_countryyear_fe": {
+      "psi": 0.017165521770103633,
+      "se": 0.008695212650942261,
+      "n": 8076
+    }
+  },
+  "by_continent_growth": {
+    "Europe": {
+      "psi": 0.035862124831846455,
+      "se": 0.01710086465864263,
+      "n_units": 571,
+      "n": 3219
+    },
+    "Asia": {
+      "psi": 0.01247059707308479,
+      "se": 0.009992570879761988,
+      "n_units": 426,
+      "n": 2272
+    },
+    "Americas": {
+      "psi": 0.03647177135141341,
+      "se": 0.02136129442930816,
+      "n_units": 265,
+      "n": 1526
+    },
+    "Africa": {
+      "psi": -0.02276454583573184,
+      "se": 0.024148553436966258,
+      "n_units": 91,
+      "n": 408
+    },
+    "Oceania": {
+      "psi": 0.14386373777871406,
+      "se": 0.044087304469417936,
+      "n_units": 23,
+      "n": 138
+    }
+  }
+}

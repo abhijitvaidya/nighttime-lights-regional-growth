@@ -1,0 +1,120 @@
+{
+  "n_boot_requested": 999,
+  "panels": {
+    "US": {
+      "N": 3080,
+      "T": 11,
+      "design": "Two-way nonparametric bootstrap: sample fine spatial units and annual transitions independently with replacement; retain all sampled units within a transition so national common shocks remain common.",
+      "fine": {
+        "psi": 0.03594345055429132,
+        "n_boot": 999,
+        "bootstrap_se": 0.03021361687380441,
+        "ci95_percentile": [
+          -0.02112551515915495,
+          0.0954109500590834
+        ]
+      },
+      "national": {
+        "psi": 0.23887182335157617,
+        "n_boot": 999,
+        "bootstrap_se": 0.228703896022975,
+        "ci95_percentile": [
+          -0.07246880522163389,
+          0.742015976027887
+        ]
+      }
+    },
+    "BR": {
+      "N": 5442,
+      "T": 10,
+      "design": "Two-way nonparametric bootstrap: sample fine spatial units and annual transitions independently with replacement; retain all sampled units within a transition so national common shocks remain common.",
+      "fine": {
+        "psi": 0.06543064515170438,
+        "n_boot": 999,
+        "bootstrap_se": 0.029665336940127254,
+        "ci95_percentile": [
+          0.008500650040746557,
+          0.12165267811410645
+        ]
+      },
+      "national": {
+        "psi": 0.3271654828506939,
+        "n_boot": 999,
+        "bootstrap_se": 0.3407175009062104,
+        "ci95_percentile": [
+          0.049979117250389976,
+          1.342158135895015
+        ]
+      }
+    },
+    "DE": {
+      "N": 394,
+      "T": 10,
+      "design": "Two-way nonparametric bootstrap: sample fine spatial units and annual transitions independently with replacement; retain all sampled units within a transition so national common shocks remain common.",
+      "fine": {
+        "psi": 0.03717348863882449,
+        "n_boot": 999,
+        "bootstrap_se": 0.054553010754207425,
+        "ci95_percentile": [
+          -0.1164319458500553,
+          0.09615817628963838
+        ]
+      },
+      "national": {
+        "psi": 0.13482006441685326,
+        "n_boot": 999,
+        "bootstrap_se": 0.18906269222108063,
+        "ci95_percentile": [
+          -0.39485597793328925,
+          0.4150252121998436
+        ]
+      }
+    },
+    "IT": {
+      "N": 107,
+      "T": 10,
+      "design": "Two-way nonparametric bootstrap: sample fine spatial units and annual transitions independently with replacement; retain all sampled units within a transition so national common shocks remain common.",
+      "fine": {
+        "psi": 0.1342729133651827,
+        "n_boot": 999,
+        "bootstrap_se": 0.16168929411014585,
+        "ci95_percentile": [
+          -0.14084869804404548,
+          0.4989058998382678
+        ]
+      },
+      "national": {
+        "psi": 0.23869737677896063,
+        "n_boot": 999,
+        "bootstrap_se": 0.6525204295872892,
+        "ci95_percentile": [
+          -0.8322030631394096,
+          1.547092184476298
+        ]
+      }
+    },
+    "FR": {
+      "N": 101,
+      "T": 10,
+      "design": "Two-way nonparametric bootstrap: sample fine spatial units and annual transitions independently with replacement; retain all sampled units within a transition so national common shocks remain common.",
+      "fine": {
+        "psi": -0.028074874711392743,
+        "n_boot": 999,
+        "bootstrap_se": 0.05885455778928482,
+        "ci95_percentile": [
+          -0.08484012897304585,
+          0.14110235320853082
+        ]
+      },
+      "national": {
+        "psi": 0.006510340745593586,
+        "n_boot": 999,
+        "bootstrap_se": 0.49369998099552254,
+        "ci95_percentile": [
+          -0.19669423992070093,
+          1.4432315369440674
+        ]
+      }
+    }
+  }
+}

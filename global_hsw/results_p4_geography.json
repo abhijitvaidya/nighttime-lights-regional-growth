@@ -1,0 +1,38 @@
+{
+  "common_region_years": 7672,
+  "common_regions": 1176,
+  "countries": 67,
+  "log_radiance_correlation": 0.9923322567169531,
+  "only_in_gaul_panel_regions": 1,
+  "only_in_dose_panel_regions": 290,
+  "from_2013": {
+    "gaul_geometry": {
+      "psi": 0.021669639526514538,
+      "se_country": 0.013228743292450714,
+      "n": 6429,
+      "countries": 63
+    },
+    "dose_geometry": {
+      "psi": 0.02263973353416928,
+      "se_country": 0.013045917293718727,
+      "n": 6429,
+      "countries": 63
+    },
+    "annual_change_correlation": 0.9911950132007165
+  },
+  "from_2014": {
+    "gaul_geometry": {
+      "psi": 0.010966728897145273,
+      "se_country": 0.01977117121614675,
+      "n": 5275,
+      "countries": 63
+    },
+    "dose_geometry": {
+      "psi": 0.01114035939595424,
+      "se_country": 0.019389152814709085,
+      "n": 5275,
+      "countries": 63
+    },
+    "annual_change_correlation": 0.9888346531955823
+  }
+}

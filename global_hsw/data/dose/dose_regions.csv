@@ -1,0 +1,1495 @@
+iso3,GID_1,region,name_norm
+ALB,ALB.1_1,Berat,berat
+ALB,ALB.2_1,Dibër,diber
+ALB,ALB.3_1,Durrës,durres
+ALB,ALB.4_1,Elbasan,elbasan
+ALB,ALB.5_1,Fier,fier
+ALB,ALB.6_1,Gjirokastër,gjirokaster
+ALB,ALB.7_1,Korçë,korce
+ALB,ALB.8_1,Kukës,kukes
+ALB,ALB.9_1,Lezhë,lezhe
+ALB,ALB.10_1,Shkodër,shkoder
+ALB,ALB.11_1,Tiranë,tirane
+ALB,ALB.12_1,Vlorë,vlore
+ARG,ARG.1_1,Buenos Aires,buenosaires
+ARG,ARG.2_1,Catamarca,catamarca
+ARG,ARG.3_1,Chaco,chaco
+ARG,ARG.4_1,Chubut,chubut
+ARG,ARG.5_1,Ciudad de Buenos Aires,ciudaddebuenosaires
+ARG,ARG.6_1,Córdoba,cordoba
+ARG,ARG.7_1,Corrientes,corrientes
+ARG,ARG.8_1,Entre Ríos,entrerios
+ARG,ARG.9_1,Formosa,formosa
+ARG,ARG.10_1,Jujuy,jujuy
+ARG,ARG.11_1,La Pampa,lapampa
+ARG,ARG.12_1,La Rioja,larioja
+ARG,ARG.13_1,Mendoza,mendoza
+ARG,ARG.14_1,Misiones,misiones
+ARG,ARG.15_1,Neuquén,neuquen
+ARG,ARG.16_1,Río Negro,rionegro
+ARG,ARG.17_1,Salta,salta
+ARG,ARG.18_1,San Juan,sanjuan
+ARG,ARG.19_1,San Luis,sanluis
+ARG,ARG.20_1,Santa Cruz,santacruz
+ARG,ARG.21_1,Santa Fe,santafe
+ARG,ARG.22_1,Santiago del Estero,santiagodelestero
+ARG,ARG.23_1,Tierra del Fuego,tierradelfuego
+ARG,ARG.24_1,Tucumán,tucuman
+AUS,AUS.2_1,Australian Capital Territory,australiancapital
+AUS,AUS.5_1,New South Wales,newsouthwales
+AUS,AUS.6_1,Northern Territory,northern
+AUS,AUS.7_1,Queensland,queensland
+AUS,AUS.8_1,South Australia,southaustralia
+AUS,AUS.9_1,Tasmania,tasmania
+AUS,AUS.10_1,Victoria,victoria
+AUS,AUS.11_1,Western Australia,westernaustralia
+AUT,AUT.1_1,Burgenland,burgenland
+AUT,AUT.2_1,Kärnten,karnten
+AUT,AUT.3_1,Niederösterreich,niederosterreich
+AUT,AUT.4_1,Oberösterreich,oberosterreich
+AUT,AUT.5_1,Salzburg,salzburg
+AUT,AUT.6_1,Steiermark,steiermark
+AUT,AUT.7_1,Tirol,tirol
+AUT,AUT.8_1,Vorarlberg,vorarlberg
+AUT,AUT.9_1,Wien,wien
+AZE,AZE.1_1,Absheron,absheron
+AZE,AZE.2_1,Aran,aran
+AZE,AZE.3_1,Daglig-Shirvan,dagligshirvan
+AZE,AZE.4_1,Ganja-Qazakh,ganjaqazakh
+AZE,AZE.5_1,Kalbajar-Lachin,kalbajarlachin
+AZE,AZE.6_1,Lankaran,lankaran
+AZE,AZE.7_1,Nakhchivan,nakhchivan
+AZE,AZE.8_1,Quba-Khachmaz,qubakhachmaz
+AZE,AZE.9_1,Shaki-Zaqatala,shakizaqatala
+AZE,AZE.10_1,Yukhari-Karabakh,yukharikarabakh
+BEL,BEL.1_1,Région de Bruxelles-Capitale,debruxellescapitale
+BEL,BEL.2_1,Vlaams Gewest,vlaamsgewest
+BEL,BEL.3_1,Région wallonne,wallonne
+BGR,BGR.1_1,Blagoevgrad,blagoevgrad
+BGR,BGR.2_1,Burgas,burgas
+BGR,BGR.3_1,Dobrich,dobrich
+BGR,BGR.4_1,Gabrovo,gabrovo
+BGR,BGR.5_1,Grad Sofiya,gradsofiya
+BGR,BGR.6_1,Haskovo,haskovo
+BGR,BGR.7_1,Kardzhali,kardzhali
+BGR,BGR.8_1,Kyustendil,kyustendil
+BGR,BGR.9_1,Lovech,lovech
+BGR,BGR.10_1,Montana,montana
+BGR,BGR.11_1,Pazardzhik,pazardzhik
+BGR,BGR.12_1,Pernik,pernik
+BGR,BGR.13_1,Pleven,pleven
+BGR,BGR.14_1,Plovdiv,plovdiv
+BGR,BGR.15_1,Razgrad,razgrad
+BGR,BGR.16_1,Ruse,ruse
+BGR,BGR.17_1,Shumen,shumen
+BGR,BGR.18_1,Silistra,silistra
+BGR,BGR.19_1,Sliven,sliven
+BGR,BGR.20_1,Smolyan,smolyan
+BGR,BGR.21_1,Sofia,sofia
+BGR,BGR.22_1,Stara Zagora,starazagora
+BGR,BGR.23_1,Targovishte,targovishte
+BGR,BGR.24_1,Varna,varna
+BGR,BGR.25_1,Veliko Tarnovo,velikotarnovo
+BGR,BGR.26_1,Vidin,vidin
+BGR,BGR.27_1,Vratsa,vratsa
+BGR,BGR.28_1,Yambol,yambol
+BHS,BHS.21_1,New Providence,newprovidence
+BHS,BHS.98_1,Family Islands,familyislands
+BHS,BHS.99_1,Grand Bahama,grandbahama
+BIH,BIH.1_1,Brčko,brcko
+BIH,BIH.2_1,Federacija Bosna i Hercegovina,federacijabosnaihercegovina
+BIH,BIH.3_1,Repuplika Srpska,repuplikasrpska
+BLR,BLR.1_1,Brest,brest
+BLR,BLR.2_1,Homyel',homyel
+BLR,BLR.3_1,Hrodna,hrodna
+BLR,BLR.4_1,Mahilyow,mahilyow
+BLR,BLR.5_1,Minsk,minsk
+BLR,BLR.6_1,Vitsyebsk,vitsyebsk
+BOL,BOL.1_1,Chuquisaca,chuquisaca
+BOL,BOL.2_1,Cochabamba,cochabamba
+BOL,BOL.3_1,Beni,beni
+BOL,BOL.4_1,La Paz,lapaz
+BOL,BOL.5_1,Oruro,oruro
+BOL,BOL.6_1,Pando,pando
+BOL,BOL.7_1,Potosi,potosi
+BOL,BOL.8_1,Santa Cruz,santacruz
+BOL,BOL.9_1,Tarija,tarija
+BRA,BRA.1_1,Acre,acre
+BRA,BRA.2_1,Alagoas,alagoas
+BRA,BRA.3_1,Amapá,amapa
+BRA,BRA.4_1,Amazonas,amazonas
+BRA,BRA.5_1,Bahia,bahia
+BRA,BRA.6_1,Ceará,ceara
+BRA,BRA.7_1,Distrito Federal,distritofederal
+BRA,BRA.8_1,Espírito Santo,espiritosanto
+BRA,BRA.9_1,Goiás,goias
+BRA,BRA.10_1,Maranhão,maranhao
+BRA,BRA.12_1,Mato Grosso,matogrosso
+BRA,BRA.13_1,Minas Gerais,minasgerais
+BRA,BRA.14_1,Pará,para
+BRA,BRA.15_1,Paraíba,paraiba
+BRA,BRA.16_1,Paraná,parana
+BRA,BRA.17_1,Pernambuco,pernambuco
+BRA,BRA.18_1,Piauí,piaui
+BRA,BRA.22_1,Rondônia,rondonia
+BRA,BRA.23_1,Roraima,roraima
+BRA,BRA.24_1,Santa Catarina,santacatarina
+BRA,BRA.25_1,São Paulo,saopaulo
+BRA,BRA.26_1,Sergipe,sergipe
+BRA,BRA.27_1,Tocantins,tocantins
+CAN,CAN.1_1,Alberta,alberta
+CAN,CAN.2_1,British Columbia,britishcolumbia
+CAN,CAN.3_1,Manitoba,manitoba
+CAN,CAN.4_1,New Brunswick,newbrunswick
+CAN,CAN.6_1,Northwest Territories,northwestterritories
+CAN,CAN.7_1,Nova Scotia,novascotia
+CAN,CAN.8_1,Nunavut,nunavut
+CAN,CAN.9_1,Ontario,ontario
+CAN,CAN.10_1,Prince Edward Island,princeedwardisland
+CAN,CAN.11_1,Quebec,quebec
+CAN,CAN.12_1,Saskatchewan,saskatchewan
+CAN,CAN.13_1,Yukon,yukon
+CHE,CHE.1_1,Aargau,aargau
+CHE,CHE.2_1,Appenzell Ausserrhoden,appenzellausserrhoden
+CHE,CHE.3_1,Appenzell Innerrhoden,appenzellinnerrhoden
+CHE,CHE.4_1,Basel-Landschaft,basellandschaft
+CHE,CHE.5_1,Basel-Stadt,baselstadt
+CHE,CHE.6_1,Berne,berne
+CHE,CHE.7_1,Fribourg,fribourg
+CHE,CHE.8_1,Geneva,geneva
+CHE,CHE.9_1,Glarus,glarus
+CHE,CHE.10_1,Graubünden,graubunden
+CHE,CHE.11_1,Jura,jura
+CHE,CHE.12_1,Lucerne,lucerne
+CHE,CHE.13_1,Neuchâtel,neuchatel
+CHE,CHE.14_1,Nidwalden,nidwalden
+CHE,CHE.15_1,Obwalden,obwalden
+CHE,CHE.16_1,St. Gallen,stgallen
+CHE,CHE.17_1,Schaffhausen,schaffhausen
+CHE,CHE.18_1,Schwyz,schwyz
+CHE,CHE.19_1,Solothurn,solothurn
+CHE,CHE.20_1,Thurgau,thurgau
+CHE,CHE.21_1,Ticino,ticino
+CHE,CHE.22_1,Uri,uri
+CHE,CHE.23_1,Valais,valais
+CHE,CHE.24_1,Vaud,vaud
+CHE,CHE.25_1,Zug,zug
+CHE,CHE.26_1,Zurich,zurich
+CHL,CHL.1_1,Aisen Of General Carlos Ibanez Del Campo,aisenofgeneralcarlosibanezdelcampo
+CHL,CHL.2_1,Antofagasta,antofagasta
+CHL,CHL.3_1,Araucania,araucania
+CHL,CHL.4_1,Arica y Parinacota,aricayparinacota
+CHL,CHL.5_1,Atacama,atacama
+CHL,CHL.6_1,Bio Bio,biobio
+CHL,CHL.7_1,Coquimbo,coquimbo
+CHL,CHL.8_1,Bernardo O Higgins,bernardoohiggins
+CHL,CHL.9_1,Los Lagos,loslagos
+CHL,CHL.11_1,Magallanes,magallanes
+CHL,CHL.12_1,Maule,maule
+CHL,CHL.13_1,Rms Metropolitan Region,rms
+CHL,CHL.15_1,Tarapaca,tarapaca
+CHL,CHL.16_1,Valparaiso,valparaiso
+CHN,CHN.1_1,Anhui,anhui
+CHN,CHN.2_1,Beijing,beijing
+CHN,CHN.3_1,Chongqing,chongqing
+CHN,CHN.4_1,Fujian,fujian
+CHN,CHN.5_1,Gansu,gansu
+CHN,CHN.6_1,Guangdong,guangdong
+CHN,CHN.7_1,Guangxi,guangxi
+CHN,CHN.8_1,Guizhou,guizhou
+CHN,CHN.9_1,Hainan,hainan
+CHN,CHN.10_1,Hebei,hebei
+CHN,CHN.11_1,Heilongjiang,heilongjiang
+CHN,CHN.12_1,Henan,henan
+CHN,CHN.13_1,Hubei,hubei
+CHN,CHN.14_1,Hunan,hunan
+CHN,CHN.15_1,Jiangsu,jiangsu
+CHN,CHN.16_1,Jiangxi,jiangxi
+CHN,CHN.17_1,Jilin,jilin
+CHN,CHN.18_1,Liaoning,liaoning
+CHN,CHN.19_1,Inner Mongolia,innermongolia
+CHN,CHN.20_1,Ningxia,ningxia
+CHN,CHN.21_1,Qinghai,qinghai
+CHN,CHN.22_1,Shaanxi,shaanxi
+CHN,CHN.23_1,Shandong,shandong
+CHN,CHN.24_1,Shanghai,shanghai
+CHN,CHN.25_1,Shanxi,shanxi
+CHN,CHN.26_1,Sichuan,sichuan
+CHN,CHN.27_1,Tianjin,tianjin
+CHN,CHN.28_1,Xinjiang,xinjiang
+CHN,CHN.29_1,Tibet,tibet
+CHN,CHN.30_1,Yunnan,yunnan
+CHN,CHN.31_1,Zhejiang,zhejiang
+COL,COL.1_1,Amazonas,amazonas
+COL,COL.2_1,Antioquia,antioquia
+COL,COL.3_1,Arauca,arauca
+COL,COL.4_1,Atlántico,atlantico
+COL,COL.5_1,Bolívar,bolivar
+COL,COL.6_1,Boyacá,boyaca
+COL,COL.7_1,Caldas,caldas
+COL,COL.8_1,Caquetá,caqueta
+COL,COL.9_1,Casanare,casanare
+COL,COL.10_1,Cauca,cauca
+COL,COL.11_1,Cesar,cesar
+COL,COL.12_1,Chocó,choco
+COL,COL.13_1,Córdoba,cordoba
+COL,COL.14_1,Cundinamarca,cundinamarca
+COL,COL.15_1,Guainía,guainia
+COL,COL.16_1,Guaviare,guaviare
+COL,COL.17_1,Huila,huila
+COL,COL.18_1,La Guajira,laguajira
+COL,COL.19_1,Magdalena,magdalena
+COL,COL.20_1,Meta,meta
+COL,COL.21_1,Nariño,narino
+COL,COL.22_1,Norte de Santander,nortedesantander
+COL,COL.23_1,Putumayo,putumayo
+COL,COL.24_1,Quindío,quindio
+COL,COL.25_1,Risaralda,risaralda
+COL,COL.26_1,San Andrés y Providencia,sanandresyprovidencia
+COL,COL.27_1,Santander,santander
+COL,COL.28_1,Sucre,sucre
+COL,COL.29_1,Tolima,tolima
+COL,COL.30_1,Valle del Cauca,valledelcauca
+COL,COL.31_1,Vaupés,vaupes
+COL,COL.32_1,Vichada,vichada
+CZE,CZE.1_1,South Bohemia Region,southbohemia
+CZE,CZE.2_1,The South Moravian Region,southmoravian
+CZE,CZE.3_1,The Karlovy Vary Region,karlovyvary
+CZE,CZE.4_1,The Vysocina Region,vysocina
+CZE,CZE.5_1,The Hradec Kralove Region,hradeckralove
+CZE,CZE.6_1,The Liberec Region,liberec
+CZE,CZE.7_1,The Moravian-Silesian Region,moraviansilesian
+CZE,CZE.8_1,The Olomouc Region,olomouc
+CZE,CZE.9_1,The Pardubice Region,pardubice
+CZE,CZE.10_1,The Plzen Region,plzen
+CZE,CZE.11_1,Prague,prague
+CZE,CZE.12_1,Central Bohemia Region,centralbohemia
+CZE,CZE.13_1,The Usti Region,usti
+CZE,CZE.14_1,The Zlin Region,zlin
+DEU,DEU.1_1,Baden-Württemberg,badenwurttemberg
+DEU,DEU.2_1,Bayern,bayern
+DEU,DEU.3_1,Berlin,berlin
+DEU,DEU.4_1,Brandenburg,brandenburg
+DEU,DEU.5_1,Bremen,bremen
+DEU,DEU.6_1,Hamburg,hamburg
+DEU,DEU.7_1,Hessen,hessen
+DEU,DEU.8_1,Mecklenburg-Vorpommern,mecklenburgvorpommern
+DEU,DEU.9_1,Niedersachsen,niedersachsen
+DEU,DEU.10_1,Nordrhein-Westfalen,nordrheinwestfalen
+DEU,DEU.11_1,Rheinland-Pfalz,rheinlandpfalz
+DEU,DEU.12_1,Saarland,saarland
+DEU,DEU.13_1,Sachsen-Anhalt,sachsenanhalt
+DEU,DEU.14_1,Freistaat Sachsen,freistaatsachsen
+DEU,DEU.15_1,Schleswig-Holstein,schleswigholstein
+DEU,DEU.16_1,Thüringen,thuringen
+DNK,DNK.1_1,Hovedstaden,hovedstaden
+DNK,DNK.2_1,Midtjylland,midtjylland
+DNK,DNK.3_1,Nordjylland,nordjylland
+DNK,DNK.4_1,Sjælland,sjlland
+DNK,DNK.5_1,Syddanmark,syddanmark
+ECU,ECU.1_1,Azuay,azuay
+ECU,ECU.2_1,Bolivar,bolivar
+ECU,ECU.3_1,Cañar,canar
+ECU,ECU.4_1,Carchi,carchi
+ECU,ECU.5_1,Chimborazo,chimborazo
+ECU,ECU.6_1,Cotopaxi,cotopaxi
+ECU,ECU.7_1,El Oro,eloro
+ECU,ECU.8_1,Esmeraldas,esmeraldas
+ECU,ECU.9_1,Galapagos,galapagos
+ECU,ECU.10_1,Guayas,guayas
+ECU,ECU.11_1,Imbabura,imbabura
+ECU,ECU.12_1,Loja,loja
+ECU,ECU.13_1,Los Rios,losrios
+ECU,ECU.14_1,Manabi,manabi
+ECU,ECU.15_1,Morona Santiago,moronasantiago
+ECU,ECU.16_1,Napo,napo
+ECU,ECU.17_1,Orellana,orellana
+ECU,ECU.18_1,Pastaza,pastaza
+ECU,ECU.19_1,Pichincha,pichincha
+ECU,ECU.20_1,Santa Elena,santaelena
+ECU,ECU.21_1,Santo Domingo de los Tsachilas,santodomingodelostsachilas
+ECU,ECU.22_1,Sucumbios,sucumbios
+ECU,ECU.23_1,Tungurahua,tungurahua
+ECU,ECU.24_1,Zamora Chinchipe,zamorachinchipe
+EGY,EGY.1_1,Ad Daqahliyah,addaqahliyah
+EGY,EGY.2_1,Al Bahr al Ahmar,albahralahmar
+EGY,EGY.3_1,Al Buhayrah,albuhayrah
+EGY,EGY.4_1,Al Fayyum,alfayyum
+EGY,EGY.5_1,Al Gharbiyah,algharbiyah
+EGY,EGY.6_1,Al Iskandariyah,aliskandariyah
+EGY,EGY.7_1,Al Isma`iliyah,alismailiyah
+EGY,EGY.8_1,Al Jizah,aljizah
+EGY,EGY.9_1,Al Minufiyah,alminufiyah
+EGY,EGY.10_1,Al Minya,alminya
+EGY,EGY.11_1,Al Qahirah,alqahirah
+EGY,EGY.12_1,Al Qalyubiyah,alqalyubiyah
+EGY,EGY.13_1,Al Uqsur,aluqsur
+EGY,EGY.14_1,Al Wadi al Jadid,alwadialjadid
+EGY,EGY.15_1,As Suways,assuways
+EGY,EGY.16_1,Ash Sharqiyah,ashsharqiyah
+EGY,EGY.17_1,Aswan,aswan
+EGY,EGY.18_1,Asyut,asyut
+EGY,EGY.19_1,Bani Suwayf,banisuwayf
+EGY,EGY.20_1,Bur Sa`id,bursaid
+EGY,EGY.21_1,Dumyat,dumyat
+EGY,EGY.22_1,Janub Sina',janubsina
+EGY,EGY.23_1,Kafr ash Shaykh,kafrashshaykh
+EGY,EGY.24_1,Matrouh,matrouh
+EGY,EGY.25_1,Qina,qina
+EGY,EGY.26_1,Shamal Sina',shamalsina
+EGY,EGY.27_1,Suhaj,suhaj
+ESP,ESP.1_1,Andalucía,andalucia
+ESP,ESP.2_1,Aragón,aragon
+ESP,ESP.3_1,Cantabria,cantabria
+ESP,ESP.4_1,Castilla-la Mancha,castillalamancha
+ESP,ESP.5_1,Castilla y León,castillayleon
+ESP,ESP.6_1,Cataluña,cataluna
+ESP,ESP.7_1,Ceuta y Melilla,ceutaymelilla
+ESP,ESP.8_1,Comunidad de Madrid,comunidaddemadrid
+ESP,ESP.9_1,Comunidad Foral de Navarra,comunidadforaldenavarra
+ESP,ESP.10_1,Comunidad Valenciana,comunidadvalenciana
+ESP,ESP.11_1,Extremadura,extremadura
+ESP,ESP.12_1,Galicia,galicia
+ESP,ESP.13_1,Illes Balears,illesbalears
+ESP,ESP.14_1,Canarias,canarias
+ESP,ESP.15_1,La Rioja,larioja
+ESP,ESP.16_1,País Vasco,paisvasco
+ESP,ESP.17_1,Principado de Asturias,principadodeasturias
+ESP,ESP.18_1,Región de Murcia,demurcia
+EST,EST.1_1,Harju,harju
+EST,EST.2_1,Hiiu,hiiu
+EST,EST.3_1,Ida-Viru,idaviru
+EST,EST.4_1,Järva,jarva
+EST,EST.5_1,Jõgeva,jogeva
+EST,EST.6_1,Lääne-Viru,laaneviru
+EST,EST.7_1,Lääne,laane
+EST,EST.8_1,Pärnu,parnu
+EST,EST.10_1,Põlva,polva
+EST,EST.11_1,Rapla,rapla
+EST,EST.12_1,Saare,saare
+EST,EST.13_1,Tartu,tartu
+EST,EST.14_1,Valga,valga
+EST,EST.15_1,Viljandi,viljandi
+EST,EST.16_1,Võru,voru
+FIN,FIN.1_1,Eastern Finland,easternfinland
+FIN,FIN.2_1,Lapland,lapland
+FIN,FIN.3_1,Oulu,oulu
+FIN,FIN.4_1,Southern Finland,southernfinland
+FIN,FIN.5_1,Western Finland,westernfinland
+FRA,FRA.1_1,Auvergne-Rhône-Alpes,auvergnerhonealpes
+FRA,FRA.2_1,Bourgogne-Franche-Comté,bourgognefranchecomte
+FRA,FRA.3_1,Bretagne,bretagne
+FRA,FRA.4_1,Centre-Val De Loire,centrevaldeloire
+FRA,FRA.5_1,Corse,corse
+FRA,FRA.6_1,Grand Est,grandest
+FRA,FRA.7_1,Hauts-de-France,hautsdefrance
+FRA,FRA.8_1,Île-De-France,iledefrance
+FRA,FRA.9_1,Normandie,normandie
+FRA,FRA.10_1,Nouvelle-Aquitaine,nouvelleaquitaine
+FRA,FRA.11_1,Occitanie,occitanie
+FRA,FRA.12_1,Pays De La Loire,paysdelaloire
+FRA,FRA.13_1,Provence-Alpes-Côte D'azur,provencealpescotedazur
+GBR,GBR.1_1,England,england
+GBR,GBR.2_1,Northern Ireland,northernireland
+GBR,GBR.3_1,Scotland,scotland
+GBR,GBR.4_1,Wales,wales
+GEO,GEO.2_1,Ajaria,ajaria
+GEO,GEO.3_1,Guria,guria
+GEO,GEO.4_1,Imereti,imereti
+GEO,GEO.5_1,Kakheti,kakheti
+GEO,GEO.6_1,Kvemo Kartli,kvemokartli
+GEO,GEO.7_1,Mtskheta-Mtianeti,mtskhetamtianeti
+GEO,GEO.8_1,Racha-Lechkhumi-Kvemo Svaneti,rachalechkhumikvemosvaneti
+GEO,GEO.9_1,Samegrelo-Zemo Svaneti,samegrelozemosvaneti
+GEO,GEO.10_1,Samtskhe-Javakheti,samtskhejavakheti
+GEO,GEO.11_1,Shida Kartli,shidakartli
+GEO,GEO.12_1,Tbilisi,tbilisi
+GRC,GRC.1_1,Aegean,aegean
+GRC,GRC.3_1,Attica,attica
+GRC,GRC.4_1,Crete,crete
+GRC,GRC.5_1,Epirus and Western Macedonia,epirusandwesternmacedonia
+GRC,GRC.6_1,Macedonia and Thrace,macedoniaandthrace
+GRC,GRC.7_1,"Peloponnese, Western Greece and the Ionian Islands",peloponnesewesterngreeceandionianislands
+GRC,GRC.8_1,Thessaly and Central Greece,thessalyandcentralgreece
+HRV,HRV.1_1,Bjelovar-Bilogora,bjelovarbilogora
+HRV,HRV.2_1,Slavonskibrod-Posavina,slavonskibrodposavina
+HRV,HRV.3_1,Dubrovnik-Neretva,dubrovnikneretva
+HRV,HRV.4_1,Zagreb City,zagrebcity
+HRV,HRV.5_1,Istria,istria
+HRV,HRV.6_1,Karlovac,karlovac
+HRV,HRV.7_1,Koprivnica-Križevci,koprivnicakrizevci
+HRV,HRV.8_1,Krapina-Zagorje,krapinazagorje
+HRV,HRV.9_1,Lika-Senj,likasenj
+HRV,HRV.10_1,Međimurje,meimurje
+HRV,HRV.11_1,Osijek-Baranja,osijekbaranja
+HRV,HRV.12_1,Požega-Slavonia,pozegaslavonia
+HRV,HRV.13_1,Primorje-Gorskikotar,primorjegorskikotar
+HRV,HRV.14_1,Šibenik-Knin,sibenikknin
+HRV,HRV.15_1,Sisak-Moslavina,sisakmoslavina
+HRV,HRV.16_1,Split-Dalmatia,splitdalmatia
+HRV,HRV.17_1,Varaždin,varazdin
+HRV,HRV.18_1,Virovitica-Podravina,viroviticapodravina
+HRV,HRV.19_1,Vukovar-Sirmium,vukovarsirmium
+HRV,HRV.20_1,Zadar,zadar
+HRV,HRV.21_1,Zagreb,zagreb
+HUN,HUN.1_1,Bács-Kiskun,bacskiskun
+HUN,HUN.2_1,Baranya,baranya
+HUN,HUN.3_1,Békés,bekes
+HUN,HUN.4_1,Borsod-Abaúj-Zemplén,borsodabaujzemplen
+HUN,HUN.5_1,Budapest,budapest
+HUN,HUN.6_1,Csongrád,csongrad
+HUN,HUN.7_1,Fejér,fejer
+HUN,HUN.8_1,Győr-Moson-Sopron,gyormosonsopron
+HUN,HUN.9_1,Hajdú-Bihar,hajdubihar
+HUN,HUN.10_1,Heves,heves
+HUN,HUN.11_1,Jász-Nagykun-Szolnok,jasznagykunszolnok
+HUN,HUN.12_1,Komárom-Esztergom,komaromesztergom
+HUN,HUN.13_1,Nógrád,nograd
+HUN,HUN.14_1,Pest,pest
+HUN,HUN.15_1,Somogy,somogy
+HUN,HUN.16_1,Szabolcs-Szatmár-Bereg,szabolcsszatmarbereg
+HUN,HUN.17_1,Tolna,tolna
+HUN,HUN.18_1,Vas,vas
+HUN,HUN.19_1,Veszprém,veszprem
+HUN,HUN.20_1,Zala,zala
+IDN,IDN.1_1,Aceh,aceh
+IDN,IDN.2_1,Bali,bali
+IDN,IDN.3_1,Bangka Belitung,bangkabelitung
+IDN,IDN.4_1,Banten,banten
+IDN,IDN.5_1,Bengkulu,bengkulu
+IDN,IDN.6_1,Gorontalo,gorontalo
+IDN,IDN.7_1,Jakarta Raya,jakartaraya
+IDN,IDN.8_1,Jambi,jambi
+IDN,IDN.9_1,Jawa Barat,jawabarat
+IDN,IDN.10_1,Jawa Tengah,jawatengah
+IDN,IDN.11_1,Jawa Timur,jawatimur
+IDN,IDN.12_1,Kalimantan Barat,kalimantanbarat
+IDN,IDN.13_1,Kalimantan Selatan,kalimantanselatan
+IDN,IDN.14_1,Kalimantan Tengah,kalimantantengah
+IDN,IDN.15_1,Kalimantan Timur,kalimantantimur
+IDN,IDN.16_1,Kepulauan Riau,kepulauanriau
+IDN,IDN.17_1,Lampung,lampung
+IDN,IDN.18_1,Maluku Utara,malukuutara
+IDN,IDN.19_1,Maluku,maluku
+IDN,IDN.20_1,Nusa Tenggara Barat,nusatenggarabarat
+IDN,IDN.21_1,Nusa Tenggara Timur,nusatenggaratimur
+IDN,IDN.22_1,Papua Barat,papuabarat
+IDN,IDN.23_1,Papua,papua
+IDN,IDN.24_1,Riau,riau
+IDN,IDN.25_1,Sulawesi Barat,sulawesibarat
+IDN,IDN.26_1,Sulawesi Selatan,sulawesiselatan
+IDN,IDN.27_1,Sulawesi Tengah,sulawesitengah
+IDN,IDN.28_1,Sulawesi Tenggara,sulawesitenggara
+IDN,IDN.29_1,Sulawesi Utara,sulawesiutara
+IDN,IDN.30_1,Sumatera Barat,sumaterabarat
+IDN,IDN.31_1,Sumatera Selatan,sumateraselatan
+IDN,IDN.32_1,Sumatera Utara,sumaterautara
+IDN,IDN.33_1,Yogyakarta,yogyakarta
+IND,IND.1_1,Andaman Nicobar,andamannicobar
+IND,IND.2_1,Andhra Pradesh,andhrapradesh
+IND,IND.3_1,Arunachal Pradesh,arunachalpradesh
+IND,IND.4_1,Assam,assam
+IND,IND.5_1,Bihar,bihar
+IND,IND.6_1,Chandigarh,chandigarh
+IND,IND.7_1,Chattisgarh,chattisgarh
+IND,IND.10_1,Goa,goa
+IND,IND.11_1,Gujarat,gujarat
+IND,IND.12_1,Haryana,haryana
+IND,IND.13_1,Himachal Pradesh,himachalpradesh
+IND,IND.14_1,Jammu & Kashmir,jammukashmir
+IND,IND.15_1,Jharkhand,jharkhand
+IND,IND.16_1,Karnataka,karnataka
+IND,IND.17_1,Kerala,kerala
+IND,IND.19_1,Madhya Pradesh,madhyapradesh
+IND,IND.20_1,Maharashtra,maharashtra
+IND,IND.21_1,Manipur,manipur
+IND,IND.22_1,Meghalaya,meghalaya
+IND,IND.23_1,Mizoram,mizoram
+IND,IND.24_1,Nagaland,nagaland
+IND,IND.25_1,Delhi,delhi
+IND,IND.26_1,Odisha,odisha
+IND,IND.28_1,Punjab,punjab
+IND,IND.29_1,Rajasthan,rajasthan
+IND,IND.30_1,Sikkim,sikkim
+IND,IND.31_1,Tamil Nadu,tamilnadu
+IND,IND.32_1,Telangana,telangana
+IND,IND.33_1,Tripura,tripura
+IND,IND.34_1,Uttar Pradesh,uttarpradesh
+IND,IND.35_1,Uttarakhand,uttarakhand
+IND,IND.36_1,West Bengal,westbengal
+IRN,IRN.1_1,Alborz,alborz
+IRN,IRN.2_1,Ardabil,ardabil
+IRN,IRN.3_1,Bushehr,bushehr
+IRN,IRN.4_1,Chaharmahal And Bakhtiari,chaharmahalandbakhtiari
+IRN,IRN.5_1,East Azarbaijan,eastazarbaijan
+IRN,IRN.6_1,Esfahan,esfahan
+IRN,IRN.7_1,Fars,fars
+IRN,IRN.8_1,Gilan,gilan
+IRN,IRN.9_1,Golestan,golestan
+IRN,IRN.10_1,Hamedan,hamedan
+IRN,IRN.11_1,Hormozgan,hormozgan
+IRN,IRN.12_1,Ilam,ilam
+IRN,IRN.13_1,Kerman,kerman
+IRN,IRN.14_1,Kermanshah,kermanshah
+IRN,IRN.15_1,Khuzestan,khuzestan
+IRN,IRN.16_1,Kohgiloyeh Boyerahmad,kohgiloyehboyerahmad
+IRN,IRN.18_1,Lorestan,lorestan
+IRN,IRN.19_1,Markazi,markazi
+IRN,IRN.20_1,Mazandaran,mazandaran
+IRN,IRN.21_1,North Khorasan,northkhorasan
+IRN,IRN.22_1,Qazvin,qazvin
+IRN,IRN.23_1,Qom,qom
+IRN,IRN.24_1,Khorasan Razavi,khorasanrazavi
+IRN,IRN.25_1,Semnan,semnan
+IRN,IRN.26_1,Sistan And Baluchistan,sistanandbaluchistan
+IRN,IRN.27_1,South Khorasan,southkhorasan
+IRN,IRN.28_1,Tehran,tehran
+IRN,IRN.29_1,West Azarbayejan,westazarbayejan
+IRN,IRN.30_1,Yazd,yazd
+IRN,IRN.31_1,Zanjan,zanjan
+ITA,ITA.1_1,Abruzzo,abruzzo
+ITA,ITA.2_1,Puglia,puglia
+ITA,ITA.3_1,Basilicata,basilicata
+ITA,ITA.4_1,Calabria,calabria
+ITA,ITA.5_1,Campania,campania
+ITA,ITA.6_1,Emilia-Romagna,emiliaromagna
+ITA,ITA.7_1,Friuli-Venezia Giulia,friuliveneziagiulia
+ITA,ITA.8_1,Lazio,lazio
+ITA,ITA.9_1,Liguria,liguria
+ITA,ITA.10_1,Lombardia,lombardia
+ITA,ITA.11_1,Marche,marche
+ITA,ITA.12_1,Molise,molise
+ITA,ITA.13_1,Piemonte,piemonte
+ITA,ITA.14_1,Sardegna,sardegna
+ITA,ITA.15_1,Sicilia,sicilia
+ITA,ITA.16_1,Toscana,toscana
+ITA,ITA.17_1,Trentino Alto Adige,trentinoaltoadige
+ITA,ITA.18_1,Umbria,umbria
+ITA,ITA.19_1,Valle D'aosta,valledaosta
+ITA,ITA.20_1,Veneto,veneto
+JPN,JPN.1_1,Aichi,aichi
+JPN,JPN.2_1,Akita,akita
+JPN,JPN.3_1,Aomori,aomori
+JPN,JPN.4_1,Chiba,chiba
+JPN,JPN.5_1,Ehime,ehime
+JPN,JPN.6_1,Fukui,fukui
+JPN,JPN.7_1,Fukuoka,fukuoka
+JPN,JPN.8_1,Fukushima,fukushima
+JPN,JPN.9_1,Gifu,gifu
+JPN,JPN.10_1,Gunma,gunma
+JPN,JPN.11_1,Hiroshima,hiroshima
+JPN,JPN.12_1,Hokkaido,hokkaido
+JPN,JPN.13_1,Hyogo,hyogo
+JPN,JPN.14_1,Ibaraki,ibaraki
+JPN,JPN.15_1,Ishikawa,ishikawa
+JPN,JPN.16_1,Iwate,iwate
+JPN,JPN.17_1,Kagawa,kagawa
+JPN,JPN.18_1,Kagoshima,kagoshima
+JPN,JPN.19_1,Kanagawa,kanagawa
+JPN,JPN.20_1,Kochi,kochi
+JPN,JPN.21_1,Kumamoto,kumamoto
+JPN,JPN.22_1,Kyoto,kyoto
+JPN,JPN.23_1,Mie,mie
+JPN,JPN.24_1,Miyagi,miyagi
+JPN,JPN.25_1,Miyazaki,miyazaki
+JPN,JPN.26_1,Nagano,nagano
+JPN,JPN.27_1,Nagasaki,nagasaki
+JPN,JPN.28_1,Nara,nara
+JPN,JPN.29_1,Niigata,niigata
+JPN,JPN.30_1,Oita,oita
+JPN,JPN.31_1,Okayama,okayama
+JPN,JPN.32_1,Okinawa,okinawa
+JPN,JPN.33_1,Osaka,osaka
+JPN,JPN.34_1,Saga,saga
+JPN,JPN.35_1,Saitama,saitama
+JPN,JPN.36_1,Shiga,shiga
+JPN,JPN.37_1,Shimane,shimane
+JPN,JPN.38_1,Shizuoka,shizuoka
+JPN,JPN.39_1,Tochigi,tochigi
+JPN,JPN.40_1,Tokushima,tokushima
+JPN,JPN.41_1,Tokyo,tokyo
+JPN,JPN.42_1,Tottori,tottori
+JPN,JPN.43_1,Toyama,toyama
+JPN,JPN.44_1,Wakayama,wakayama
+JPN,JPN.45_1,Yamagata,yamagata
+JPN,JPN.46_1,Yamaguchi,yamaguchi
+JPN,JPN.47_1,Yamanashi,yamanashi
+KAZ,KAZ.1_1,Almaty,almaty
+KAZ,KAZ.2_1,Aqmola,aqmola
+KAZ,KAZ.3_1,Aqtöbe,aqtobe
+KAZ,KAZ.4_1,Atyrau,atyrau
+KAZ,KAZ.5_1,East Kazakhstan,eastkazakhstan
+KAZ,KAZ.6_1,Mangghystau,mangghystau
+KAZ,KAZ.7_1,North Kazakhstan,northkazakhstan
+KAZ,KAZ.8_1,Pavlodar,pavlodar
+KAZ,KAZ.9_1,Qaraghandy,qaraghandy
+KAZ,KAZ.10_1,Qostanay,qostanay
+KAZ,KAZ.11_1,Qyzylorda,qyzylorda
+KAZ,KAZ.12_1,South Kazakhstan,southkazakhstan
+KAZ,KAZ.13_1,West Kazakhstan,westkazakhstan
+KAZ,KAZ.14_1,Zhambyl,zhambyl
+KEN,KEN.1_1,Baringo,baringo
+KEN,KEN.2_1,Bomet,bomet
+KEN,KEN.3_1,Bungoma,bungoma
+KEN,KEN.4_1,Busia,busia
+KEN,KEN.5_1,Elgeyo/marakwet,elgeyomarakwet
+KEN,KEN.6_1,Embu,embu
+KEN,KEN.7_1,Garissa,garissa
+KEN,KEN.8_1,Homa Bay,homabay
+KEN,KEN.9_1,Isiolo,isiolo
+KEN,KEN.10_1,Kajiado,kajiado
+KEN,KEN.11_1,Kakamega,kakamega
+KEN,KEN.12_1,Kericho,kericho
+KEN,KEN.13_1,Kiambu,kiambu
+KEN,KEN.14_1,Kilifi,kilifi
+KEN,KEN.15_1,Kirinyaga,kirinyaga
+KEN,KEN.16_1,Kisii,kisii
+KEN,KEN.17_1,Kisumu,kisumu
+KEN,KEN.18_1,Kitui,kitui
+KEN,KEN.19_1,Kwale,kwale
+KEN,KEN.20_1,Laikipia,laikipia
+KEN,KEN.21_1,Lamu,lamu
+KEN,KEN.22_1,Machakos,machakos
+KEN,KEN.23_1,Makueni,makueni
+KEN,KEN.24_1,Mandera,mandera
+KEN,KEN.25_1,Marsabit,marsabit
+KEN,KEN.26_1,Meru,meru
+KEN,KEN.27_1,Migori,migori
+KEN,KEN.28_1,Mombasa,mombasa
+KEN,KEN.29_1,Murang'a,muranga
+KEN,KEN.30_1,Nairobi,nairobi
+KEN,KEN.31_1,Nakuru,nakuru
+KEN,KEN.32_1,Nandi,nandi
+KEN,KEN.33_1,Narok,narok
+KEN,KEN.34_1,Nyamira,nyamira
+KEN,KEN.35_1,Nyandarua,nyandarua
+KEN,KEN.36_1,Nyeri,nyeri
+KEN,KEN.37_1,Samburu,samburu
+KEN,KEN.38_1,Siaya,siaya
+KEN,KEN.39_1,Taita Taveta,taitataveta
+KEN,KEN.40_1,Tana River,tanariver
+KEN,KEN.41_1,Tharaka-Nithi,tharakanithi
+KEN,KEN.42_1,Trans-Nzoia,transnzoia
+KEN,KEN.43_1,Turkana,turkana
+KEN,KEN.44_1,Uasin Gishu,uasingishu
+KEN,KEN.45_1,Vihiga,vihiga
+KEN,KEN.46_1,Wajir,wajir
+KEN,KEN.47_1,West  Pokot,westpokot
+KGZ,KGZ.1_1,Batken,batken
+KGZ,KGZ.2_1,Biškek,biskek
+KGZ,KGZ.3_1,Chui,chui
+KGZ,KGZ.5_1,Naryn,naryn
+KGZ,KGZ.7_1,Osh,osh
+KGZ,KGZ.8_1,Talas,talas
+KOR,KOR.1_1,Busan,busan
+KOR,KOR.2_1,Chungcheongbuk-do,chungcheongbukdo
+KOR,KOR.3_1,Chungcheongnam-do,chungcheongnamdo
+KOR,KOR.4_1,Daegu,daegu
+KOR,KOR.5_1,Daejeon,daejeon
+KOR,KOR.7_1,Gwangju,gwangju
+KOR,KOR.8_1,Gyeonggi-do,gyeonggido
+KOR,KOR.9_1,Gyeongsangbuk-do,gyeongsangbukdo
+KOR,KOR.10_1,Gyeongsangnam-do,gyeongsangnamdo
+KOR,KOR.11_1,Incheon,incheon
+KOR,KOR.12_1,Jeju-do,jejudo
+KOR,KOR.13_1,Jeollabuk-do,jeollabukdo
+KOR,KOR.14_1,Jeollanam-do,jeollanamdo
+KOR,KOR.15_1,Sejong,sejong
+KOR,KOR.16_1,Seoul,seoul
+KOR,KOR.17_1,Ulsan,ulsan
+LKA,LKA.100_1,Central,central
+LKA,LKA.101_1,Eastern,eastern
+LKA,LKA.102_1,North Central,northcentral
+LKA,LKA.103_1,North Western,northwestern
+LKA,LKA.104_1,Northern,northern
+LKA,LKA.105_1,Sabaragamuwa,sabaragamuwa
+LKA,LKA.106_1,Southern,southern
+LKA,LKA.107_1,Uva,uva
+LKA,LKA.108_1,Western,western
+LTU,LTU.1_1,Alytaus,alytaus
+LTU,LTU.2_1,Kauno,kauno
+LTU,LTU.3_1,Klaipedos,klaipedos
+LTU,LTU.4_1,Marijampoles,marijampoles
+LTU,LTU.5_1,Panevezio,panevezio
+LTU,LTU.6_1,Šiauliai,siauliai
+LTU,LTU.7_1,Taurages,taurages
+LTU,LTU.8_1,Telšiai,telsiai
+LTU,LTU.9_1,Utenos,utenos
+LTU,LTU.10_1,Vilniaus,vilniaus
+LVA,LVA.1_1,Kurzeme,kurzeme
+LVA,LVA.2_1,Latgale,latgale
+LVA,LVA.3_1,Riga,riga
+LVA,LVA.4_1,Vidzeme,vidzeme
+LVA,LVA.5_1,Zemgale,zemgale
+MAR,MAR.16_1,Béni Mellal-Khénifra,benimellalkhenifra
+MAR,MAR.17_1,Casablanca-Settat,casablancasettat
+MAR,MAR.18_1,Drâa-Tafilalet,draatafilalet
+MAR,MAR.19_1,Fès-Meknès,fesmeknes
+MAR,MAR.20_1,Guelmim-Oued Noun,guelmimouednoun
+MAR,MAR.21_1,Marrakech-Safi,marrakechsafi
+MAR,MAR.22_1,Oriental,oriental
+MAR,MAR.23_1,Rabat-Salé-Kénitra,rabatsalekenitra
+MAR,MAR.24_1,Souss-Massa,soussmassa
+MAR,MAR.25_1,Tanger-Tétouan-Al Hoceima,tangertetouanalhoceima
+MAR,MAR.26_1,Laâyoune-Saguia al Hamra,laayounesaguiaalhamra
+MAR,MAR.27_1,Ed Dakhla-Oued ed Dahab,eddakhlaouededdahab
+MEX,MEX.1_1,Aguascalientes,aguascalientes
+MEX,MEX.2_1,Baja California Sur,bajacaliforniasur
+MEX,MEX.3_1,Baja California,bajacalifornia
+MEX,MEX.4_1,Campeche,campeche
+MEX,MEX.5_1,Chiapas,chiapas
+MEX,MEX.6_1,Chihuahua,chihuahua
+MEX,MEX.7_1,Coahuila De Zaragoza,coahuiladezaragoza
+MEX,MEX.8_1,Colima,colima
+MEX,MEX.9_1,Ciudad De Mexico,ciudaddemexico
+MEX,MEX.10_1,Durango,durango
+MEX,MEX.11_1,Guanajuato,guanajuato
+MEX,MEX.12_1,Guerrero,guerrero
+MEX,MEX.13_1,Hidalgo,hidalgo
+MEX,MEX.14_1,Jalisco,jalisco
+MEX,MEX.15_1,Mexico,mexico
+MEX,MEX.16_1,Michoacán De Ocampo,michoacandeocampo
+MEX,MEX.17_1,Morelos,morelos
+MEX,MEX.18_1,Nayarit,nayarit
+MEX,MEX.19_1,Nuevo Leon,nuevoleon
+MEX,MEX.20_1,Oaxaca,oaxaca
+MEX,MEX.21_1,Puebla,puebla
+MEX,MEX.22_1,Queretaro,queretaro
+MEX,MEX.23_1,Quintana Roo,quintanaroo
+MEX,MEX.24_1,San Luis Potosi,sanluispotosi
+MEX,MEX.25_1,Sinaloa,sinaloa
+MEX,MEX.26_1,Sonora,sonora
+MEX,MEX.27_1,Tabasco,tabasco
+MEX,MEX.28_1,Tamaulipas,tamaulipas
+MEX,MEX.29_1,Tlaxcala,tlaxcala
+MEX,MEX.30_1,Veracruz,veracruz
+MEX,MEX.31_1,Yucatan,yucatan
+MEX,MEX.32_1,Zacatecas,zacatecas
+MKD,MKD.100_1,East,east
+MKD,MKD.101_1,Northeast,northeast
+MKD,MKD.102_1,Pelagonia,pelagonia
+MKD,MKD.103_1,Polog,polog
+MKD,MKD.104_1,Skopje,skopje
+MKD,MKD.105_1,Southeast,southeast
+MKD,MKD.106_1,Southwest,southwest
+MKD,MKD.107_1,Vardar,vardar
+MNG,MNG.1_1,Arhangay,arhangay
+MNG,MNG.2_1,Bayan-Ölgiy,bayanolgiy
+MNG,MNG.3_1,Bayankhongor,bayankhongor
+MNG,MNG.4_1,Bulgan,bulgan
+MNG,MNG.5_1,Darkhan-Uul,darkhanuul
+MNG,MNG.6_1,Dornod,dornod
+MNG,MNG.7_1,Dornogovi,dornogovi
+MNG,MNG.8_1,Dundgovi,dundgovi
+MNG,MNG.9_1,Zavkhan,zavkhan
+MNG,MNG.10_1,Govi-Altai,govialtai
+MNG,MNG.11_1,Govisumber,govisumber
+MNG,MNG.12_1,Khentii,khentii
+MNG,MNG.13_1,Khovd,khovd
+MNG,MNG.14_1,Khuvsgul,khuvsgul
+MNG,MNG.15_1,Ömnögovi,omnogovi
+MNG,MNG.16_1,Orkhon,orkhon
+MNG,MNG.17_1,Övörhangay,ovorhangay
+MNG,MNG.18_1,Selenge,selenge
+MNG,MNG.19_1,Sukhbaatar,sukhbaatar
+MNG,MNG.20_1,Tuv,tuv
+MNG,MNG.21_1,Ulaanbaatar,ulaanbaatar
+MNG,MNG.22_1,Uvs,uvs
+MOZ,MOZ.1_1,Cabo Delgado,cabodelgado
+MOZ,MOZ.2_1,Gaza,gaza
+MOZ,MOZ.3_1,Inhambane,inhambane
+MOZ,MOZ.4_1,Manica,manica
+MOZ,MOZ.5_1,Cidade de Maputo,cidadedemaputo
+MOZ,MOZ.6_1,Maputo,maputo
+MOZ,MOZ.7_1,Nampula,nampula
+MOZ,MOZ.8_1,Niassa,niassa
+MOZ,MOZ.9_1,Sofala,sofala
+MOZ,MOZ.10_1,Tete,tete
+MOZ,MOZ.11_1,Zambezia,zambezia
+MYS,MYS.1_1,Johor,johor
+MYS,MYS.2_1,Kedah,kedah
+MYS,MYS.3_1,Kelantan,kelantan
+MYS,MYS.4_1,Kuala Lumpur,kualalumpur
+MYS,MYS.5_1,Labuan,labuan
+MYS,MYS.6_1,Melaka,melaka
+MYS,MYS.7_1,Negeri Sembilan,negerisembilan
+MYS,MYS.8_1,Pahang,pahang
+MYS,MYS.9_1,Perak,perak
+MYS,MYS.10_1,Perlis,perlis
+MYS,MYS.11_1,Pulau Pinang,pulaupinang
+MYS,MYS.13_1,Sabah,sabah
+MYS,MYS.14_1,Sarawak,sarawak
+MYS,MYS.15_1,Selangor,selangor
+MYS,MYS.16_1,Trengganu,trengganu
+NGA,NGA.3_1,Akwa Ibom,akwaibom
+NGA,NGA.4_1,Anambra,anambra
+NGA,NGA.5_1,Bauchi,bauchi
+NGA,NGA.6_1,Bayelsa,bayelsa
+NGA,NGA.9_1,Cross River,crossriver
+NGA,NGA.10_1,Delta,delta
+NGA,NGA.11_1,Ebonyi,ebonyi
+NGA,NGA.12_1,Edo,edo
+NGA,NGA.13_1,Ekiti,ekiti
+NGA,NGA.15_1,Federal Capital Territory,federalcapital
+NGA,NGA.16_1,Gombe,gombe
+NGA,NGA.18_1,Jigawa,jigawa
+NGA,NGA.19_1,Kaduna,kaduna
+NGA,NGA.20_1,Kano,kano
+NGA,NGA.23_1,Kogi,kogi
+NGA,NGA.27_1,Niger,niger
+NGA,NGA.28_1,Ogun,ogun
+NGA,NGA.29_1,Ondo,ondo
+NGA,NGA.30_1,Osun,osun
+NGA,NGA.31_1,Oyo,oyo
+NGA,NGA.33_1,Rivers,rivers
+NGA,NGA.37_1,Zamfara,zamfara
+NLD,NLD.1_1,Drenthe,drenthe
+NLD,NLD.2_1,Flevoland,flevoland
+NLD,NLD.3_1,Friesland,friesland
+NLD,NLD.4_1,Gelderland,gelderland
+NLD,NLD.5_1,Groningen,groningen
+NLD,NLD.7_1,Limburg,limburg
+NLD,NLD.8_1,Noord-Brabant,noordbrabant
+NLD,NLD.9_1,Noord-Holland,noordholland
+NLD,NLD.10_1,Overijssel,overijssel
+NLD,NLD.11_1,Utrecht,utrecht
+NLD,NLD.12_1,Zeeland,zeeland
+NLD,NLD.14_1,Zuid-Holland,zuidholland
+NOR,NOR.1_1,Akershus,akershus
+NOR,NOR.2_1,Ãstfold,astfold
+NOR,NOR.3_1,Aust-Agder,austagder
+NOR,NOR.4_1,Buskerud,buskerud
+NOR,NOR.5_1,Finnmark,finnmark
+NOR,NOR.6_1,Hedmark,hedmark
+NOR,NOR.7_1,Hordaland,hordaland
+NOR,NOR.8_1,Møre og Romsdal,mreogromsdal
+NOR,NOR.9_1,Nord-Trøndelag,nordtrndelag
+NOR,NOR.10_1,Nordland,nordland
+NOR,NOR.11_1,Oppland,oppland
+NOR,NOR.12_1,Oslo,oslo
+NOR,NOR.13_1,Rogaland,rogaland
+NOR,NOR.14_1,Sogn og Fjordane,sognogfjordane
+NOR,NOR.15_1,Sør-Trøndelag,srtrndelag
+NOR,NOR.16_1,Telemark,telemark
+NOR,NOR.17_1,Troms,troms
+NOR,NOR.18_1,Vest-Agder,vestagder
+NOR,NOR.19_1,Vestfold,vestfold
+NZL,NZL.1_1,Auckland,auckland
+NZL,NZL.2_1,Bay of Plenty,bayofplenty
+NZL,NZL.3_1,Canterbury,canterbury
+NZL,NZL.5_1,Gisborne,gisborne
+NZL,NZL.6_1,Hawke's Bay,hawkesbay
+NZL,NZL.7_1,Manawatu-Wanganui,manawatuwanganui
+NZL,NZL.8_1,Marlborough,marlborough
+NZL,NZL.9_1,Tasman/nelson,tasmannelson
+NZL,NZL.11_1,Northland,northland
+NZL,NZL.12_1,Otago,otago
+NZL,NZL.14_1,Southland,southland
+NZL,NZL.15_1,Taranaki,taranaki
+NZL,NZL.17_1,Waikato,waikato
+NZL,NZL.18_1,Wellington,wellington
+NZL,NZL.19_1,West Coast,westcoast
+PAN,PAN.1_1,Bocas Del Toro,bocasdeltoro
+PAN,PAN.2_1,Chiriquí,chiriqui
+PAN,PAN.3_1,Coclé,cocle
+PAN,PAN.4_1,Colón,colon
+PAN,PAN.5_1,Darién,darien
+PAN,PAN.7_1,Herrera,herrera
+PAN,PAN.9_1,Los Santos,lossantos
+PAN,PAN.11_1,Panamá Oeste,panamaoeste
+PAN,PAN.12_1,Panamá,panama
+PAN,PAN.13_1,Veraguas,veraguas
+PER,PER.1_1,Amazonas,amazonas
+PER,PER.2_1,Ancash,ancash
+PER,PER.3_1,Apurimac,apurimac
+PER,PER.4_1,Arequipa,arequipa
+PER,PER.5_1,Ayacucho,ayacucho
+PER,PER.6_1,Cajamarca,cajamarca
+PER,PER.8_1,Cusco,cusco
+PER,PER.9_1,Huancavelica,huancavelica
+PER,PER.10_1,Huanuco,huanuco
+PER,PER.11_1,Ica,ica
+PER,PER.12_1,Junin,junin
+PER,PER.13_1,La Libertad,lalibertad
+PER,PER.14_1,Lambayeque,lambayeque
+PER,PER.16_1,Lima,lima
+PER,PER.17_1,Loreto,loreto
+PER,PER.18_1,Madre de Dios,madrededios
+PER,PER.19_1,Moquequa,moquequa
+PER,PER.20_1,Pasco,pasco
+PER,PER.21_1,Piura,piura
+PER,PER.22_1,Puno,puno
+PER,PER.23_1,San Martin,sanmartin
+PER,PER.24_1,Tacna,tacna
+PER,PER.25_1,Tumbes,tumbes
+PER,PER.26_1,Ucayali,ucayali
+PHL,PHL.100_1,Western Visayas,westernvisayas
+PHL,PHL.101_1,Bicol Region,bicol
+PHL,PHL.102_1,Zamboanga Peninsula,zamboangapeninsula
+PHL,PHL.103_1,Central Visayas,centralvisayas
+PHL,PHL.104_1,Eastern Visayas,easternvisayas
+PHL,PHL.105_1,Northern Mindanao,northernmindanao
+PHL,PHL.106_1,Davao Region,davao
+PHL,PHL.107_1,Soccsksargen,soccsksargen
+PHL,PHL.108_1,Caraga,caraga
+PHL,PHL.109_1,ARMM,armm
+PHL,PHL.110_1,Cordillera Administrative Region,cordilleraadministrative
+PHL,PHL.111_1,National Capital Region,nationalcapital
+PHL,PHL.112_1,Ilocos Regions,ilocosregions
+PHL,PHL.113_1,Cagayan Valley,cagayanvalley
+PHL,PHL.114_1,Central Luzon,centralluzon
+PHL,PHL.115_1,Calabarzon,calabarzon
+PHL,PHL.116_1,Mimaropa,mimaropa
+POL,POL.1_1,Dolnośląskie,dolnoslaskie
+POL,POL.2_1,Kujawsko-Pomorskie,kujawskopomorskie
+POL,POL.3_1,Łódzkie,odzkie
+POL,POL.4_1,Lubelskie,lubelskie
+POL,POL.5_1,Lubuskie,lubuskie
+POL,POL.6_1,Małopolskie,maopolskie
+POL,POL.7_1,Mazowieckie,mazowieckie
+POL,POL.8_1,Opolskie,opolskie
+POL,POL.9_1,Podkarpackie,podkarpackie
+POL,POL.10_1,Podlaskie,podlaskie
+POL,POL.11_1,Pomorskie,pomorskie
+POL,POL.12_1,Śląskie,slaskie
+POL,POL.13_1,Świętokrzyskie,swietokrzyskie
+POL,POL.14_1,Warmińsko-Mazurskie,warminskomazurskie
+POL,POL.15_1,Wielkopolskie,wielkopolskie
+POL,POL.16_1,Zachodniopomorskie,zachodniopomorskie
+PRT,PRT.1_1,Região de Aveiro,deaveiro
+PRT,PRT.2_1,R. A. dos Açores,radosacores
+PRT,PRT.3_1,Baixo Alentejo,baixoalentejo
+PRT,PRT.4_1,Cávado,cavado
+PRT,PRT.5_1,Terras de Trás-os-Montes,terrasdetrasosmontes
+PRT,PRT.6_1,Beira Baixa,beirabaixa
+PRT,PRT.7_1,Região de Coimbra,decoimbra
+PRT,PRT.8_1,Alentejo Central,alentejocentral
+PRT,PRT.9_1,Algarve,algarve
+PRT,PRT.10_1,Beiras e Serra da Estrela,beiraseserradaestrela
+PRT,PRT.11_1,Região de Leiria,deleiria
+PRT,PRT.12_1,Área Metropolitana de Lisboa,areametropolitanadelisboa
+PRT,PRT.13_1,R. A. da Madeira,radamadeira
+PRT,PRT.14_1,Alto Alentejo,altoalentejo
+PRT,PRT.15_1,Área Metropolitana do Porto,areametropolitanadoporto
+PRT,PRT.16_1,Lezíria do Tejo,leziriadotejo
+PRT,PRT.17_1,Alentejo Litoral,alentejolitoral
+PRT,PRT.18_1,Alto Minho,altominho
+PRT,PRT.19_1,Alto Tâmega,altotamega
+PRT,PRT.20_1,Viseu Dão Lafões,viseudaolafoes
+PRT,PRT.101_1,Médio Tejo,mediotejo
+PRT,PRT.102_1,Ave,ave
+PRT,PRT.103_1,Tâmega e Sousa,tamegaesousa
+PRT,PRT.104_1,Douro,douro
+PRT,PRT.105_1,Oeste,oeste
+PRY,PRY.2_1,Alto Paraná,altoparana
+PRY,PRY.4_1,Asunción,asuncion
+PRY,PRY.6_1,Caaguazú,caaguazu
+PRY,PRY.7_1,Caazapá,caazapa
+PRY,PRY.9_1,Central,central
+PRY,PRY.13_1,Itapúa,itapua
+PRY,PRY.18_1,San Pedro,sanpedro
+ROU,ROU.1_1,Alba,alba
+ROU,ROU.2_1,Arad,arad
+ROU,ROU.3_1,Argeș,arges
+ROU,ROU.4_1,Bacău,bacau
+ROU,ROU.5_1,Bihor,bihor
+ROU,ROU.6_1,Bistrița-Năsăud,bistritanasaud
+ROU,ROU.7_1,Botoșani,botosani
+ROU,ROU.8_1,Brașov,brasov
+ROU,ROU.9_1,Brăila,braila
+ROU,ROU.10_1,Bucharest,bucharest
+ROU,ROU.11_1,Buzău,buzau
+ROU,ROU.12_1,Călărași,calarasi
+ROU,ROU.13_1,Caraș-Severin,carasseverin
+ROU,ROU.14_1,Cluj,cluj
+ROU,ROU.15_1,Constanța,constanta
+ROU,ROU.16_1,Covasna,covasna
+ROU,ROU.17_1,Dâmbovița,dambovita
+ROU,ROU.18_1,Dolj,dolj
+ROU,ROU.19_1,Galați,galati
+ROU,ROU.20_1,Giurgiu,giurgiu
+ROU,ROU.21_1,Gorj,gorj
+ROU,ROU.22_1,Harghita,harghita
+ROU,ROU.23_1,Hunedoara,hunedoara
+ROU,ROU.24_1,Iași,iasi
+ROU,ROU.25_1,Ialomița,ialomita
+ROU,ROU.26_1,Ilfov,ilfov
+ROU,ROU.27_1,Maramureș,maramures
+ROU,ROU.28_1,Mehedinți,mehedinti
+ROU,ROU.29_1,Mureș,mures
+ROU,ROU.30_1,Neamț,neamt
+ROU,ROU.31_1,Olt,olt
+ROU,ROU.32_1,Prahova,prahova
+ROU,ROU.33_1,Sălaj,salaj
+ROU,ROU.34_1,Satu Mare,satumare
+ROU,ROU.35_1,Sibiu,sibiu
+ROU,ROU.36_1,Suceava,suceava
+ROU,ROU.37_1,Teleorman,teleorman
+ROU,ROU.38_1,Timiș,timis
+ROU,ROU.39_1,Tulcea,tulcea
+ROU,ROU.40_1,Vâlcea,valcea
+ROU,ROU.41_1,Vaslui,vaslui
+ROU,ROU.42_1,Vrancea,vrancea
+RUS,RUS.1_1,Adygea,adygea
+RUS,RUS.2_1,Altai Krai,altaikrai
+RUS,RUS.3_1,Amur,amur
+RUS,RUS.4_1,Arhangelsk,arhangelsk
+RUS,RUS.5_1,Astrakhan,astrakhan
+RUS,RUS.6_1,Bashkortostan,bashkortostan
+RUS,RUS.7_1,Belgorod,belgorod
+RUS,RUS.8_1,Bryansk,bryansk
+RUS,RUS.9_1,Buryatia,buryatia
+RUS,RUS.10_1,Chechen,chechen
+RUS,RUS.11_1,Chelyabinsk,chelyabinsk
+RUS,RUS.12_1,Chukotka,chukotka
+RUS,RUS.13_1,Chuvash,chuvash
+RUS,RUS.14_1,Saint Petersburg,saintpetersburg
+RUS,RUS.15_1,Dagestan,dagestan
+RUS,RUS.17_1,Ingushetia,ingushetia
+RUS,RUS.18_1,Irkutsk,irkutsk
+RUS,RUS.19_1,Ivanovo,ivanovo
+RUS,RUS.20_1,Kabardino-Balkar,kabardinobalkar
+RUS,RUS.21_1,Kaliningrad,kaliningrad
+RUS,RUS.22_1,Kalmykia,kalmykia
+RUS,RUS.23_1,Kaluga,kaluga
+RUS,RUS.24_1,Kamchatka,kamchatka
+RUS,RUS.25_1,Karachay-Cherkess,karachaycherkess
+RUS,RUS.26_1,Karelia,karelia
+RUS,RUS.27_1,Kemerovo,kemerovo
+RUS,RUS.28_1,Khabarovsk,khabarovsk
+RUS,RUS.29_1,Khakassia,khakassia
+RUS,RUS.31_1,Kirov,kirov
+RUS,RUS.32_1,Komi,komi
+RUS,RUS.33_1,Kostroma,kostroma
+RUS,RUS.34_1,Krasnodar,krasnodar
+RUS,RUS.35_1,Krasnoyarsk,krasnoyarsk
+RUS,RUS.36_1,Kurgan,kurgan
+RUS,RUS.37_1,Kursk,kursk
+RUS,RUS.38_1,Leningrad,leningrad
+RUS,RUS.39_1,Lipetsk,lipetsk
+RUS,RUS.40_1,Magadan,magadan
+RUS,RUS.41_1,Mari El,mariel
+RUS,RUS.42_1,Mordovia,mordovia
+RUS,RUS.43_1,Moscow city,moscowcity
+RUS,RUS.44_1,Moscow region,moscow
+RUS,RUS.45_1,Murmansk,murmansk
+RUS,RUS.47_1,Nizhny Novgorod,nizhnynovgorod
+RUS,RUS.48_1,North Ossetia-Alania,northossetiaalania
+RUS,RUS.49_1,Novgorod,novgorod
+RUS,RUS.50_1,Novosibirsk,novosibirsk
+RUS,RUS.51_1,Omsk,omsk
+RUS,RUS.52_1,Oryol,oryol
+RUS,RUS.53_1,Orenburg,orenburg
+RUS,RUS.54_1,Penza,penza
+RUS,RUS.55_1,Perm Krai,permkrai
+RUS,RUS.56_1,Primorsky,primorsky
+RUS,RUS.57_1,Pskov,pskov
+RUS,RUS.58_1,Rostov,rostov
+RUS,RUS.59_1,Ryazan,ryazan
+RUS,RUS.60_1,Sakha,sakha
+RUS,RUS.61_1,Sakhalin,sakhalin
+RUS,RUS.62_1,Samara,samara
+RUS,RUS.63_1,Saratov,saratov
+RUS,RUS.64_1,Smolensk,smolensk
+RUS,RUS.65_1,Stavropol,stavropol
+RUS,RUS.66_1,Sverdlovsk,sverdlovsk
+RUS,RUS.67_1,Tambov,tambov
+RUS,RUS.68_1,Tatarstan,tatarstan
+RUS,RUS.69_1,Tomsk,tomsk
+RUS,RUS.70_1,Tula,tula
+RUS,RUS.71_1,Tyva,tyva
+RUS,RUS.72_1,Tver,tver
+RUS,RUS.73_1,Tyumen,tyumen
+RUS,RUS.74_1,Udmurt,udmurt
+RUS,RUS.75_1,Ulyanovsk,ulyanovsk
+RUS,RUS.76_1,Vladimir,vladimir
+RUS,RUS.77_1,Volgograd,volgograd
+RUS,RUS.78_1,Vologda,vologda
+RUS,RUS.79_1,Voronezh,voronezh
+RUS,RUS.81_1,Yaroslavl,yaroslavl
+RUS,RUS.82_1,Jewish Autonomous Region,jewish
+RUS,RUS.83_1,Transbaikal,transbaikal
+SRB,SRB.1_1,Borski,borski
+SRB,SRB.2_1,Braničevski,branicevski
+SRB,SRB.3_1,Gradbeograd,gradbeograd
+SRB,SRB.4_1,Jablanički,jablanicki
+SRB,SRB.5_1,Južno-Bački,juznobacki
+SRB,SRB.6_1,Južno-Banatski,juznobanatski
+SRB,SRB.7_1,Kolubarski,kolubarski
+SRB,SRB.8_1,Mačvanski,macvanski
+SRB,SRB.9_1,Moravički,moravicki
+SRB,SRB.10_1,Nišavski,nisavski
+SRB,SRB.11_1,Pčinjski,pcinjski
+SRB,SRB.12_1,Pirotski,pirotski
+SRB,SRB.13_1,Podunavski,podunavski
+SRB,SRB.14_1,Pomoravski,pomoravski
+SRB,SRB.15_1,Rasinski,rasinski
+SRB,SRB.16_1,Raški,raski
+SRB,SRB.17_1,Severno-Bački,severnobacki
+SRB,SRB.18_1,Severno-Banatski,severnobanatski
+SRB,SRB.19_1,Srednje-Banatski,srednjebanatski
+SRB,SRB.20_1,Sremski,sremski
+SRB,SRB.21_1,Šumadijski,sumadijski
+SRB,SRB.22_1,Toplički,toplicki
+SRB,SRB.23_1,Zaječarski,zajecarski
+SRB,SRB.24_1,Zapadno-Bački,zapadnobacki
+SRB,SRB.25_1,Zlatiborski,zlatiborski
+SVK,SVK.1_1,Banská Bystrica,banskabystrica
+SVK,SVK.2_1,Bratislava,bratislava
+SVK,SVK.3_1,Košice,kosice
+SVK,SVK.4_1,Nitra,nitra
+SVK,SVK.5_1,Prešov,presov
+SVK,SVK.6_1,Trenčín,trencin
+SVK,SVK.7_1,Trnava,trnava
+SVK,SVK.8_1,Žilina,zilina
+SVN,SVN.1_1,Gorenjska,gorenjska
+SVN,SVN.2_1,Goriška,goriska
+SVN,SVN.3_1,Jugovzhodna Slovenija,jugovzhodnaslovenija
+SVN,SVN.4_1,Koroška,koroska
+SVN,SVN.5_1,Primorsko-notranjska,primorskonotranjska
+SVN,SVN.6_1,Obalno-kraška,obalnokraska
+SVN,SVN.7_1,Osrednjeslovenska,osrednjeslovenska
+SVN,SVN.8_1,Podravska,podravska
+SVN,SVN.9_1,Pomurska,pomurska
+SVN,SVN.10_1,Savinjska,savinjska
+SVN,SVN.11_1,Posavska,posavska
+SVN,SVN.12_1,Zasavska,zasavska
+SWE,SWE.1_1,Blekinge,blekinge
+SWE,SWE.2_1,Dalarna,dalarna
+SWE,SWE.3_1,Gävleborg,gavleborg
+SWE,SWE.4_1,Gotland,gotland
+SWE,SWE.5_1,Halland,halland
+SWE,SWE.6_1,Jämtland,jamtland
+SWE,SWE.7_1,Jönköping,jonkoping
+SWE,SWE.8_1,Kalmar,kalmar
+SWE,SWE.9_1,Kronoberg,kronoberg
+SWE,SWE.10_1,Norrbotten,norrbotten
+SWE,SWE.11_1,Orebro,orebro
+SWE,SWE.12_1,Östergötland,ostergotland
+SWE,SWE.13_1,Skåne,skane
+SWE,SWE.14_1,Södermanland,sodermanland
+SWE,SWE.15_1,Stockholm,stockholm
+SWE,SWE.16_1,Uppsala,uppsala
+SWE,SWE.17_1,Värmland,varmland
+SWE,SWE.18_1,Västerbotten,vasterbotten
+SWE,SWE.19_1,Västernorrland,vasternorrland
+SWE,SWE.20_1,Västmanland,vastmanland
+SWE,SWE.21_1,Västra Götaland,vastragotaland
+THA,THA.1_1,Amnat Chareon,amnatchareon
+THA,THA.2_1,Ang Thong,angthong
+THA,THA.3_1,Bangkok Metropolis,bangkokmetropolis
+THA,THA.4_1,Bueng Kan,buengkan
+THA,THA.5_1,Buri Ram,buriram
+THA,THA.6_1,Chachoengsao,chachoengsao
+THA,THA.7_1,Chai Nat,chainat
+THA,THA.8_1,Chaiyaphum,chaiyaphum
+THA,THA.9_1,Chanthaburi,chanthaburi
+THA,THA.10_1,Chiang Mai,chiangmai
+THA,THA.11_1,Chiang Rai,chiangrai
+THA,THA.12_1,Chon Buri,chonburi
+THA,THA.13_1,Chumphon,chumphon
+THA,THA.14_1,Kalasin,kalasin
+THA,THA.15_1,Kam Phaeng Phet,kamphaengphet
+THA,THA.16_1,Kanchanburi,kanchanburi
+THA,THA.17_1,Khon Kaen,khonkaen
+THA,THA.18_1,Krabi,krabi
+THA,THA.19_1,Lampang,lampang
+THA,THA.20_1,Lamphun,lamphun
+THA,THA.21_1,Loei,loei
+THA,THA.22_1,Lop Buri,lopburi
+THA,THA.23_1,Mae Hong Son,maehongson
+THA,THA.24_1,Maha Sarakham,mahasarakham
+THA,THA.25_1,Mukdahan,mukdahan
+THA,THA.26_1,Nakhon Nayok,nakhonnayok
+THA,THA.27_1,Nakhon Pathom,nakhonpathom
+THA,THA.28_1,Nakhon Phanom,nakhonphanom
+THA,THA.29_1,Nakhon Ratchasima,nakhonratchasima
+THA,THA.30_1,Nakhon Sawan,nakhonsawan
+THA,THA.31_1,Nakhon Si Thammarat,nakhonsithammarat
+THA,THA.32_1,Nan,nan
+THA,THA.33_1,Narathiwat,narathiwat
+THA,THA.34_1,Nongbua Lamphu,nongbualamphu
+THA,THA.35_1,Nong Khai,nongkhai
+THA,THA.36_1,Nonthaburi,nonthaburi
+THA,THA.37_1,Pathum Thani,pathumthani
+THA,THA.38_1,Pattani,pattani
+THA,THA.39_1,Phangnga,phangnga
+THA,THA.40_1,Phatthalung,phatthalung
+THA,THA.41_1,Phayao,phayao
+THA,THA.42_1,Phetchabun,phetchabun
+THA,THA.43_1,Phetchaburi,phetchaburi
+THA,THA.44_1,Phichit,phichit
+THA,THA.45_1,Phitsanulok,phitsanulok
+THA,THA.46_1,Phra Nakhon Sri Ayuthaya,phranakhonsriayuthaya
+THA,THA.47_1,Phrae,phrae
+THA,THA.48_1,Phuket,phuket
+THA,THA.49_1,Prachin Buri,prachinburi
+THA,THA.50_1,Phachuap Khiri Khan,phachuapkhirikhan
+THA,THA.51_1,Ranong,ranong
+THA,THA.52_1,Ratchaburi,ratchaburi
+THA,THA.53_1,Rayong,rayong
+THA,THA.54_1,Roi Et,roiet
+THA,THA.55_1,Sa Kaew,sakaew
+THA,THA.56_1,Sakon Nakhon,sakonnakhon
+THA,THA.57_1,Samut Prakan,samutprakan
+THA,THA.58_1,Samut Sakhon,samutsakhon
+THA,THA.59_1,Samut Songkhram,samutsongkhram
+THA,THA.60_1,Saraburi,saraburi
+THA,THA.61_1,Satun,satun
+THA,THA.62_1,Si Sa Ket,sisaket
+THA,THA.63_1,Singburi,singburi
+THA,THA.64_1,Songkhla,songkhla
+THA,THA.65_1,Sukhothai,sukhothai
+THA,THA.66_1,Suphan Buri,suphanburi
+THA,THA.67_1,Surat Thani,suratthani
+THA,THA.68_1,Surin,surin
+THA,THA.69_1,Tak,tak
+THA,THA.70_1,Trang,trang
+THA,THA.71_1,Trat,trat
+THA,THA.72_1,Ubon Ratchathani,ubonratchathani
+THA,THA.73_1,Udon Thani,udonthani
+THA,THA.74_1,Uthai Thani,uthaithani
+THA,THA.75_1,Uttaradit,uttaradit
+THA,THA.76_1,Yala,yala
+THA,THA.77_1,Yasothon,yasothon
+TUR,TUR.1_1,Adana,adana
+TUR,TUR.2_1,Adiyaman,adiyaman
+TUR,TUR.3_1,Afyon,afyon
+TUR,TUR.4_1,Agri,agri
+TUR,TUR.5_1,Aksaray,aksaray
+TUR,TUR.6_1,Amasya,amasya
+TUR,TUR.7_1,Ankara,ankara
+TUR,TUR.8_1,Antalya,antalya
+TUR,TUR.9_1,Ardahan,ardahan
+TUR,TUR.10_1,Artvin,artvin
+TUR,TUR.11_1,Aydin,aydin
+TUR,TUR.12_1,Balikesir,balikesir
+TUR,TUR.13_1,Bart?n,bartn
+TUR,TUR.14_1,Batman,batman
+TUR,TUR.15_1,Bayburt,bayburt
+TUR,TUR.16_1,Bilecik,bilecik
+TUR,TUR.17_1,Bingöl,bingol
+TUR,TUR.18_1,Bitlis,bitlis
+TUR,TUR.19_1,Bolu,bolu
+TUR,TUR.20_1,Burdur,burdur
+TUR,TUR.21_1,Bursa,bursa
+TUR,TUR.22_1,Çanakkale,canakkale
+TUR,TUR.23_1,Çankiri,cankiri
+TUR,TUR.24_1,Çorum,corum
+TUR,TUR.25_1,Denizli,denizli
+TUR,TUR.26_1,Diyarbakir,diyarbakir
+TUR,TUR.27_1,Düzce,duzce
+TUR,TUR.28_1,Edirne,edirne
+TUR,TUR.29_1,Elaz??,elaz
+TUR,TUR.30_1,Erzincan,erzincan
+TUR,TUR.31_1,Erzurum,erzurum
+TUR,TUR.32_1,Eskisehir,eskisehir
+TUR,TUR.33_1,Gaziantep,gaziantep
+TUR,TUR.34_1,Giresun,giresun
+TUR,TUR.35_1,Gümüshane,gumushane
+TUR,TUR.36_1,Hakkari,hakkari
+TUR,TUR.37_1,Hatay,hatay
+TUR,TUR.38_1,I?d?r,idr
+TUR,TUR.39_1,Isparta,isparta
+TUR,TUR.40_1,Istanbul,istanbul
+TUR,TUR.41_1,Izmir,izmir
+TUR,TUR.42_1,K. Maras,kmaras
+TUR,TUR.43_1,Karabük,karabuk
+TUR,TUR.44_1,Karaman,karaman
+TUR,TUR.45_1,Kars,kars
+TUR,TUR.46_1,Kastamonu,kastamonu
+TUR,TUR.47_1,Kayseri,kayseri
+TUR,TUR.48_1,Kilis,kilis
+TUR,TUR.49_1,Kinkkale,kinkkale
+TUR,TUR.50_1,Kirklareli,kirklareli
+TUR,TUR.51_1,Kirsehir,kirsehir
+TUR,TUR.52_1,Kocaeli,kocaeli
+TUR,TUR.53_1,Konya,konya
+TUR,TUR.54_1,Kütahya,kutahya
+TUR,TUR.55_1,Malatya,malatya
+TUR,TUR.56_1,Manisa,manisa
+TUR,TUR.57_1,Mardin,mardin
+TUR,TUR.58_1,Mersin,mersin
+TUR,TUR.59_1,Mugla,mugla
+TUR,TUR.60_1,Mus,mus
+TUR,TUR.61_1,Nevsehir,nevsehir
+TUR,TUR.62_1,Nigde,nigde
+TUR,TUR.63_1,Ordu,ordu
+TUR,TUR.64_1,Osmaniye,osmaniye
+TUR,TUR.65_1,Rize,rize
+TUR,TUR.66_1,Sakarya,sakarya
+TUR,TUR.67_1,Samsun,samsun
+TUR,TUR.68_1,Sanliurfa,sanliurfa
+TUR,TUR.69_1,Siirt,siirt
+TUR,TUR.70_1,Sinop,sinop
+TUR,TUR.71_1,Sirnak,sirnak
+TUR,TUR.72_1,Sivas,sivas
+TUR,TUR.73_1,Tekirdag,tekirdag
+TUR,TUR.74_1,Tokat,tokat
+TUR,TUR.75_1,Trabzon,trabzon
+TUR,TUR.76_1,Tunceli,tunceli
+TUR,TUR.77_1,Usak,usak
+TUR,TUR.78_1,Van,van
+TUR,TUR.79_1,Yalova,yalova
+TUR,TUR.80_1,Yozgat,yozgat
+TUR,TUR.81_1,Zinguldak,zinguldak
+UKR,UKR.1_1,Cherkasy,cherkasy
+UKR,UKR.2_1,Chernihiv,chernihiv
+UKR,UKR.3_1,Chernivtsi,chernivtsi
+UKR,UKR.6_1,Donetsk,donetsk
+UKR,UKR.7_1,Ivano-Frankivsk,ivanofrankivsk
+UKR,UKR.8_1,Kharkiv,kharkiv
+UKR,UKR.9_1,Kherson,kherson
+UKR,UKR.10_1,Khmelnytskiy,khmelnytskiy
+UKR,UKR.11_1,Kiev,kiev
+UKR,UKR.13_1,Kirovohrad,kirovohrad
+UKR,UKR.14_1,Lviv,lviv
+UKR,UKR.15_1,Luhansk,luhansk
+UKR,UKR.16_1,Mykolayiv,mykolayiv
+UKR,UKR.17_1,Odesa,odesa
+UKR,UKR.18_1,Poltava,poltava
+UKR,UKR.19_1,Rivne,rivne
+UKR,UKR.21_1,Sumy,sumy
+UKR,UKR.22_1,Ternopil,ternopil
+UKR,UKR.23_1,Transcarpathia,transcarpathia
+UKR,UKR.24_1,Vinnytsya,vinnytsya
+UKR,UKR.25_1,Volyn,volyn
+UKR,UKR.26_1,Zaporizhzhya,zaporizhzhya
+UKR,UKR.27_1,Zhytomyr,zhytomyr
+USA,USA.1_1,Alabama,alabama
+USA,USA.2_1,Alaska,alaska
+USA,USA.3_1,Arizona,arizona
+USA,USA.4_1,Arkansas,arkansas
+USA,USA.5_1,California,california
+USA,USA.6_1,Colorado,colorado
+USA,USA.7_1,Connecticut,connecticut
+USA,USA.8_1,Delaware,delaware
+USA,USA.9_1,District of Columbia,ofcolumbia
+USA,USA.10_1,Florida,florida
+USA,USA.11_1,Georgia,georgia
+USA,USA.12_1,Hawaii,hawaii
+USA,USA.13_1,Idaho,idaho
+USA,USA.14_1,Illinois,illinois
+USA,USA.15_1,Indiana,indiana
+USA,USA.16_1,Iowa,iowa
+USA,USA.17_1,Kansas,kansas
+USA,USA.18_1,Kentucky,kentucky
+USA,USA.19_1,Louisiana,louisiana
+USA,USA.20_1,Maine,maine
+USA,USA.21_1,Maryland,maryland
+USA,USA.22_1,Massachusetts,massachusetts
+USA,USA.23_1,Michigan,michigan
+USA,USA.24_1,Minnesota,minnesota
+USA,USA.25_1,Mississippi,mississippi
+USA,USA.26_1,Missouri,missouri
+USA,USA.27_1,Montana,montana
+USA,USA.28_1,Nebraska,nebraska
+USA,USA.29_1,Nevada,nevada
+USA,USA.30_1,New Hampshire,newhampshire
+USA,USA.31_1,New Jersey,newjersey
+USA,USA.32_1,New Mexico,newmexico
+USA,USA.33_1,New York,newyork
+USA,USA.34_1,North Carolina,northcarolina
+USA,USA.35_1,North Dakota,northdakota
+USA,USA.36_1,Ohio,ohio
+USA,USA.37_1,Oklahoma,oklahoma
+USA,USA.38_1,Oregon,oregon
+USA,USA.39_1,Pennsylvania,pennsylvania
+USA,USA.40_1,Rhode Island,rhodeisland
+USA,USA.41_1,South Carolina,southcarolina
+USA,USA.42_1,South Dakota,southdakota
+USA,USA.43_1,Tennessee,tennessee
+USA,USA.44_1,Texas,texas
+USA,USA.45_1,Utah,utah
+USA,USA.46_1,Vermont,vermont
+USA,USA.47_1,Virginia,virginia
+USA,USA.48_1,Washington,washington
+USA,USA.49_1,West Virginia,westvirginia
+USA,USA.50_1,Wisconsin,wisconsin
+USA,USA.51_1,Wyoming,wyoming
+UZB,UZB.1_1,Andijon,andijon
+UZB,UZB.2_1,Bukhoro,bukhoro
+UZB,UZB.3_1,Ferghana,ferghana
+UZB,UZB.4_1,Jizzakh,jizzakh
+UZB,UZB.5_1,Karakalpakstan,karakalpakstan
+UZB,UZB.6_1,Kashkadarya,kashkadarya
+UZB,UZB.7_1,Khorezm,khorezm
+UZB,UZB.8_1,Namangan,namangan
+UZB,UZB.9_1,Navoi,navoi
+UZB,UZB.10_1,Samarkand,samarkand
+UZB,UZB.11_1,Sirdaryo,sirdaryo
+UZB,UZB.12_1,Surkhandarya,surkhandarya
+UZB,UZB.13_1,Tashkent City,tashkentcity
+UZB,UZB.14_1,Tashkent,tashkent
+VNM,VNM.1_1,An Giang,angiang
+VNM,VNM.2_1,Bạc Liêu,baclieu
+VNM,VNM.3_1,Bắc Giang,bacgiang
+VNM,VNM.4_1,Bắc Kạn,backan
+VNM,VNM.5_1,Bắc Ninh,bacninh
+VNM,VNM.6_1,Bến Tre,bentre
+VNM,VNM.7_1,Bà Rịa  Vũng Tàu,bariavungtau
+VNM,VNM.8_1,Bình Định,binhinh
+VNM,VNM.9_1,Bình Dương,binhduong
+VNM,VNM.10_1,Bình Phước,binhphuoc
+VNM,VNM.11_1,Bình Thuận,binhthuan
+VNM,VNM.12_1,Cần Thơ,cantho
+VNM,VNM.13_1,Cà Mau,camau
+VNM,VNM.14_1,Cao Bằng,caobang
+VNM,VNM.15_1,Đắk Lắk,aklak
+VNM,VNM.16_1,Đăk Nông,aknong
+VNM,VNM.17_1,Đồng Nai,ongnai
+VNM,VNM.18_1,Đồng Tháp,ongthap
+VNM,VNM.19_1,Đà Nẵng,anang
+VNM,VNM.20_1,Điện Biên,ienbien
+VNM,VNM.21_1,Gia Lai,gialai
+VNM,VNM.22_1,Hải Dương,haiduong
+VNM,VNM.23_1,Hải Phòng,haiphong
+VNM,VNM.24_1,Hậu Giang,haugiang
+VNM,VNM.25_1,Hồ Chí Minh city,hochiminhcity
+VNM,VNM.26_1,Hà Giang,hagiang
+VNM,VNM.27_1,Hà Nội,hanoi
+VNM,VNM.28_1,Hà Nam,hanam
+VNM,VNM.29_1,Hà Tĩnh,hatinh
+VNM,VNM.30_1,Hòa Bình,hoabinh
+VNM,VNM.31_1,Hưng Yên,hungyen
+VNM,VNM.32_1,Khánh Hòa,khanhhoa
+VNM,VNM.33_1,Kiên Giang,kiengiang
+VNM,VNM.34_1,Kon Tum,kontum
+VNM,VNM.35_1,Lạng Sơn,langson
+VNM,VNM.36_1,Lai Châu,laichau
+VNM,VNM.37_1,Lâm Đồng,lamong
+VNM,VNM.38_1,Lào Cai,laocai
+VNM,VNM.39_1,Long An,longan
+VNM,VNM.40_1,Nam Định,naminh
+VNM,VNM.41_1,Nghệ An,nghean
+VNM,VNM.42_1,Ninh Bình,ninhbinh
+VNM,VNM.43_1,Ninh Thuận,ninhthuan
+VNM,VNM.44_1,Phú Thọ,phutho
+VNM,VNM.45_1,Phú Yên,phuyen
+VNM,VNM.46_1,Quảng Bình,quangbinh
+VNM,VNM.47_1,Quảng Nam,quangnam
+VNM,VNM.48_1,Quảng Ngãi,quangngai
+VNM,VNM.49_1,Quảng Ninh,quangninh
+VNM,VNM.50_1,Quảng Trị,quangtri
+VNM,VNM.51_1,Sóc Trăng,soctrang
+VNM,VNM.52_1,Sơn La,sonla
+VNM,VNM.53_1,Tây Ninh,tayninh
+VNM,VNM.54_1,Thừa Thiên  Huế,thuathienhue
+VNM,VNM.55_1,Thái Bình,thaibinh
+VNM,VNM.56_1,Thái Nguyên,thainguyen
+VNM,VNM.57_1,Thanh Hóa,thanhhoa
+VNM,VNM.58_1,Tiền Giang,tiengiang
+VNM,VNM.59_1,Trà Vinh,travinh
+VNM,VNM.60_1,Tuyên Quang,tuyenquang
+VNM,VNM.61_1,Vĩnh Long,vinhlong
+VNM,VNM.62_1,Vĩnh Phúc,vinhphuc
+VNM,VNM.63_1,Yên Bái,yenbai
+ZAF,ZAF.1_1,Eastern Cape,easterncape
+ZAF,ZAF.2_1,Free State,free
+ZAF,ZAF.3_1,Gauteng,gauteng
+ZAF,ZAF.4_1,Kwazulu-Natal,kwazulunatal
+ZAF,ZAF.5_1,Limpopo,limpopo
+ZAF,ZAF.6_1,Mpumalanga,mpumalanga
+ZAF,ZAF.7_1,North West,northwest
+ZAF,ZAF.8_1,Northern Cape,northerncape
+ZAF,ZAF.9_1,Western Cape,westerncape

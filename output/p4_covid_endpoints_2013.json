@@ -1,0 +1,949 @@
+{
+  "note": "Transitions are labelled by end year. 'all' reproduces the frozen natural-nesting values; fine and intermediate rungs are the actual administrative units, national is the sum of the balanced fine units.",
+  "panels": {
+    "US": {
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "units": {
+        "fine": "county",
+        "intermediate": "state"
+      },
+      "all": {
+        "fine": {
+          "transitions": 10,
+          "no_yearfe": 0.03594345055429132,
+          "yearfe": 0.04034004285003474,
+          "common_share": 0.2019811273273555
+        },
+        "intermediate": {
+          "transitions": 10,
+          "no_yearfe": 0.08167487663489545,
+          "yearfe": 0.04912591546852537,
+          "common_share": 0.20325317890353192
+        },
+        "national": {
+          "transitions": 10,
+          "no_yearfe": 0.23887182335157617
+        }
+      },
+      "drop_2020_2021": {
+        "fine": {
+          "transitions": 8,
+          "no_yearfe": 0.022229550979405092,
+          "yearfe": 0.033219141614076464,
+          "common_share": 0.23530084923537978
+        },
+        "intermediate": {
+          "transitions": 8,
+          "no_yearfe": 0.046717034194531104,
+          "yearfe": 0.0512442482651578,
+          "common_share": 0.21924232556620596
+        },
+        "national": {
+          "transitions": 8,
+          "no_yearfe": 0.0045799076269396055
+        }
+      },
+      "drop_2020": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.030358362480264973,
+          "yearfe": 0.03868207527109798,
+          "common_share": 0.2198370189668939
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.057661099199293554,
+          "yearfe": 0.05030128027554465,
+          "common_share": 0.21593951489486576
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.049125863097167516
+        }
+      },
+      "drop_2021": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.02822630733406697,
+          "yearfe": 0.03567269470033044,
+          "common_share": 0.21443387014303586
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.06979960806286073,
+          "yearfe": 0.049841068185049714,
+          "common_share": 0.2030759653165788
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.18256804494382814
+        }
+      },
+      "drop_2022": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.04141186340089181,
+          "yearfe": 0.04308914179155586,
+          "common_share": 0.19263016267093475
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.0816076962750142,
+          "yearfe": 0.045787264592775996,
+          "common_share": 0.20380015131392745
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.2822324935065489
+        }
+      },
+      "drop_2023": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.03169887309591191,
+          "yearfe": 0.042182758405517475,
+          "common_share": 0.21822740665579743
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.07912244051725391,
+          "yearfe": 0.04681028543423717,
+          "common_share": 0.21225888535258383
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.24644207358420162
+        }
+      },
+      "drop_2020_2021_2023": {
+        "fine": {
+          "transitions": 7,
+          "no_yearfe": 0.01517774857742457,
+          "yearfe": 0.034401939196505416,
+          "common_share": 0.2590179714735671
+        },
+        "intermediate": {
+          "transitions": 7,
+          "no_yearfe": 0.040305030188564156,
+          "yearfe": 0.04846900527714136,
+          "common_share": 0.23360268915526294
+        },
+        "national": {
+          "transitions": 7,
+          "no_yearfe": -0.0059275657719193384
+        }
+      },
+      "leave_one_transition_out": {
+        "2015": {
+          "fine": 0.04073598945546102,
+          "national": 0.39795684853981245
+        },
+        "2016": {
+          "fine": 0.027320514133884883,
+          "national": 0.2443656892513503
+        },
+        "2017": {
+          "fine": 0.06554074387678703,
+          "national": 0.3073302928177098
+        },
+        "2018": {
+          "fine": 0.03253283108566958,
+          "national": 0.24184689365150894
+        },
+        "2019": {
+          "fine": 0.02645972880522907,
+          "national": 0.23959670540572783
+        },
+        "2020": {
+          "fine": 0.030358362480264973,
+          "national": 0.049125863097167516
+        },
+        "2021": {
+          "fine": 0.02822630733406697,
+          "national": 0.18256804494382814
+        },
+        "2022": {
+          "fine": 0.04141186340089181,
+          "national": 0.2822324935065489
+        },
+        "2023": {
+          "fine": 0.03169887309591191,
+          "national": 0.24644207358420162
+        },
+        "2024": {
+          "fine": 0.03889781247108439,
+          "national": 0.23932036432858902
+        }
+      },
+      "official_national": {
+        "all": 0.24562701473237875,
+        "drop_2020_2021": 0.012164087927496096,
+        "drop_2020": 0.054702488385066916,
+        "drop_2021": 0.19167182537369185,
+        "drop_2022": 0.2794457961785744,
+        "drop_2023": 0.2527996660418301,
+        "drop_2020_2021_2023": 0.0020397999806924163
+      }
+    },
+    "BR": {
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "units": {
+        "fine": "municipality",
+        "intermediate": "state"
+      },
+      "all": {
+        "fine": {
+          "transitions": 10,
+          "no_yearfe": 0.06269102733172807,
+          "yearfe": 0.02971696876060008,
+          "common_share": 0.24067406614758244
+        },
+        "intermediate": {
+          "transitions": 10,
+          "no_yearfe": 0.23336651532526037,
+          "yearfe": 0.09333908360845045,
+          "common_share": 0.5460226283507469
+        },
+        "national": {
+          "transitions": 10,
+          "no_yearfe": 0.32262787214759003
+        }
+      },
+      "drop_2020_2021": {
+        "fine": {
+          "transitions": 8,
+          "no_yearfe": 0.053122204399011774,
+          "yearfe": 0.010746559907860291,
+          "common_share": 0.2832618709269385
+        },
+        "intermediate": {
+          "transitions": 8,
+          "no_yearfe": 0.21321225186986234,
+          "yearfe": 0.05157365866085336,
+          "common_share": 0.5728257869140858
+        },
+        "national": {
+          "transitions": 8,
+          "no_yearfe": 0.2759087166121882
+        }
+      },
+      "drop_2020": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.05639245381021123,
+          "yearfe": 0.01898230810848488,
+          "common_share": 0.25841105239214085
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.21177883085346788,
+          "yearfe": 0.05330737785348356,
+          "common_share": 0.5569340668430097
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.2800692119131165
+        }
+      },
+      "drop_2021": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.06045719659379858,
+          "yearfe": 0.023644665200120308,
+          "common_share": 0.2620872559431502
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.23303378422256896,
+          "yearfe": 0.09422459570455113,
+          "common_share": 0.5605180381234414
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.3124080174698099
+        }
+      },
+      "drop_2022": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.0712271273731635,
+          "yearfe": 0.03978815289445166,
+          "common_share": 0.2609376207704387
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.26121555798607077,
+          "yearfe": 0.11897478221515277,
+          "common_share": 0.5594395394037431
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.3457441396429866
+        }
+      },
+      "drop_2023": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.04359750936835429,
+          "yearfe": 0.033360004884787735,
+          "common_share": 0.21359808720565485
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.1843283098368825,
+          "yearfe": 0.08081667706497739,
+          "common_share": 0.39544007441898404
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.3718830260321478
+        }
+      },
+      "drop_2020_2021_2023": {
+        "fine": {
+          "transitions": 7,
+          "no_yearfe": 0.021997223757261642,
+          "yearfe": 0.01179937524726844,
+          "common_share": 0.25556523130303405
+        },
+        "intermediate": {
+          "transitions": 7,
+          "no_yearfe": 0.13747402661500308,
+          "yearfe": 0.03077961327723967,
+          "common_share": 0.4231276906911679
+        },
+        "national": {
+          "transitions": 7,
+          "no_yearfe": 0.2655108081885788
+        }
+      },
+      "leave_one_transition_out": {
+        "2014": {
+          "fine": 0.06543064515170438,
+          "national": 0.3271654828506939
+        },
+        "2015": {
+          "fine": 0.0545118186530375,
+          "national": 0.2375511467567862
+        },
+        "2016": {
+          "fine": 0.06074421792121749,
+          "national": 0.2809653121696647
+        },
+        "2017": {
+          "fine": 0.0867730454852624,
+          "national": 0.37661750810902517
+        },
+        "2018": {
+          "fine": 0.06331643294306333,
+          "national": 0.33564101443995703
+        },
+        "2019": {
+          "fine": 0.06347048034214411,
+          "national": 0.3853599326278853
+        },
+        "2020": {
+          "fine": 0.05639245381021123,
+          "national": 0.2800692119131165
+        },
+        "2021": {
+          "fine": 0.06045719659379858,
+          "national": 0.3124080174698099
+        },
+        "2022": {
+          "fine": 0.0712271273731635,
+          "national": 0.3457441396429866
+        },
+        "2023": {
+          "fine": 0.04359750936835429,
+          "national": 0.3718830260321478
+        }
+      }
+    },
+    "DE": {
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "units": {
+        "fine": "nuts3",
+        "intermediate": "nuts1"
+      },
+      "all": {
+        "fine": {
+          "transitions": 10,
+          "no_yearfe": 0.029857776647579066,
+          "yearfe": 0.0011208608966785708,
+          "common_share": 0.3909547719533898
+        },
+        "intermediate": {
+          "transitions": 10,
+          "no_yearfe": 0.05193678677937097,
+          "yearfe": -0.005745175854545419,
+          "common_share": 0.5567138836688241
+        },
+        "national": {
+          "transitions": 10,
+          "no_yearfe": 0.1240286177322003
+        }
+      },
+      "drop_2020_2021": {
+        "fine": {
+          "transitions": 8,
+          "no_yearfe": 0.0381356535444415,
+          "yearfe": 0.0008373322411531694,
+          "common_share": 0.4038890249224657
+        },
+        "intermediate": {
+          "transitions": 8,
+          "no_yearfe": 0.06007550044278149,
+          "yearfe": 0.026920099016193296,
+          "common_share": 0.5601259708828304
+        },
+        "national": {
+          "transitions": 8,
+          "no_yearfe": 0.13534667428475555
+        }
+      },
+      "drop_2020": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.04525824150019254,
+          "yearfe": 8.712737015235395e-05,
+          "common_share": 0.4004049243696642
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.07745593271096197,
+          "yearfe": -0.0077351026302016805,
+          "common_share": 0.5584900489078968
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.17382943727227193
+        }
+      },
+      "drop_2021": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.01830418542041191,
+          "yearfe": 0.0019153406245118524,
+          "common_share": 0.39523067049540317
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.024891812971573418,
+          "yearfe": 0.028474488739518536,
+          "common_share": 0.5602098268908358
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.07243211708282861
+        }
+      },
+      "drop_2022": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.03565523343159474,
+          "yearfe": -0.0031240577505150984,
+          "common_share": 0.3916455614286267
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.0642995591953669,
+          "yearfe": -0.021852159083515364,
+          "common_share": 0.5608368497290941
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.14749560318954907
+        }
+      },
+      "drop_2023": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.017804904614578336,
+          "yearfe": 0.005905670556815876,
+          "common_share": 0.3833596590094033
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.006533768908740027,
+          "yearfe": -0.0241198438159563,
+          "common_share": 0.5500690633693843
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.06863000709994205
+        }
+      },
+      "drop_2020_2021_2023": {
+        "fine": {
+          "transitions": 7,
+          "no_yearfe": 0.02345770372435831,
+          "yearfe": 0.006336871035425267,
+          "common_share": 0.40356258814032103
+        },
+        "intermediate": {
+          "transitions": 7,
+          "no_yearfe": 0.012168889066272259,
+          "yearfe": 0.008225417720883822,
+          "common_share": 0.5599812956077926
+        },
+        "national": {
+          "transitions": 7,
+          "no_yearfe": 0.07032863654257618
+        }
+      },
+      "leave_one_transition_out": {
+        "2014": {
+          "fine": 0.03717348863882449,
+          "national": 0.13482006441685326
+        },
+        "2015": {
+          "fine": 0.031082257124756815,
+          "national": 0.12224180394585187
+        },
+        "2016": {
+          "fine": 0.04027404907030347,
+          "national": 0.15251705312982913
+        },
+        "2017": {
+          "fine": -0.01615778240742171,
+          "national": 0.041859800415547904
+        },
+        "2018": {
+          "fine": 0.033952198919422444,
+          "national": 0.13780685656885497
+        },
+        "2019": {
+          "fine": 0.03843861514134201,
+          "national": 0.14897728454906875
+        },
+        "2020": {
+          "fine": 0.04525824150019254,
+          "national": 0.17382943727227193
+        },
+        "2021": {
+          "fine": 0.01830418542041191,
+          "national": 0.07243211708282861
+        },
+        "2022": {
+          "fine": 0.03565523343159474,
+          "national": 0.14749560318954907
+        },
+        "2023": {
+          "fine": 0.017804904614578336,
+          "national": 0.06863000709994205
+        }
+      }
+    },
+    "IT": {
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "units": {
+        "fine": "nuts3",
+        "intermediate": "nuts1"
+      },
+      "all": {
+        "fine": {
+          "transitions": 10,
+          "no_yearfe": 0.12256824231000558,
+          "yearfe": -0.020982081107010445,
+          "common_share": 0.550879686668726
+        },
+        "intermediate": {
+          "transitions": 10,
+          "no_yearfe": 0.20711000356097772,
+          "yearfe": 0.10081258531182201,
+          "common_share": 0.8158933611304723
+        },
+        "national": {
+          "transitions": 10,
+          "no_yearfe": 0.2376270356528833
+        }
+      },
+      "drop_2020_2021": {
+        "fine": {
+          "transitions": 8,
+          "no_yearfe": -0.017827228265827357,
+          "yearfe": 0.011128593797901671,
+          "common_share": 0.5927443652121119
+        },
+        "intermediate": {
+          "transitions": 8,
+          "no_yearfe": -0.04648202617187871,
+          "yearfe": 0.10026085058984026,
+          "common_share": 0.8346496028177169
+        },
+        "national": {
+          "transitions": 8,
+          "no_yearfe": -0.08930867995844065
+        }
+      },
+      "drop_2020": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.05850263860628553,
+          "yearfe": -0.0038344511562859638,
+          "common_share": 0.5752153279923683
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.0917840039377061,
+          "yearfe": 0.10502291904632152,
+          "common_share": 0.8261575176081631
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.09552082902988868
+        }
+      },
+      "drop_2021": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.03713526194353133,
+          "yearfe": -0.009833434858020594,
+          "common_share": 0.563637266493014
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.048107511022327805,
+          "yearfe": 0.09603773429946437,
+          "common_share": 0.8226000384556768
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.022152136235002968
+        }
+      },
+      "drop_2022": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.20642811644700754,
+          "yearfe": -0.03256613588664573,
+          "common_share": 0.5532000972588598
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.354612966716402,
+          "yearfe": -0.004389555702874651,
+          "common_share": 0.8603754097511787
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.4368465591632348
+        }
+      },
+      "drop_2023": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.13060029726253497,
+          "yearfe": -0.021024723695168803,
+          "common_share": 0.568589142926814
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.22230152988784732,
+          "yearfe": 0.16656457916387257,
+          "common_share": 0.8290250743523093
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.24668103858377904
+        }
+      },
+      "drop_2020_2021_2023": {
+        "fine": {
+          "transitions": 7,
+          "no_yearfe": -0.02240161325642946,
+          "yearfe": 0.01576934893709523,
+          "common_share": 0.617449979327088
+        },
+        "intermediate": {
+          "transitions": 7,
+          "no_yearfe": -0.049403535633908625,
+          "yearfe": 0.18266422534007332,
+          "common_share": 0.8506795208332453
+        },
+        "national": {
+          "transitions": 7,
+          "no_yearfe": -0.10369115691009824
+        }
+      },
+      "leave_one_transition_out": {
+        "2014": {
+          "fine": 0.1342729133651827,
+          "national": 0.23869737677896063
+        },
+        "2015": {
+          "fine": 0.12507680912804106,
+          "national": 0.24191090178661603
+        },
+        "2016": {
+          "fine": 0.12454330246299858,
+          "national": 0.23952716330501975
+        },
+        "2017": {
+          "fine": 0.15824185331800764,
+          "national": 0.5290340470748622
+        },
+        "2018": {
+          "fine": 0.12974836694139658,
+          "national": 0.2694687531329306
+        },
+        "2019": {
+          "fine": 0.13193885480605755,
+          "national": 0.25929425241809817
+        },
+        "2020": {
+          "fine": 0.05850263860628553,
+          "national": 0.09552082902988868
+        },
+        "2021": {
+          "fine": 0.03713526194353133,
+          "national": 0.022152136235002968
+        },
+        "2022": {
+          "fine": 0.20642811644700754,
+          "national": 0.4368465591632348
+        },
+        "2023": {
+          "fine": 0.13060029726253497,
+          "national": 0.24668103858377904
+        }
+      }
+    },
+    "FR": {
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "units": {
+        "fine": "nuts3",
+        "intermediate": "nuts1"
+      },
+      "all": {
+        "fine": {
+          "transitions": 10,
+          "no_yearfe": -0.024944113233945995,
+          "yearfe": -0.0004782093690068746,
+          "common_share": 0.6349742935955469
+        },
+        "intermediate": {
+          "transitions": 10,
+          "no_yearfe": -0.011597183446538867,
+          "yearfe": -0.04996981036221186,
+          "common_share": 0.739066657605851
+        },
+        "national": {
+          "transitions": 10,
+          "no_yearfe": 0.0036739246050933663
+        }
+      },
+      "drop_2020_2021": {
+        "fine": {
+          "transitions": 8,
+          "no_yearfe": -0.028239530959021028,
+          "yearfe": -0.008981360839065797,
+          "common_share": 0.6529440683182461
+        },
+        "intermediate": {
+          "transitions": 8,
+          "no_yearfe": -0.02741078729336247,
+          "yearfe": -0.05597521098738287,
+          "common_share": 0.7487799301500789
+        },
+        "national": {
+          "transitions": 8,
+          "no_yearfe": -0.003426987102603043
+        }
+      },
+      "drop_2020": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": -0.01721030407148395,
+          "yearfe": -0.0031854810075263654,
+          "common_share": 0.6450950666379913
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": -0.00901819126553056,
+          "yearfe": -0.04905116312643073,
+          "common_share": 0.7442558163184766
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.01494682751475938
+        }
+      },
+      "drop_2021": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": -0.03719503919998069,
+          "yearfe": -0.005873582543805858,
+          "common_share": 0.6427662451171032
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": -0.032765740963475544,
+          "yearfe": -0.05673565142985308,
+          "common_share": 0.7435294301257204
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": -0.017787922947317954
+        }
+      },
+      "drop_2022": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": -0.025786301804980875,
+          "yearfe": -0.004058060995979207,
+          "common_share": 0.6456926382534999
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": -0.011240097821933083,
+          "yearfe": -0.059193972326856664,
+          "common_share": 0.7439183410144724
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.006579899765271234
+        }
+      },
+      "drop_2023": {
+        "fine": {
+          "transitions": 9,
+          "no_yearfe": 0.05284702632170375,
+          "yearfe": 0.03301970795076463,
+          "common_share": 0.2735218766718847
+        },
+        "intermediate": {
+          "transitions": 9,
+          "no_yearfe": 0.10407419031188271,
+          "yearfe": 0.01558304025933606,
+          "common_share": 0.48972921254936314
+        },
+        "national": {
+          "transitions": 9,
+          "no_yearfe": 0.15514536622018973
+        }
+      },
+      "drop_2020_2021_2023": {
+        "fine": {
+          "transitions": 7,
+          "no_yearfe": 0.015053105760904323,
+          "yearfe": 0.02133494058598868,
+          "common_share": 0.3093759870825012
+        },
+        "intermediate": {
+          "transitions": 7,
+          "no_yearfe": -0.011464596196167411,
+          "yearfe": 0.011225728883012312,
+          "common_share": 0.5141571032136678
+        },
+        "national": {
+          "transitions": 7,
+          "no_yearfe": -0.11648616980350157
+        }
+      },
+      "leave_one_transition_out": {
+        "2014": {
+          "fine": -0.028074874711392743,
+          "national": 0.006510340745593586
+        },
+        "2015": {
+          "fine": -0.02626680189292661,
+          "national": 0.00425582950890302
+        },
+        "2016": {
+          "fine": -0.025476043259324982,
+          "national": 0.004613205097737793
+        },
+        "2017": {
+          "fine": -0.03393762715322568,
+          "national": -0.004322057089662613
+        },
+        "2018": {
+          "fine": -0.024917199022872833,
+          "national": 0.0014919080614613828
+        },
+        "2019": {
+          "fine": -0.02515005774835093,
+          "national": 0.0031411955145077544
+        },
+        "2020": {
+          "fine": -0.01721030407148395,
+          "national": 0.01494682751475938
+        },
+        "2021": {
+          "fine": -0.03719503919998069,
+          "national": -0.017787922947317954
+        },
+        "2022": {
+          "fine": -0.025786301804980875,
+          "national": 0.006579899765271234
+        },
+        "2023": {
+          "fine": 0.05284702632170375,
+          "national": 0.15514536622018973
+        }
+      }
+    }
+  }
+}

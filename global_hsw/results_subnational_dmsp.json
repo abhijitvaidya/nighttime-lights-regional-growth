@@ -1,0 +1,1658 @@
+{
+  "meta": {
+    "sensor": "DMSP-OLS stable_lights",
+    "years": "1992-2013",
+    "gdp": "DOSE constant-2015 LCU total real GRP",
+    "n_region_years": 24905,
+    "n_regions": 1429,
+    "n_countries": 70
+  },
+  "per_country": {
+    "ARG": {
+      "n_obs": 270,
+      "n_units": 16,
+      "unit_year_fe": {
+        "psi": -0.06001675580932288,
+        "se": 0.18267163296069738,
+        "p": 0.7427922413861152
+      },
+      "growth_yearfe": {
+        "psi": 0.04033997240213375,
+        "se": 0.039644028468384655,
+        "p": 0.3099681058026893,
+        "n": 250
+      },
+      "per_unit_growth_corr_median": 0.0060049210156565,
+      "per_unit_growth_corr_pos_share": 0.5,
+      "placebo_unit_fe_mean": 0.42023172416193777,
+      "placebo_artefact_share": 1.0379162818159524
+    },
+    "AUS": {
+      "n_obs": 176,
+      "n_units": 8,
+      "unit_year_fe": {
+        "psi": 0.6733419256277093,
+        "se": 0.41072941862027895,
+        "p": 0.10328698772919931
+      },
+      "growth_yearfe": {
+        "psi": 0.06722820327959632,
+        "se": 0.05243282075987119,
+        "p": 0.20181241446065679,
+        "n": 168
+      },
+      "per_unit_growth_corr_median": 0.050474121762247304,
+      "per_unit_growth_corr_pos_share": 0.625,
+      "placebo_unit_fe_mean": 0.881845125288249,
+      "placebo_artefact_share": 0.90597954512917
+    },
+    "AUT": {
+      "n_obs": 126,
+      "n_units": 9,
+      "unit_year_fe": {
+        "psi": 0.04380153829897539,
+        "se": 0.03203471135744127,
+        "p": 0.1745030793304101
+      },
+      "growth_yearfe": {
+        "psi": -0.020637255691514048,
+        "se": 0.010174943672448707,
+        "p": 0.04511669800261031,
+        "n": 117
+      },
+      "per_unit_growth_corr_median": -0.05214183451272017,
+      "per_unit_growth_corr_pos_share": 0.1111111111111111,
+      "placebo_unit_fe_mean": 0.18593660416928334,
+      "placebo_artefact_share": 0.9761136114859277
+    },
+    "AZE": {
+      "n_obs": 80,
+      "n_units": 10,
+      "unit_year_fe": {
+        "psi": 0.5412328066620357,
+        "se": 0.12885304333221556,
+        "p": 8.679806838318704e-05
+      },
+      "growth_yearfe": {
+        "psi": -0.010074240429712614,
+        "se": 0.20905606541758445,
+        "p": 0.9617203709601971,
+        "n": 70
+      },
+      "per_unit_growth_corr_median": 0.05252798557062413,
+      "per_unit_growth_corr_pos_share": 0.5,
+      "placebo_unit_fe_mean": 0.45677720387174076,
+      "placebo_artefact_share": 0.8469628102182857
+    },
+    "BGR": {
+      "n_obs": 392,
+      "n_units": 28,
+      "unit_year_fe": {
+        "psi": 0.013749367838802195,
+        "se": 0.09220409676124612,
+        "p": 0.8815457442975134
+      },
+      "growth_yearfe": {
+        "psi": -0.004074011061488332,
+        "se": 0.026130163271418726,
+        "p": 0.8761921189061996,
+        "n": 364
+      },
+      "per_unit_growth_corr_median": 0.04075324464142846,
+      "per_unit_growth_corr_pos_share": 0.5714285714285714,
+      "placebo_unit_fe_mean": 0.10544873786086771,
+      "placebo_artefact_share": 0.9798538743302001
+    },
+    "BOL": {
+      "n_obs": 198,
+      "n_units": 9,
+      "unit_year_fe": {
+        "psi": 0.46802177481524837,
+        "se": 0.20239249785264704,
+        "p": 0.021973460570424486
+      },
+      "growth_yearfe": {
+        "psi": 0.07351963142481564,
+        "se": 0.023033131499996418,
+        "p": 0.001688960954733032,
+        "n": 189
+      },
+      "per_unit_growth_corr_median": 0.18454624122674698,
+      "per_unit_growth_corr_pos_share": 0.8888888888888888,
+      "placebo_unit_fe_mean": 0.5454169085540558,
+      "placebo_artefact_share": 0.801826383362998
+    },
+    "BRA": {
+      "n_obs": 506,
+      "n_units": 23,
+      "unit_year_fe": {
+        "psi": 0.37984176245646284,
+        "se": 0.10391380978221543,
+        "p": 0.00028638681368731156
+      },
+      "growth_yearfe": {
+        "psi": 0.0015539934674607394,
+        "se": 0.04479058605256961,
+        "p": 0.9723382483404728,
+        "n": 483
+      },
+      "per_unit_growth_corr_median": 0.19865563176886958,
+      "per_unit_growth_corr_pos_share": 0.8260869565217391,
+      "placebo_unit_fe_mean": 0.6547007649235735,
+      "placebo_artefact_share": 0.9376994294427416
+    },
+    "CAN": {
+      "n_obs": 200,
+      "n_units": 12,
+      "unit_year_fe": {
+        "psi": 0.0191358381756518,
+        "se": 0.01865215597840468,
+        "p": 0.3063728538943322
+      },
+      "growth_yearfe": {
+        "psi": 0.000863184068859463,
+        "se": 0.0049668780171799745,
+        "p": 0.862237593751249,
+        "n": 188
+      },
+      "per_unit_growth_corr_median": 0.1391430928435874,
+      "per_unit_growth_corr_pos_share": 0.9166666666666666,
+      "placebo_unit_fe_mean": 0.0643133510043561,
+      "placebo_artefact_share": 0.828979413407876
+    },
+    "CHE": {
+      "n_obs": 156,
+      "n_units": 26,
+      "unit_year_fe": {
+        "psi": 0.008739782686619494,
+        "se": 0.026280760043333493,
+        "p": 0.7400321987276577
+      },
+      "growth_yearfe": {
+        "psi": 0.014502427582170378,
+        "se": 0.015075955177979897,
+        "p": 0.3379430866858839,
+        "n": 130
+      },
+      "per_unit_growth_corr_median": 0.10384294755954496,
+      "per_unit_growth_corr_pos_share": 0.6538461538461539,
+      "placebo_unit_fe_mean": 0.0624811816684951,
+      "placebo_artefact_share": 0.9869008719369978
+    },
+    "CHL": {
+      "n_obs": 180,
+      "n_units": 11,
+      "unit_year_fe": {
+        "psi": 0.45339272437515404,
+        "se": 0.06034925293227249,
+        "p": 4.6118664442929e-12
+      },
+      "growth_yearfe": {
+        "psi": -0.011208238307345998,
+        "se": 0.10385831567230684,
+        "p": 0.9142126409540547,
+        "n": 158
+      },
+      "per_unit_growth_corr_median": -0.06564997404823163,
+      "per_unit_growth_corr_pos_share": 0.45454545454545453,
+      "placebo_unit_fe_mean": 0.6445591301142524,
+      "placebo_artefact_share": 0.8547850879568393
+    },
+    "CHN": {
+      "n_obs": 682,
+      "n_units": 31,
+      "unit_year_fe": {
+        "psi": 0.09215123325579065,
+        "se": 0.060774378103658995,
+        "p": 0.12994986515512807
+      },
+      "growth_yearfe": {
+        "psi": 0.02210629637740552,
+        "se": 0.01336406860245941,
+        "p": 0.09859408190710206,
+        "n": 651
+      },
+      "per_unit_growth_corr_median": 0.0864183438720815,
+      "per_unit_growth_corr_pos_share": 0.6451612903225806,
+      "placebo_unit_fe_mean": 1.2722455793732736,
+      "placebo_artefact_share": 0.9907501124983614
+    },
+    "COL": {
+      "n_obs": 669,
+      "n_units": 31,
+      "unit_year_fe": {
+        "psi": 0.13882004347220123,
+        "se": 0.16786309251470238,
+        "p": 0.4085665166374648
+      },
+      "growth_yearfe": {
+        "psi": 0.016832757682202062,
+        "se": 0.022577549677702265,
+        "p": 0.45622238824766637,
+        "n": 637
+      },
+      "per_unit_growth_corr_median": 0.07013984298262423,
+      "per_unit_growth_corr_pos_share": 0.6129032258064516,
+      "placebo_unit_fe_mean": 0.2732369224974917,
+      "placebo_artefact_share": 0.8449353939377452
+    },
+    "CZE": {
+      "n_obs": 266,
+      "n_units": 14,
+      "unit_year_fe": {
+        "psi": 0.1055937049787181,
+        "se": 0.07358732134836195,
+        "p": 0.15264389185929828
+      },
+      "growth_yearfe": {
+        "psi": -0.0283171167567851,
+        "se": 0.014764393648925227,
+        "p": 0.05634197095125559,
+        "n": 252
+      },
+      "per_unit_growth_corr_median": -0.10848550889214309,
+      "per_unit_growth_corr_pos_share": 0.2857142857142857,
+      "placebo_unit_fe_mean": 0.1036770538504374,
+      "placebo_artefact_share": 0.9072157812654075
+    },
+    "DEU": {
+      "n_obs": 352,
+      "n_units": 16,
+      "unit_year_fe": {
+        "psi": 0.2264684014508002,
+        "se": 0.033912034218996884,
+        "p": 1.0996648036609713e-10
+      },
+      "growth_yearfe": {
+        "psi": 0.02596882384955963,
+        "se": 0.007820103169201413,
+        "p": 0.001003474265562465,
+        "n": 336
+      },
+      "per_unit_growth_corr_median": 0.03651357477853588,
+      "per_unit_growth_corr_pos_share": 0.6875,
+      "placebo_unit_fe_mean": 0.19206874914047256,
+      "placebo_artefact_share": 0.7802411362966947
+    },
+    "DNK": {
+      "n_obs": 105,
+      "n_units": 5,
+      "unit_year_fe": {
+        "psi": -0.08469017617539377,
+        "se": 0.028920412571700253,
+        "p": 0.004450380503496554
+      },
+      "growth_yearfe": {
+        "psi": -0.05254420431572139,
+        "se": 0.014516405997927346,
+        "p": 0.0005188142854979372,
+        "n": 100
+      },
+      "per_unit_growth_corr_median": -0.06714321560110265,
+      "per_unit_growth_corr_pos_share": 0.4,
+      "placebo_unit_fe_mean": 0.011391022745667485,
+      "placebo_artefact_share": 2.2128975515201885
+    },
+    "ECU": {
+      "n_obs": 344,
+      "n_units": 22,
+      "unit_year_fe": {
+        "psi": -0.47642784905221625,
+        "se": 0.30537598972273833,
+        "p": 0.1197615174315374
+      },
+      "growth_yearfe": {
+        "psi": 0.12675887700168192,
+        "se": 0.04801725876059487,
+        "p": 0.008826422803246636,
+        "n": 258
+      },
+      "per_unit_growth_corr_median": -0.022700764201605675,
+      "per_unit_growth_corr_pos_share": 0.45454545454545453,
+      "placebo_unit_fe_mean": 0.7037275635567031,
+      "placebo_artefact_share": 1.142535539415869
+    },
+    "ESP": {
+      "n_obs": 396,
+      "n_units": 18,
+      "unit_year_fe": {
+        "psi": -0.1461791430816441,
+        "se": 0.15296236891786943,
+        "p": 0.3398954078289378
+      },
+      "growth_yearfe": {
+        "psi": -0.0452736734087743,
+        "se": 0.03881615483596383,
+        "p": 0.24424902129492798,
+        "n": 378
+      },
+      "per_unit_growth_corr_median": 0.07110793618351541,
+      "per_unit_growth_corr_pos_share": 0.8333333333333334,
+      "placebo_unit_fe_mean": 0.8795223741273026,
+      "placebo_artefact_share": 1.023731891214264
+    },
+    "EST": {
+      "n_obs": 285,
+      "n_units": 15,
+      "unit_year_fe": {
+        "psi": -0.01739273558105189,
+        "se": 0.031003722654461857,
+        "p": 0.5753057526376208
+      },
+      "growth_yearfe": {
+        "psi": 0.021408802132227144,
+        "se": 0.02938714786480796,
+        "p": 0.46698118449429904,
+        "n": 270
+      },
+      "per_unit_growth_corr_median": -0.07745848267337756,
+      "per_unit_growth_corr_pos_share": 0.4,
+      "placebo_unit_fe_mean": 0.13627301490287658,
+      "placebo_artefact_share": 1.0222503816524413
+    },
+    "FIN": {
+      "n_obs": 110,
+      "n_units": 5,
+      "unit_year_fe": {
+        "psi": 0.006432042710935853,
+        "se": 0.04614367996261434,
+        "p": 0.8894783657986989
+      },
+      "growth_yearfe": {
+        "psi": 0.06451313298912113,
+        "se": 0.02866598091422575,
+        "p": 0.027061164780891822,
+        "n": 105
+      },
+      "per_unit_growth_corr_median": 0.04823531523376076,
+      "per_unit_growth_corr_pos_share": 0.6,
+      "placebo_unit_fe_mean": 0.14826286918777867,
+      "placebo_artefact_share": 1.0011919152121804
+    },
+    "FRA": {
+      "n_obs": 286,
+      "n_units": 13,
+      "unit_year_fe": {
+        "psi": -0.10825488883577034,
+        "se": 0.07758194698944842,
+        "p": 0.16414004103001512
+      },
+      "growth_yearfe": {
+        "psi": -0.03947338424659029,
+        "se": 0.014070841783454052,
+        "p": 0.005420107133828456,
+        "n": 273
+      },
+      "per_unit_growth_corr_median": -0.14757882007628445,
+      "per_unit_growth_corr_pos_share": 0.15384615384615385,
+      "placebo_unit_fe_mean": 0.40711372056233314,
+      "placebo_artefact_share": 1.030540713102854
+    },
+    "GEO": {
+      "n_obs": 64,
+      "n_units": 8,
+      "unit_year_fe": {
+        "psi": -0.24820906138429102,
+        "se": 0.08453128363440066,
+        "p": 0.005086904990938335
+      },
+      "growth_yearfe": {
+        "psi": -0.10232823900543751,
+        "se": 0.071729685976043,
+        "p": 0.16017300671836265,
+        "n": 56
+      },
+      "per_unit_growth_corr_median": 0.2315963919504007,
+      "per_unit_growth_corr_pos_share": 0.75,
+      "placebo_unit_fe_mean": 0.2639068720944268,
+      "placebo_artefact_share": 1.2240553068058013
+    },
+    "GRC": {
+      "n_obs": 112,
+      "n_units": 7,
+      "unit_year_fe": {
+        "psi": -0.4466439724342249,
+        "se": 0.15490374321012929,
+        "p": 0.0049328506323134125
+      },
+      "growth_yearfe": {
+        "psi": -0.009769257524218755,
+        "se": 0.01400210935580986,
+        "p": 0.4873153846149936,
+        "n": 98
+      },
+      "per_unit_growth_corr_median": -0.18974822098825173,
+      "per_unit_growth_corr_pos_share": 0.14285714285714285,
+      "placebo_unit_fe_mean": 1.2008417186714502,
+      "placebo_artefact_share": 1.0438488156874746
+    },
+    "HRV": {
+      "n_obs": 294,
+      "n_units": 21,
+      "unit_year_fe": {
+        "psi": 0.06184328568137949,
+        "se": 0.053832542943451155,
+        "p": 0.2516947710316326
+      },
+      "growth_yearfe": {
+        "psi": -0.006811860108138667,
+        "se": 0.02029572532021811,
+        "p": 0.7374213935055707,
+        "n": 273
+      },
+      "per_unit_growth_corr_median": -0.14538421637048088,
+      "per_unit_growth_corr_pos_share": 0.23809523809523808,
+      "placebo_unit_fe_mean": 0.044521675191221126,
+      "placebo_artefact_share": 0.8000449589898881
+    },
+    "HUN": {
+      "n_obs": 400,
+      "n_units": 20,
+      "unit_year_fe": {
+        "psi": 0.15605863157109606,
+        "se": 0.0683690154990429,
+        "p": 0.02303696055489457
+      },
+      "growth_yearfe": {
+        "psi": 0.013199153235478954,
+        "se": 0.014528104851500153,
+        "p": 0.3642084619713175,
+        "n": 380
+      },
+      "per_unit_growth_corr_median": 0.06725817932133939,
+      "per_unit_growth_corr_pos_share": 0.7,
+      "placebo_unit_fe_mean": 0.017233266725460043,
+      "placebo_artefact_share": 0.2525758331844829
+    },
+    "IDN": {
+      "n_obs": 602,
+      "n_units": 30,
+      "unit_year_fe": {
+        "psi": 0.28406182586681683,
+        "se": 0.08836645747496599,
+        "p": 0.0013827919726621118
+      },
+      "growth_yearfe": {
+        "psi": 0.021950167080779376,
+        "se": 0.019092587333285106,
+        "p": 0.2508024368997668,
+        "n": 546
+      },
+      "per_unit_growth_corr_median": 0.3732796766128319,
+      "per_unit_growth_corr_pos_share": 0.9666666666666667,
+      "placebo_unit_fe_mean": 0.5374397339206909,
+      "placebo_artefact_share": 0.8854793570886844
+    },
+    "IND": {
+      "n_obs": 695,
+      "n_units": 32,
+      "unit_year_fe": {
+        "psi": 0.2636940370434549,
+        "se": 0.07745615480135802,
+        "p": 0.0007043767115819666
+      },
+      "growth_yearfe": {
+        "psi": 0.037844001650226715,
+        "se": 0.026387220510525267,
+        "p": 0.15201108052156043,
+        "n": 660
+      },
+      "per_unit_growth_corr_median": 0.12535373402712746,
+      "per_unit_growth_corr_pos_share": 0.75,
+      "placebo_unit_fe_mean": 1.0571446285656165,
+      "placebo_artefact_share": 0.9374754946786059
+    },
+    "IRL": {
+      "n_obs": 489,
+      "n_units": 26,
+      "unit_year_fe": {
+        "psi": 0.049393133296498984,
+        "se": 0.0542836424089386,
+        "p": 0.3633645834073542
+      },
+      "growth_yearfe": {
+        "psi": -0.028159482075330255,
+        "se": 0.015512200463084002,
+        "p": 0.07015048922846967,
+        "n": 463
+      },
+      "per_unit_growth_corr_median": 0.10834557507401439,
+      "per_unit_growth_corr_pos_share": 0.8461538461538461,
+      "placebo_unit_fe_mean": 0.7622431102437642,
+      "placebo_artefact_share": 0.983969040104009
+    },
+    "IRN": {
+      "n_obs": 398,
+      "n_units": 29,
+      "unit_year_fe": {
+        "psi": 0.556354434584018,
+        "se": 0.19952008931284176,
+        "p": 0.005581169102400141
+      },
+      "growth_yearfe": {
+        "psi": -0.010550321827028973,
+        "se": 0.06841726656219738,
+        "p": 0.8775352978879267,
+        "n": 369
+      },
+      "per_unit_growth_corr_median": -0.18440374186354858,
+      "per_unit_growth_corr_pos_share": 0.3793103448275862,
+      "placebo_unit_fe_mean": 0.6635004445210474,
+      "placebo_artefact_share": 0.8942789950272337
+    },
+    "ITA": {
+      "n_obs": 420,
+      "n_units": 20,
+      "unit_year_fe": {
+        "psi": 0.25693498835539824,
+        "se": 0.29710825789497797,
+        "p": 0.38770341238969763
+      },
+      "growth_yearfe": {
+        "psi": -0.0015332474130632199,
+        "se": 0.019995258286930134,
+        "p": 0.9389202745347651,
+        "n": 380
+      },
+      "per_unit_growth_corr_median": 0.29382562619041375,
+      "per_unit_growth_corr_pos_share": 1.0,
+      "placebo_unit_fe_mean": -0.061264023759281964,
+      "placebo_artefact_share": 1.542017554977196
+    },
+    "JPN": {
+      "n_obs": 1034,
+      "n_units": 47,
+      "unit_year_fe": {
+        "psi": -0.06421864221375924,
+        "se": 0.03339721584808774,
+        "p": 0.05478990396123051
+      },
+      "growth_yearfe": {
+        "psi": 0.007540399213446147,
+        "se": 0.009813638256935625,
+        "p": 0.44246180080040953,
+        "n": 987
+      },
+      "per_unit_growth_corr_median": 0.12367434295491156,
+      "per_unit_growth_corr_pos_share": 0.6595744680851063,
+      "placebo_unit_fe_mean": 0.12509944303973303,
+      "placebo_artefact_share": 1.2188845905208225
+    },
+    "KAZ": {
+      "n_obs": 280,
+      "n_units": 14,
+      "unit_year_fe": {
+        "psi": 0.35564711168298807,
+        "se": 0.11756326420818064,
+        "p": 0.002748610657521189
+      },
+      "growth_yearfe": {
+        "psi": 0.049315217467619604,
+        "se": 0.051111845735727905,
+        "p": 0.33556793328749257,
+        "n": 266
+      },
+      "per_unit_growth_corr_median": 0.20851936836145396,
+      "per_unit_growth_corr_pos_share": 0.7857142857142857,
+      "placebo_unit_fe_mean": 0.6942254294751965,
+      "placebo_artefact_share": 0.8300664425352275
+    },
+    "KEN": {
+      "n_obs": 354,
+      "n_units": 40,
+      "unit_year_fe": {
+        "psi": 0.04812310182658221,
+        "se": 0.05667936991841414,
+        "p": 0.3965244453048462
+      },
+      "growth_yearfe": {
+        "psi": -0.025420499287517988,
+        "se": 0.030733669547840927,
+        "p": 0.40892628378925155,
+        "n": 268
+      },
+      "per_unit_growth_corr_median": 0.08769288988828366,
+      "per_unit_growth_corr_pos_share": 0.55,
+      "placebo_unit_fe_mean": 0.7519135857626306,
+      "placebo_artefact_share": 0.9767086775324271
+    },
+    "KGZ": {
+      "n_obs": 72,
+      "n_units": 9,
+      "unit_year_fe": {
+        "psi": -0.36353495190692287,
+        "se": 0.16783089408953594,
+        "p": 0.0346567702335876
+      },
+      "growth_yearfe": {
+        "psi": 0.13910893452552206,
+        "se": 0.11008542864233184,
+        "p": 0.21168733765000303,
+        "n": 63
+      },
+      "per_unit_growth_corr_median": -0.07151891820186354,
+      "per_unit_growth_corr_pos_share": 0.3333333333333333,
+      "placebo_unit_fe_mean": 0.18933197739156227,
+      "placebo_artefact_share": 1.6741517198936693
+    },
+    "KOR": {
+      "n_obs": 346,
+      "n_units": 16,
+      "unit_year_fe": {
+        "psi": 0.23631165993802344,
+        "se": 0.16982849655923166,
+        "p": 0.16508640027161636
+      },
+      "growth_yearfe": {
+        "psi": 0.033917080693958074,
+        "se": 0.026122570706068004,
+        "p": 0.19512736661860952,
+        "n": 330
+      },
+      "per_unit_growth_corr_median": 0.23887344528640891,
+      "per_unit_growth_corr_pos_share": 1.0,
+      "placebo_unit_fe_mean": 1.2875880930357158,
+      "placebo_artefact_share": 0.9612189817917319
+    },
+    "LTU": {
+      "n_obs": 130,
+      "n_units": 10,
+      "unit_year_fe": {
+        "psi": 0.07406057570292954,
+        "se": 0.06416204047521475,
+        "p": 0.250959389478171
+      },
+      "growth_yearfe": {
+        "psi": -0.03080898882714327,
+        "se": 0.010223074366928861,
+        "p": 0.0032226637604015895,
+        "n": 120
+      },
+      "per_unit_growth_corr_median": -0.0602161836830667,
+      "per_unit_growth_corr_pos_share": 0.2,
+      "placebo_unit_fe_mean": 0.09496937593114058,
+      "placebo_artefact_share": 0.9307435630264725
+    },
+    "LVA": {
+      "n_obs": 70,
+      "n_units": 5,
+      "unit_year_fe": {
+        "psi": 0.026241241562785563,
+        "se": 0.05213298066434382,
+        "p": 0.6168839839755957
+      },
+      "growth_yearfe": {
+        "psi": -0.008581675562307312,
+        "se": 0.02573787381995316,
+        "p": 0.7401797444343652,
+        "n": 65
+      },
+      "per_unit_growth_corr_median": -0.29135431531209766,
+      "per_unit_growth_corr_pos_share": 0.2,
+      "placebo_unit_fe_mean": 0.0843849290949892,
+      "placebo_artefact_share": 0.9772794707499716
+    },
+    "MAR": {
+      "n_obs": 72,
+      "n_units": 12,
+      "unit_year_fe": {
+        "psi": 0.06193607450411158,
+        "se": 0.287741767279599,
+        "p": 0.8303842432802859
+      },
+      "growth_yearfe": {
+        "psi": -0.04906627302770976,
+        "se": 0.05943784552563256,
+        "p": 0.4136411916969629,
+        "n": 48
+      },
+      "per_unit_growth_corr_median": -0.27050018483393035,
+      "per_unit_growth_corr_pos_share": 0.25,
+      "placebo_unit_fe_mean": 0.4056832455370151,
+      "placebo_artefact_share": 0.9882036993683325
+    },
+    "MEX": {
+      "n_obs": 448,
+      "n_units": 32,
+      "unit_year_fe": {
+        "psi": 0.699405702580657,
+        "se": 0.2818207481822135,
+        "p": 0.013481989594393173
+      },
+      "growth_yearfe": {
+        "psi": -0.050366098826951165,
+        "se": 0.029380950004857506,
+        "p": 0.08725482054255629,
+        "n": 416
+      },
+      "per_unit_growth_corr_median": -0.2241584420454457,
+      "per_unit_growth_corr_pos_share": 0.09375,
+      "placebo_unit_fe_mean": 0.4765622435091029,
+      "placebo_artefact_share": 0.8588201191924723
+    },
+    "MKD": {
+      "n_obs": 112,
+      "n_units": 8,
+      "unit_year_fe": {
+        "psi": -0.08619968071448403,
+        "se": 0.19630228621217538,
+        "p": 0.6616291889117685
+      },
+      "growth_yearfe": {
+        "psi": 0.07036539536025978,
+        "se": 0.10466939325068039,
+        "p": 0.50313830675691,
+        "n": 104
+      },
+      "per_unit_growth_corr_median": 0.0762357546439025,
+      "per_unit_growth_corr_pos_share": 0.625,
+      "placebo_unit_fe_mean": 0.21190725681300232,
+      "placebo_artefact_share": 1.0588281645412514
+    },
+    "MNG": {
+      "n_obs": 308,
+      "n_units": 22,
+      "unit_year_fe": {
+        "psi": 0.04854246449270692,
+        "se": 0.09986862226949424,
+        "p": 0.6273136906362957
+      },
+      "growth_yearfe": {
+        "psi": -0.01541806201382452,
+        "se": 0.02578519731306505,
+        "p": 0.5503759075460513,
+        "n": 286
+      },
+      "per_unit_growth_corr_median": -0.09811976285676993,
+      "per_unit_growth_corr_pos_share": 0.3181818181818182,
+      "placebo_unit_fe_mean": 0.265352946737222,
+      "placebo_artefact_share": 0.9712138487306029
+    },
+    "MOZ": {
+      "n_obs": 154,
+      "n_units": 11,
+      "unit_year_fe": {
+        "psi": 0.021450697112164928,
+        "se": 0.038172144570321136,
+        "p": 0.5751276607969054
+      },
+      "growth_yearfe": {
+        "psi": 0.009106863112310825,
+        "se": 0.044013351610620984,
+        "p": 0.8364053192560368,
+        "n": 143
+      },
+      "per_unit_growth_corr_median": 0.2454779976165439,
+      "per_unit_growth_corr_pos_share": 0.5454545454545454,
+      "placebo_unit_fe_mean": 0.6129664768277394,
+      "placebo_artefact_share": 0.9949128216051337
+    },
+    "MYS": {
+      "n_obs": 135,
+      "n_units": 15,
+      "unit_year_fe": {
+        "psi": -0.13042238579224233,
+        "se": 0.05986198358358186,
+        "p": 0.031466995359728855
+      },
+      "growth_yearfe": {
+        "psi": -0.073664921217614,
+        "se": 0.034975809913770015,
+        "p": 0.037443758507262226,
+        "n": 120
+      },
+      "per_unit_growth_corr_median": 0.37776625837000377,
+      "per_unit_growth_corr_pos_share": 0.5333333333333333,
+      "placebo_unit_fe_mean": 0.2311019945693431,
+      "placebo_artefact_share": 1.0935035983669292
+    },
+    "NLD": {
+      "n_obs": 228,
+      "n_units": 12,
+      "unit_year_fe": {
+        "psi": 0.26177902505303374,
+        "se": 0.20756152102771533,
+        "p": 0.20872404877364858
+      },
+      "growth_yearfe": {
+        "psi": 0.023441855803660084,
+        "se": 0.03175936420397912,
+        "p": 0.46132688727385185,
+        "n": 216
+      },
+      "per_unit_growth_corr_median": 0.05103291043892605,
+      "per_unit_growth_corr_pos_share": 0.6666666666666666,
+      "placebo_unit_fe_mean": 0.060230520963618445,
+      "placebo_artefact_share": 0.6842915162317542
+    },
+    "NOR": {
+      "n_obs": 337,
+      "n_units": 19,
+      "unit_year_fe": {
+        "psi": -0.0132356713306993,
+        "se": 0.00880356961673221,
+        "p": 0.1337766148528885
+      },
+      "growth_yearfe": {
+        "psi": -0.0021761872046943548,
+        "se": 0.003499728048459264,
+        "p": 0.534563410557706,
+        "n": 300
+      },
+      "per_unit_growth_corr_median": -0.142065467773285,
+      "per_unit_growth_corr_pos_share": 0.2631578947368421,
+      "placebo_unit_fe_mean": 0.09371340801881252,
+      "placebo_artefact_share": 1.083929280895378
+    },
+    "NZL": {
+      "n_obs": 210,
+      "n_units": 15,
+      "unit_year_fe": {
+        "psi": 0.3592580145369484,
+        "se": 0.05552155395691264,
+        "p": 8.8578011592233e-10
+      },
+      "growth_yearfe": {
+        "psi": 0.03973394577903992,
+        "se": 0.025540214004397443,
+        "p": 0.12151658888828676,
+        "n": 195
+      },
+      "per_unit_growth_corr_median": -0.15832456006367712,
+      "per_unit_growth_corr_pos_share": 0.3333333333333333,
+      "placebo_unit_fe_mean": 0.27028557899540334,
+      "placebo_artefact_share": 0.8257382501713866
+    },
+    "PAN": {
+      "n_obs": 162,
+      "n_units": 9,
+      "unit_year_fe": {
+        "psi": -0.07049183397137734,
+        "se": 0.03214187001647318,
+        "p": 0.030009144958547784
+      },
+      "growth_yearfe": {
+        "psi": 0.0032922627140737374,
+        "se": 0.03440648754581973,
+        "p": 0.9239108483749896,
+        "n": 153
+      },
+      "per_unit_growth_corr_median": 0.005906190691043173,
+      "per_unit_growth_corr_pos_share": 0.5555555555555556,
+      "placebo_unit_fe_mean": 0.42301222775864866,
+      "placebo_artefact_share": 1.050075167703868
+    },
+    "PER": {
+      "n_obs": 401,
+      "n_units": 24,
+      "unit_year_fe": {
+        "psi": 0.5437052018564702,
+        "se": 0.1208962117052505,
+        "p": 9.29700498408792e-06
+      },
+      "growth_yearfe": {
+        "psi": 0.05784314920452687,
+        "se": 0.025796281165431305,
+        "p": 0.025595442047689376,
+        "n": 351
+      },
+      "per_unit_growth_corr_median": 0.08305173495574825,
+      "per_unit_growth_corr_pos_share": 0.7083333333333334,
+      "placebo_unit_fe_mean": 0.49534451749435693,
+      "placebo_artefact_share": 0.8608793721071786
+    },
+    "PHL": {
+      "n_obs": 347,
+      "n_units": 17,
+      "unit_year_fe": {
+        "psi": -0.08413228958339257,
+        "se": 0.03226919231093466,
+        "p": 0.00957292165474466
+      },
+      "growth_yearfe": {
+        "psi": -0.026390314592711656,
+        "se": 0.02095438154009559,
+        "p": 0.2088331372587131,
+        "n": 330
+      },
+      "per_unit_growth_corr_median": -0.0688228090772514,
+      "per_unit_growth_corr_pos_share": 0.35294117647058826,
+      "placebo_unit_fe_mean": 0.38125036579565386,
+      "placebo_artefact_share": 1.0108005132352524
+    },
+    "POL": {
+      "n_obs": 304,
+      "n_units": 16,
+      "unit_year_fe": {
+        "psi": -0.02846317913689865,
+        "se": 0.0426198037496133,
+        "p": 0.5048087536416328
+      },
+      "growth_yearfe": {
+        "psi": -0.0011754829814339298,
+        "se": 0.009751600890254083,
+        "p": 0.9041433493237108,
+        "n": 288
+      },
+      "per_unit_growth_corr_median": -0.091865459542949,
+      "per_unit_growth_corr_pos_share": 0.375,
+      "placebo_unit_fe_mean": 0.45074629908456093,
+      "placebo_artefact_share": 1.0046243166763138
+    },
+    "PRT": {
+      "n_obs": 280,
+      "n_units": 20,
+      "unit_year_fe": {
+        "psi": -0.05264235906763219,
+        "se": 0.09737115857656992,
+        "p": 0.589247625733883
+      },
+      "growth_yearfe": {
+        "psi": -0.03756066173553627,
+        "se": 0.04290619409673942,
+        "p": 0.38220288794854196,
+        "n": 260
+      },
+      "per_unit_growth_corr_median": 0.378383506628569,
+      "per_unit_growth_corr_pos_share": 0.9,
+      "placebo_unit_fe_mean": 0.07917957660002631,
+      "placebo_artefact_share": 1.0690976150884008
+    },
+    "PRY": {
+      "n_obs": 78,
+      "n_units": 6,
+      "unit_year_fe": {
+        "psi": 0.05456254715325967,
+        "se": 0.10122816910771436,
+        "p": 0.5919111754705946
+      },
+      "growth_yearfe": {
+        "psi": -0.14112221629282734,
+        "se": 0.09658051692020181,
+        "p": 0.14926966045181023,
+        "n": 72
+      },
+      "per_unit_growth_corr_median": -0.14254041035358334,
+      "per_unit_growth_corr_pos_share": 0.3333333333333333,
+      "placebo_unit_fe_mean": 0.19343528881586397,
+      "placebo_artefact_share": 0.9113718705055639
+    },
+    "ROU": {
+      "n_obs": 796,
+      "n_units": 42,
+      "unit_year_fe": {
+        "psi": 0.11590499204701737,
+        "se": 0.0787297182725436,
+        "p": 0.14139800941744096
+      },
+      "growth_yearfe": {
+        "psi": -0.005752548232522858,
+        "se": 0.014747723927552627,
+        "p": 0.6966026304822088,
+        "n": 754
+      },
+      "per_unit_growth_corr_median": -0.17523052364934333,
+      "per_unit_growth_corr_pos_share": 0.2619047619047619,
+      "placebo_unit_fe_mean": 0.14376583650554656,
+      "placebo_artefact_share": 0.8659238896442321
+    },
+    "RUS": {
+      "n_obs": 1482,
+      "n_units": 79,
+      "unit_year_fe": {
+        "psi": 0.10134872047771196,
+        "se": 0.07168509398027018,
+        "p": 0.15764415243546193
+      },
+      "growth_yearfe": {
+        "psi": -0.00910349706885819,
+        "se": 0.012625641929092995,
+        "p": 0.47101822504279944,
+        "n": 1328
+      },
+      "per_unit_growth_corr_median": 0.07670857688552729,
+      "per_unit_growth_corr_pos_share": 0.6455696202531646,
+      "placebo_unit_fe_mean": 0.17697032263951015,
+      "placebo_artefact_share": 0.7824666297373865
+    },
+    "SVK": {
+      "n_obs": 152,
+      "n_units": 8,
+      "unit_year_fe": {
+        "psi": 0.2658918346084738,
+        "se": 0.07678077652735946,
+        "p": 0.0007320444255600744
+      },
+      "growth_yearfe": {
+        "psi": -0.00274417609826554,
+        "se": 0.030881329189729193,
+        "p": 0.929333813704726,
+        "n": 144
+      },
+      "per_unit_growth_corr_median": 0.056227883736096246,
+      "per_unit_growth_corr_pos_share": 0.5,
+      "placebo_unit_fe_mean": -0.2486908485319134,
+      "placebo_artefact_share": 1.3046374610345806
+    },
+    "SVN": {
+      "n_obs": 168,
+      "n_units": 12,
+      "unit_year_fe": {
+        "psi": -0.07806839450074335,
+        "se": 0.07365980428600026,
+        "p": 0.2910119530166022
+      },
+      "growth_yearfe": {
+        "psi": -0.005452009548370764,
+        "se": 0.009555222796960243,
+        "p": 0.5691868370790849,
+        "n": 156
+      },
+      "per_unit_growth_corr_median": -0.11028207510996722,
+      "per_unit_growth_corr_pos_share": 0.16666666666666666,
+      "placebo_unit_fe_mean": 0.13257608925556838,
+      "placebo_artefact_share": 1.07473132973274
+    },
+    "SWE": {
+      "n_obs": 441,
+      "n_units": 21,
+      "unit_year_fe": {
+        "psi": 0.011341598354662297,
+        "se": 0.027542663257971698,
+        "p": 0.6807196571740919
+      },
+      "growth_yearfe": {
+        "psi": -0.007895413151371815,
+        "se": 0.009232031254269805,
+        "p": 0.3929428808859281,
+        "n": 420
+      },
+      "per_unit_growth_corr_median": -0.032247632003910655,
+      "per_unit_growth_corr_pos_share": 0.38095238095238093,
+      "placebo_unit_fe_mean": -0.041723639242919504,
+      "placebo_artefact_share": 1.1041299149384491
+    },
+    "THA": {
+      "n_obs": 1406,
+      "n_units": 74,
+      "unit_year_fe": {
+        "psi": 0.04087565611006091,
+        "se": 0.020057663388023922,
+        "p": 0.04175930750026047
+      },
+      "growth_yearfe": {
+        "psi": -0.023567702852118493,
+        "se": 0.008552832110526315,
+        "p": 0.005940480190938624,
+        "n": 1332
+      },
+      "per_unit_growth_corr_median": 0.15565845125115685,
+      "per_unit_growth_corr_pos_share": 0.6891891891891891,
+      "placebo_unit_fe_mean": 0.2939363334904353,
+      "placebo_artefact_share": 0.9653426576716033
+    },
+    "TUR": {
+      "n_obs": 1638,
+      "n_units": 81,
+      "unit_year_fe": {
+        "psi": 0.13078685175011437,
+        "se": 0.03554357141398083,
+        "p": 0.00024165308786683326
+      },
+      "growth_yearfe": {
+        "psi": 0.006994535381623124,
+        "se": 0.010857296601091452,
+        "p": 0.5195261811644323,
+        "n": 1557
+      },
+      "per_unit_growth_corr_median": 0.14954808398980945,
+      "per_unit_growth_corr_pos_share": 0.7530864197530864,
+      "placebo_unit_fe_mean": 0.443470380341421,
+      "placebo_artefact_share": 0.9359465906234481
+    },
+    "TZA": {
+      "n_obs": 292,
+      "n_units": 21,
+      "unit_year_fe": {
+        "psi": -0.08110537596310562,
+        "se": 0.0324328454520672,
+        "p": 0.013017504193685525
+      },
+      "growth_yearfe": {
+        "psi": -0.05280373841474834,
+        "se": 0.03165021363820135,
+        "p": 0.09646344116810734,
+        "n": 271
+      },
+      "per_unit_growth_corr_median": 0.012701557100044891,
+      "per_unit_growth_corr_pos_share": 0.5238095238095238,
+      "placebo_unit_fe_mean": 0.36006877249165964,
+      "placebo_artefact_share": 1.05122642113953
+    },
+    "UKR": {
+      "n_obs": 513,
+      "n_units": 27,
+      "unit_year_fe": {
+        "psi": 0.1602901556965045,
+        "se": 0.09046260300762755,
+        "p": 0.077064135131647
+      },
+      "growth_yearfe": {
+        "psi": -0.005098761744184138,
+        "se": 0.012555632526191737,
+        "p": 0.6848598548625118,
+        "n": 486
+      },
+      "per_unit_growth_corr_median": 0.05974937098198048,
+      "per_unit_growth_corr_pos_share": 0.7037037037037037,
+      "placebo_unit_fe_mean": 0.017018113452609385,
+      "placebo_artefact_share": 0.2281537526738605
+    },
+    "URY": {
+      "n_obs": 114,
+      "n_units": 19,
+      "unit_year_fe": {
+        "psi": -0.010955114311606636,
+        "se": 0.03279226556404527,
+        "p": 0.739108003828896
+      },
+      "growth_yearfe": {
+        "psi": -0.0016526720011046463,
+        "se": 0.03373983958203084,
+        "p": 0.9610427560210657,
+        "n": 95
+      },
+      "per_unit_growth_corr_median": 0.004058170093475588,
+      "per_unit_growth_corr_pos_share": 0.5263157894736842,
+      "placebo_unit_fe_mean": 0.26590061589805336,
+      "placebo_artefact_share": 1.006653602395935
+    },
+    "USA": {
+      "n_obs": 1122,
+      "n_units": 51,
+      "unit_year_fe": {
+        "psi": 0.2552165361025289,
+        "se": 0.05223645003331742,
+        "p": 1.1906890484691957e-06
+      },
+      "growth_yearfe": {
+        "psi": 0.024604951337851618,
+        "se": 0.009393682151556889,
+        "p": 0.00893796094396393,
+        "n": 1071
+      },
+      "per_unit_growth_corr_median": -0.012820308236836206,
+      "per_unit_growth_corr_pos_share": 0.47058823529411764,
+      "placebo_unit_fe_mean": 0.27325194560332067,
+      "placebo_artefact_share": 0.6880185842354772
+    },
+    "UZB": {
+      "n_obs": 196,
+      "n_units": 14,
+      "unit_year_fe": {
+        "psi": 0.1294998844453343,
+        "se": 0.067138639870154,
+        "p": 0.055436026468254296
+      },
+      "growth_yearfe": {
+        "psi": 0.0698681434758508,
+        "se": 0.036052971685530656,
+        "p": 0.05430840363216127,
+        "n": 182
+      },
+      "per_unit_growth_corr_median": -0.011306552076331342,
+      "per_unit_growth_corr_pos_share": 0.5,
+      "placebo_unit_fe_mean": 0.024529629811379433,
+      "placebo_artefact_share": 0.3963801844517978
+    },
+    "VNM": {
+      "n_obs": 1099,
+      "n_units": 63,
+      "unit_year_fe": {
+        "psi": -0.08834419475803756,
+        "se": 0.049893408812453514,
+        "p": 0.07691669977150606
+      },
+      "growth_yearfe": {
+        "psi": -0.00602125352550954,
+        "se": 0.013959694411995197,
+        "p": 0.6663247200248414,
+        "n": 973
+      },
+      "per_unit_growth_corr_median": 0.17603551714303242,
+      "per_unit_growth_corr_pos_share": 0.6190476190476191,
+      "placebo_unit_fe_mean": 0.4144642002695428,
+      "placebo_artefact_share": 1.049825260072533
+    },
+    "ZAF": {
+      "n_obs": 162,
+      "n_units": 9,
+      "unit_year_fe": {
+        "psi": 0.23995805039560125,
+        "se": 0.13940058079811823,
+        "p": 0.08747692688732944
+      },
+      "growth_yearfe": {
+        "psi": -0.04830564665866351,
+        "se": 0.03732887170651681,
+        "p": 0.19785551588931538,
+        "n": 153
+      },
+      "per_unit_growth_corr_median": 0.054273731457861595,
+      "per_unit_growth_corr_pos_share": 0.7777777777777778,
+      "placebo_unit_fe_mean": 0.7555192412830869,
+      "placebo_artefact_share": 0.9586794566976519
+    }
+  },
+  "ranking_growth": [
+    {
+      "iso3": "PRY",
+      "growth_psi": -0.1411,
+      "n_units": 6,
+      "placebo_artefact_share": 0.911
+    },
+    {
+      "iso3": "GEO",
+      "growth_psi": -0.1023,
+      "n_units": 8,
+      "placebo_artefact_share": 1.224
+    },
+    {
+      "iso3": "MYS",
+      "growth_psi": -0.0737,
+      "n_units": 15,
+      "placebo_artefact_share": 1.094
+    },
+    {
+      "iso3": "TZA",
+      "growth_psi": -0.0528,
+      "n_units": 21,
+      "placebo_artefact_share": 1.051
+    },
+    {
+      "iso3": "DNK",
+      "growth_psi": -0.0525,
+      "n_units": 5,
+      "placebo_artefact_share": 2.213
+    },
+    {
+      "iso3": "MEX",
+      "growth_psi": -0.0504,
+      "n_units": 32,
+      "placebo_artefact_share": 0.859
+    },
+    {
+      "iso3": "MAR",
+      "growth_psi": -0.0491,
+      "n_units": 12,
+      "placebo_artefact_share": 0.988
+    },
+    {
+      "iso3": "ZAF",
+      "growth_psi": -0.0483,
+      "n_units": 9,
+      "placebo_artefact_share": 0.959
+    },
+    {
+      "iso3": "ESP",
+      "growth_psi": -0.0453,
+      "n_units": 18,
+      "placebo_artefact_share": 1.024
+    },
+    {
+      "iso3": "FRA",
+      "growth_psi": -0.0395,
+      "n_units": 13,
+      "placebo_artefact_share": 1.031
+    },
+    {
+      "iso3": "PRT",
+      "growth_psi": -0.0376,
+      "n_units": 20,
+      "placebo_artefact_share": 1.069
+    },
+    {
+      "iso3": "LTU",
+      "growth_psi": -0.0308,
+      "n_units": 10,
+      "placebo_artefact_share": 0.931
+    },
+    {
+      "iso3": "CZE",
+      "growth_psi": -0.0283,
+      "n_units": 14,
+      "placebo_artefact_share": 0.907
+    },
+    {
+      "iso3": "IRL",
+      "growth_psi": -0.0282,
+      "n_units": 26,
+      "placebo_artefact_share": 0.984
+    },
+    {
+      "iso3": "PHL",
+      "growth_psi": -0.0264,
+      "n_units": 17,
+      "placebo_artefact_share": 1.011
+    },
+    {
+      "iso3": "KEN",
+      "growth_psi": -0.0254,
+      "n_units": 40,
+      "placebo_artefact_share": 0.977
+    },
+    {
+      "iso3": "THA",
+      "growth_psi": -0.0236,
+      "n_units": 74,
+      "placebo_artefact_share": 0.965
+    },
+    {
+      "iso3": "AUT",
+      "growth_psi": -0.0206,
+      "n_units": 9,
+      "placebo_artefact_share": 0.976
+    },
+    {
+      "iso3": "MNG",
+      "growth_psi": -0.0154,
+      "n_units": 22,
+      "placebo_artefact_share": 0.971
+    },
+    {
+      "iso3": "CHL",
+      "growth_psi": -0.0112,
+      "n_units": 11,
+      "placebo_artefact_share": 0.855
+    },
+    {
+      "iso3": "IRN",
+      "growth_psi": -0.0106,
+      "n_units": 29,
+      "placebo_artefact_share": 0.894
+    },
+    {
+      "iso3": "AZE",
+      "growth_psi": -0.0101,
+      "n_units": 10,
+      "placebo_artefact_share": 0.847
+    },
+    {
+      "iso3": "GRC",
+      "growth_psi": -0.0098,
+      "n_units": 7,
+      "placebo_artefact_share": 1.044
+    },
+    {
+      "iso3": "RUS",
+      "growth_psi": -0.0091,
+      "n_units": 79,
+      "placebo_artefact_share": 0.782
+    },
+    {
+      "iso3": "LVA",
+      "growth_psi": -0.0086,
+      "n_units": 5,
+      "placebo_artefact_share": 0.977
+    },
+    {
+      "iso3": "SWE",
+      "growth_psi": -0.0079,
+      "n_units": 21,
+      "placebo_artefact_share": 1.104
+    },
+    {
+      "iso3": "HRV",
+      "growth_psi": -0.0068,
+      "n_units": 21,
+      "placebo_artefact_share": 0.8
+    },
+    {
+      "iso3": "VNM",
+      "growth_psi": -0.006,
+      "n_units": 63,
+      "placebo_artefact_share": 1.05
+    },
+    {
+      "iso3": "ROU",
+      "growth_psi": -0.0058,
+      "n_units": 42,
+      "placebo_artefact_share": 0.866
+    },
+    {
+      "iso3": "SVN",
+      "growth_psi": -0.0055,
+      "n_units": 12,
+      "placebo_artefact_share": 1.075
+    },
+    {
+      "iso3": "UKR",
+      "growth_psi": -0.0051,
+      "n_units": 27,
+      "placebo_artefact_share": 0.228
+    },
+    {
+      "iso3": "BGR",
+      "growth_psi": -0.0041,
+      "n_units": 28,
+      "placebo_artefact_share": 0.98
+    },
+    {
+      "iso3": "SVK",
+      "growth_psi": -0.0027,
+      "n_units": 8,
+      "placebo_artefact_share": 1.305
+    },
+    {
+      "iso3": "NOR",
+      "growth_psi": -0.0022,
+      "n_units": 19,
+      "placebo_artefact_share": 1.084
+    },
+    {
+      "iso3": "URY",
+      "growth_psi": -0.0017,
+      "n_units": 19,
+      "placebo_artefact_share": 1.007
+    },
+    {
+      "iso3": "ITA",
+      "growth_psi": -0.0015,
+      "n_units": 20,
+      "placebo_artefact_share": 1.542
+    },
+    {
+      "iso3": "POL",
+      "growth_psi": -0.0012,
+      "n_units": 16,
+      "placebo_artefact_share": 1.005
+    },
+    {
+      "iso3": "CAN",
+      "growth_psi": 0.0009,
+      "n_units": 12,
+      "placebo_artefact_share": 0.829
+    },
+    {
+      "iso3": "BRA",
+      "growth_psi": 0.0016,
+      "n_units": 23,
+      "placebo_artefact_share": 0.938
+    },
+    {
+      "iso3": "PAN",
+      "growth_psi": 0.0033,
+      "n_units": 9,
+      "placebo_artefact_share": 1.05
+    },
+    {
+      "iso3": "TUR",
+      "growth_psi": 0.007,
+      "n_units": 81,
+      "placebo_artefact_share": 0.936
+    },
+    {
+      "iso3": "JPN",
+      "growth_psi": 0.0075,
+      "n_units": 47,
+      "placebo_artefact_share": 1.219
+    },
+    {
+      "iso3": "MOZ",
+      "growth_psi": 0.0091,
+      "n_units": 11,
+      "placebo_artefact_share": 0.995
+    },
+    {
+      "iso3": "HUN",
+      "growth_psi": 0.0132,
+      "n_units": 20,
+      "placebo_artefact_share": 0.253
+    },
+    {
+      "iso3": "CHE",
+      "growth_psi": 0.0145,
+      "n_units": 26,
+      "placebo_artefact_share": 0.987
+    },
+    {
+      "iso3": "COL",
+      "growth_psi": 0.0168,
+      "n_units": 31,
+      "placebo_artefact_share": 0.845
+    },
+    {
+      "iso3": "EST",
+      "growth_psi": 0.0214,
+      "n_units": 15,
+      "placebo_artefact_share": 1.022
+    },
+    {
+      "iso3": "IDN",
+      "growth_psi": 0.022,
+      "n_units": 30,
+      "placebo_artefact_share": 0.885
+    },
+    {
+      "iso3": "CHN",
+      "growth_psi": 0.0221,
+      "n_units": 31,
+      "placebo_artefact_share": 0.991
+    },
+    {
+      "iso3": "NLD",
+      "growth_psi": 0.0234,
+      "n_units": 12,
+      "placebo_artefact_share": 0.684
+    },
+    {
+      "iso3": "USA",
+      "growth_psi": 0.0246,
+      "n_units": 51,
+      "placebo_artefact_share": 0.688
+    },
+    {
+      "iso3": "DEU",
+      "growth_psi": 0.026,
+      "n_units": 16,
+      "placebo_artefact_share": 0.78
+    },
+    {
+      "iso3": "KOR",
+      "growth_psi": 0.0339,
+      "n_units": 16,
+      "placebo_artefact_share": 0.961
+    },
+    {
+      "iso3": "IND",
+      "growth_psi": 0.0378,
+      "n_units": 32,
+      "placebo_artefact_share": 0.937
+    },
+    {
+      "iso3": "NZL",
+      "growth_psi": 0.0397,
+      "n_units": 15,
+      "placebo_artefact_share": 0.826
+    },
+    {
+      "iso3": "ARG",
+      "growth_psi": 0.0403,
+      "n_units": 16,
+      "placebo_artefact_share": 1.038
+    },
+    {
+      "iso3": "KAZ",
+      "growth_psi": 0.0493,
+      "n_units": 14,
+      "placebo_artefact_share": 0.83
+    },
+    {
+      "iso3": "PER",
+      "growth_psi": 0.0578,
+      "n_units": 24,
+      "placebo_artefact_share": 0.861
+    },
+    {
+      "iso3": "FIN",
+      "growth_psi": 0.0645,
+      "n_units": 5,
+      "placebo_artefact_share": 1.001
+    },
+    {
+      "iso3": "AUS",
+      "growth_psi": 0.0672,
+      "n_units": 8,
+      "placebo_artefact_share": 0.906
+    },
+    {
+      "iso3": "UZB",
+      "growth_psi": 0.0699,
+      "n_units": 14,
+      "placebo_artefact_share": 0.396
+    },
+    {
+      "iso3": "MKD",
+      "growth_psi": 0.0704,
+      "n_units": 8,
+      "placebo_artefact_share": 1.059
+    },
+    {
+      "iso3": "BOL",
+      "growth_psi": 0.0735,
+      "n_units": 9,
+      "placebo_artefact_share": 0.802
+    },
+    {
+      "iso3": "ECU",
+      "growth_psi": 0.1268,
+      "n_units": 22,
+      "placebo_artefact_share": 1.143
+    },
+    {
+      "iso3": "KGZ",
+      "growth_psi": 0.1391,
+      "n_units": 9,
+      "placebo_artefact_share": 1.674
+    }
+  ],
+  "pooled": {
+    "unit_and_year_fe": {
+      "psi": 0.2369709870445152,
+      "se": 0.018056410920963148,
+      "n": 24905
+    },
+    "growth_countryyear_fe": {
+      "psi": -0.0034445809149136674,
+      "se": 0.0034820398150080404,
+      "se_country_cluster": 0.003612680275975929,
+      "n_countries": 70,
+      "n": 23100
+    }
+  },
+  "summary": {
+    "n_countries": 65,
+    "n_negative_growth": 37,
+    "placebo_median": 0.977
+  }
+}

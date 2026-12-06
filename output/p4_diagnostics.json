@@ -1,0 +1,38 @@
+{
+  "countries": {
+    "dose": 61,
+    "eurostat": 23,
+    "pooled": 84
+  },
+  "note": "DOSE countries need a balanced panel of at least five regions and five years; the Figure 1 distribution needs only five regions and annual changes, so it covers more countries.",
+  "spearman_pooled": {
+    "rho": 0.1686342006682191,
+    "p": 0.1251763939315339,
+    "n": 84
+  },
+  "spearman_dose": {
+    "rho": 0.13278688524590163,
+    "p": 0.30764798329297716,
+    "n": 61
+  },
+  "regression_log_signal_with_source": {
+    "coef": 0.05354984164725961,
+    "t_classical": 2.401518506234959,
+    "t_hc1": 1.5325077108702414,
+    "p_hc1": 0.1253971962634263,
+    "t_country_cluster": 1.526922911312374,
+    "p_country_cluster": 0.12678018162052127,
+    "n_country_clusters": 62,
+    "n": 84
+  },
+  "band_comparison": {
+    "n": 84,
+    "share_average_closer_to_zero": 0.6547619047619048,
+    "wilcoxon_p": 0.00010068892806450275,
+    "n_countries": 62,
+    "share_average_closer_to_zero_by_country": 0.6612903225806451,
+    "wilcoxon_p_by_country": 0.00048663194532222524,
+    "mean_abs_masked": 0.08193183408079721,
+    "mean_abs_average": 0.048545783901137396
+  }
+}

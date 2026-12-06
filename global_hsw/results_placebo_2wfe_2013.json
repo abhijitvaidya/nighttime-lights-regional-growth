@@ -1,0 +1,77 @@
+{
+  "n_draws": 1999,
+  "seed": 20261026,
+  "first_year": 2013,
+  "last_year": 2019,
+  "n_obs": 9544,
+  "n_units": 1466,
+  "n_countries": 71,
+  "support": {
+    "n_strata": 85,
+    "n_singleton_strata": 9,
+    "units_in_singleton_strata": 9,
+    "units_reassigned": 1457,
+    "n_year_patterns": 11,
+    "countries_with_mixed_patterns": [
+      "COL",
+      "ECU",
+      "IND",
+      "IRN",
+      "KOR",
+      "NOR",
+      "PAN",
+      "PRT",
+      "PRY",
+      "THA"
+    ]
+  },
+  "pooled_unit_fe": {
+    "base": 0.27675746897775233,
+    "placebo_mean": 0.2572027603854964,
+    "placebo_sd": 0.0038018497354530244,
+    "placebo_share": 0.9293435199256433,
+    "q025": 0.24999417690204773,
+    "q975": 0.26450660368394807,
+    "n_at_or_above": 0,
+    "p_upper": 0.0005
+  },
+  "pooled_unit_globalyear_fe": {
+    "base": 0.1072702343007627,
+    "placebo_mean": 0.07842957477155844,
+    "placebo_sd": 0.005607235376793994,
+    "placebo_share": 0.7311401460321114,
+    "q025": 0.06779784886507685,
+    "q975": 0.0892017965529007,
+    "n_at_or_above": 0,
+    "p_upper": 0.0005
+  },
+  "pooled_unit_countryyear_fe": {
+    "base": 0.059513511079773866,
+    "placebo_mean": -0.002120086798271603,
+    "placebo_sd": 0.011982877509126359,
+    "placebo_share": -0.03562362159123445,
+    "q025": -0.02484049368099757,
+    "q975": 0.020900565168860793,
+    "n_at_or_above": 0,
+    "p_upper": 0.0005
+  },
+  "annual_countryyear_changes": {
+    "base": 0.017165521770103612,
+    "n_changes": 8076,
+    "placebo_mean": 0.0003664855286191937,
+    "q025": -0.01530185514017769,
+    "q975": 0.015461276772678764,
+    "n_at_or_above": 31,
+    "p_upper": 0.016,
+    "t_base_country_cluster": 1.7208776869496565,
+    "t_q025": -1.9995373845987992,
+    "t_q975": 1.9077018160680967,
+    "t_n_at_or_above": 88,
+    "t_p_upper": 0.0445
+  },
+  "note": "With fixed recipient rows the three rung statistics are affine transforms of one another across draws, so the three upper-tail p-values coincide: the ladder is one matching diagnostic, not three.",
+  "draw_correlation": {
+    "fe_cy": 0.9999999999999999,
+    "gy_cy": 0.9999999999999999
+  }
+}

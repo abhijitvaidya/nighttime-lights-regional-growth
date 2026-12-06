@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the working paper below."
+title: "Can Nighttime Lights Measure Annual Regional Growth? Evidence from 70 Countries (replication package)"
+type: software
+authors:
+  - family-names: Vaidya
+    given-names: Abhijit
+    affiliation: "Independent researcher"
+    email: abhijit@abhijitvaidya.in
+    orcid: "https://orcid.org/0009-0000-1690-5224"
+version: "1.0.0"
+doi: 10.5281/zenodo.24888610
+repository-code: "https://github.com/abhijitvaidya/nighttime-lights-regional-growth"
+url: "https://doi.org/10.5281/zenodo.24888610"
+date-released: "2026-12-06"
+license: MIT
+keywords: [nighttime lights, VIIRS, regional GDP, spatial aggregation, measurement error]
+preferred-citation:
+  type: report
+  title: "Can Nighttime Lights Measure Annual Regional Growth? Evidence from 70 Countries"
+  authors:
+    - family-names: Vaidya
+      given-names: Abhijit
+  year: 2026
+  month: 12
+  status: preprint
+  notes: "Working Paper, Version 1."

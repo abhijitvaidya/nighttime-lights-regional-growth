@@ -1,0 +1,77 @@
+{
+  "design": "OLS of overlapping h-year log GDP changes on h-year log total-light changes with an intercept; standard errors clustered by county.",
+  "n_counties": 3080,
+  "n_years": 11,
+  "by_horizon": {
+    "1": {
+      "coefficient": 0.03594345055429134,
+      "se_cluster_county": 0.007829070152720852,
+      "n_observations": 30800,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 10
+    },
+    "2": {
+      "coefficient": 0.09881246266866271,
+      "se_cluster_county": 0.011407338397444771,
+      "n_observations": 27720,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 9
+    },
+    "3": {
+      "coefficient": 0.1562696121159158,
+      "se_cluster_county": 0.014736387043267032,
+      "n_observations": 24640,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 8
+    },
+    "4": {
+      "coefficient": 0.18756568077987532,
+      "se_cluster_county": 0.016903777756425653,
+      "n_observations": 21560,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 7
+    },
+    "5": {
+      "coefficient": 0.2149063700853324,
+      "se_cluster_county": 0.01955285627873176,
+      "n_observations": 18480,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 6
+    },
+    "6": {
+      "coefficient": 0.23475212550953994,
+      "se_cluster_county": 0.021469558847474934,
+      "n_observations": 15400,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 5
+    },
+    "7": {
+      "coefficient": 0.22735403977210367,
+      "se_cluster_county": 0.02385867338377213,
+      "n_observations": 12320,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 4
+    },
+    "8": {
+      "coefficient": 0.2519226852854852,
+      "se_cluster_county": 0.026155940513917085,
+      "n_observations": 9240,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 3
+    },
+    "9": {
+      "coefficient": 0.2807757134534704,
+      "se_cluster_county": 0.03457660775709348,
+      "n_observations": 6160,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 2
+    },
+    "10": {
+      "coefficient": 0.39278990016788234,
+      "se_cluster_county": 0.03541942099748274,
+      "n_observations": 3080,
+      "n_counties": 3080,
+      "n_overlapping_transitions": 1
+    }
+  }
+}

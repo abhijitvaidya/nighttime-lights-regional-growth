@@ -1,0 +1,75 @@
+{
+  "n_draws": 1999,
+  "seed": 20261026,
+  "first_year": 2014,
+  "last_year": 2019,
+  "n_obs": 8070,
+  "n_units": 1457,
+  "n_countries": 70,
+  "support": {
+    "n_strata": 79,
+    "n_singleton_strata": 4,
+    "units_in_singleton_strata": 4,
+    "units_reassigned": 1453,
+    "n_year_patterns": 6,
+    "countries_with_mixed_patterns": [
+      "COL",
+      "ECU",
+      "IND",
+      "KOR",
+      "NOR",
+      "PRT",
+      "PRY",
+      "THA"
+    ]
+  },
+  "pooled_unit_fe": {
+    "base": 0.29003998563063266,
+    "placebo_mean": 0.2760396151263537,
+    "placebo_sd": 0.0037387470953504265,
+    "placebo_share": 0.9517295159360941,
+    "q025": 0.2686771021045118,
+    "q975": 0.2832552799429147,
+    "n_at_or_above": 0,
+    "p_upper": 0.0005
+  },
+  "pooled_unit_globalyear_fe": {
+    "base": 0.10769480762197814,
+    "placebo_mean": 0.08378061824225179,
+    "placebo_sd": 0.00638619571201966,
+    "placebo_share": 0.7779448247526654,
+    "q025": 0.07120462743820666,
+    "q975": 0.0961057759851222,
+    "n_at_or_above": 0,
+    "p_upper": 0.0005
+  },
+  "pooled_unit_countryyear_fe": {
+    "base": 0.04503244319752649,
+    "placebo_mean": -0.0022867287470072196,
+    "placebo_sd": 0.012636409629869698,
+    "placebo_share": -0.050779584331609694,
+    "q025": -0.027170928741424696,
+    "q975": 0.022101146134205055,
+    "n_at_or_above": 0,
+    "p_upper": 0.0005
+  },
+  "annual_countryyear_changes": {
+    "base": 0.005793923750153813,
+    "n_changes": 6612,
+    "placebo_mean": -0.0005750274514001322,
+    "q025": -0.02087126265127994,
+    "q975": 0.019415189876765566,
+    "n_at_or_above": 550,
+    "p_upper": 0.2755,
+    "t_base_country_cluster": 0.39557538811295984,
+    "t_q025": -2.207719884921779,
+    "t_q975": 1.8991830685478945,
+    "t_n_at_or_above": 675,
+    "t_p_upper": 0.338
+  },
+  "note": "With fixed recipient rows the three rung statistics are affine transforms of one another across draws, so the three upper-tail p-values coincide: the ladder is one matching diagnostic, not three.",
+  "draw_correlation": {
+    "fe_cy": 0.9999999999999999,
+    "gy_cy": 1.0
+  }
+}

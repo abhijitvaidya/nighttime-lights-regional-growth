@@ -1,0 +1,23 @@
+{
+  "title": "Can Nighttime Lights Measure Annual Regional Growth? Evidence from 70 Countries (replication package)",
+  "upload_type": "software",
+  "description": "Replication code, bundled public inputs (DOSE V2.14 regional output subset; author reductions of EOG VIIRS and NOAA DMSP lights over DOSE, Census, GAUL and GISCO boundaries; Eurostat, IBGE, US BEA and Census panels), frozen outputs and verification for the working paper 'Can Nighttime Lights Measure Annual Regional Growth? Evidence from 70 Countries' (Version 1, December 2026). 'python run_paper4.py --rerun' reproduces every table and figure in about ten minutes; 'python run_paper4.py' checks the frozen outputs and headline values.",
+  "creators": [
+    {
+      "name": "Vaidya, Abhijit",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0000-1690-5224"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "nighttime lights",
+    "VIIRS",
+    "regional GDP",
+    "spatial aggregation",
+    "measurement error",
+    "replication"
+  ],
+  "version": "1.0.0",
+  "related_identifiers": []
+}

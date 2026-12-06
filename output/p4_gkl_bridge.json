@@ -1,0 +1,169 @@
+{
+  "purpose": "Compare the Gibson-Kim-Li log-level unit-and-year fixed-effects estimand with the annual-change estimands on identical data.",
+  "source": "BEA county GDP and VIIRS VNL V2 annual median-masked radiance; total light equals mean radiance times Census land area.",
+  "comparison_note": "Gibson, Kim and Li use 2012-2019 and 3,109 counties. The available replication panel begins in 2014, so 2014-2019 is the closest common-period comparison. State aggregates use the same balanced counties and exclude the District of Columbia.",
+  "periods": {
+    "2014-2019": {
+      "county": {
+        "n_units": 3080,
+        "n_years": 6,
+        "n_observations": 18480,
+        "levels_unit_year_fe": {
+          "coefficient": 0.14950748057417623,
+          "se_cluster_unit": 0.0280959604439536,
+          "within_r2": 0.0258328005575168
+        },
+        "annual_change_common_retained": {
+          "coefficient": 0.017832814132278607,
+          "se_cluster_unit": 0.009435460628883726
+        },
+        "annual_change_year_fe": {
+          "coefficient": 0.046106594490482884,
+          "se_cluster_unit": 0.011810732950735507
+        },
+        "light_growth_common_share": 0.2689584702661869
+      },
+      "state": {
+        "n_units": 50,
+        "n_years": 6,
+        "n_observations": 300,
+        "levels_unit_year_fe": {
+          "coefficient": 0.03323481260829499,
+          "se_cluster_unit": 0.033093740962426746,
+          "within_r2": 0.016628321692156445
+        },
+        "annual_change_common_retained": {
+          "coefficient": 0.035246631727474165,
+          "se_cluster_unit": 0.01550716016014379
+        },
+        "annual_change_year_fe": {
+          "coefficient": 0.04872913033884327,
+          "se_cluster_unit": 0.013991078869692385
+        },
+        "light_growth_common_share": 0.2477207591798305
+      },
+      "paired_state_bootstrap": {
+        "draws": 9999,
+        "seed": 20261127,
+        "n_states": 50,
+        "full_sample_county": {
+          "levels_unit_year_fe": 0.14950748057417632,
+          "annual_change_common_retained": 0.017832814132278624,
+          "annual_change_year_fe": 0.046106594490482836
+        },
+        "full_sample_state": {
+          "levels_unit_year_fe": 0.03323481260829485,
+          "annual_change_common_retained": 0.03524663172747412,
+          "annual_change_year_fe": 0.04872913033884326
+        },
+        "state_minus_county": {
+          "levels_unit_year_fe": {
+            "difference": -0.11627266796588147,
+            "ci95": [
+              -0.22766258918590693,
+              0.06329347043080605
+            ],
+            "share_draws_positive": 0.11901190119011901
+          },
+          "annual_change_common_retained": {
+            "difference": 0.0174138175951955,
+            "ci95": [
+              -0.03195693147876665,
+              0.06884470315571654
+            ],
+            "share_draws_positive": 0.7581758175817582
+          },
+          "annual_change_year_fe": {
+            "difference": 0.002622535848360426,
+            "ci95": [
+              -0.05381777107117668,
+              0.06108120263714922
+            ],
+            "share_draws_positive": 0.5800580058005801
+          }
+        }
+      }
+    },
+    "2014-2024": {
+      "county": {
+        "n_units": 3080,
+        "n_years": 11,
+        "n_observations": 33880,
+        "levels_unit_year_fe": {
+          "coefficient": 0.19510122169476254,
+          "se_cluster_unit": 0.022957305357394948,
+          "within_r2": 0.1156432292773435
+        },
+        "annual_change_common_retained": {
+          "coefficient": 0.0359434505542913,
+          "se_cluster_unit": 0.007827926174350547
+        },
+        "annual_change_year_fe": {
+          "coefficient": 0.040340042850034674,
+          "se_cluster_unit": 0.009438539252637474
+        },
+        "light_growth_common_share": 0.2019811273273554
+      },
+      "state": {
+        "n_units": 50,
+        "n_years": 11,
+        "n_observations": 550,
+        "levels_unit_year_fe": {
+          "coefficient": 0.15860070521222075,
+          "se_cluster_unit": 0.0491797220674868,
+          "within_r2": 0.1689626301422874
+        },
+        "annual_change_common_retained": {
+          "coefficient": 0.08167487663489546,
+          "se_cluster_unit": 0.01695768295580574
+        },
+        "annual_change_year_fe": {
+          "coefficient": 0.04912591546852539,
+          "se_cluster_unit": 0.012349549739312338
+        },
+        "light_growth_common_share": 0.203253178903532
+      },
+      "paired_state_bootstrap": {
+        "draws": 9999,
+        "seed": 20261127,
+        "n_states": 50,
+        "full_sample_county": {
+          "levels_unit_year_fe": 0.19510122169476282,
+          "annual_change_common_retained": 0.03594345055429133,
+          "annual_change_year_fe": 0.04034004285003473
+        },
+        "full_sample_state": {
+          "levels_unit_year_fe": 0.1586007052122208,
+          "annual_change_common_retained": 0.08167487663489535,
+          "annual_change_year_fe": 0.049125915468525384
+        },
+        "state_minus_county": {
+          "levels_unit_year_fe": {
+            "difference": -0.03650051648254202,
+            "ci95": [
+              -0.13572651563806437,
+              0.13294260126979582
+            ],
+            "share_draws_positive": 0.3933393339333933
+          },
+          "annual_change_common_retained": {
+            "difference": 0.04573142608060402,
+            "ci95": [
+              0.001214819821924561,
+              0.09638652638173215
+            ],
+            "share_draws_positive": 0.977997799779978
+          },
+          "annual_change_year_fe": {
+            "difference": 0.008785872618490655,
+            "ci95": [
+              -0.04868915242127855,
+              0.05869118753940426
+            ],
+            "share_draws_positive": 0.6408640864086409
+          }
+        }
+      }
+    }
+  }
+}
